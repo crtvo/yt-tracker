@@ -7865,186 +7865,164 @@
  },
  "Q-WF5RdHpgw": {
   "analysis": {
-   "category": "Stock Deep Dive",
+   "category": "Portfolio Update",
    "key_points": [
-    "Public portfolio account value reaches nearly $4.94M with a strong daily gain.",
-    "Nvidia's high net margins and deceleration cycles are analyzed in comparison to AMD and Micron.",
-    "Growth vs. value investor psychology dictates how P/E multiples and revenue growth are perceived.",
-    "El. F. (ELF) is favored over Estee Lauder (EL) due to superior long-term growth and brand alignment.",
-    "Nike and Bath & Body Works are highlighted as top dividend stock picks in a diverse portfolio strategy."
+    "Jeremy's public account closed near $4.94 million, gaining approximately $284,000 on the day driven by AMD, Meta, and Celsius.",
+    "Jeremy views Nvidia's current ~60%+ net margins and decelerating revenue growth as unsustainable long-term risks that limit valuation expansion compared to AMD.",
+    "Celsius is recovering after strong earnings, with potential to reach the $40s if Nielsen scanner data shows stabilization in the core brand alongside booming Alani Nu growth.",
+    "Jeremy favors e.l.f. Beauty over Estee Lauder due to superior revenue growth, margin expansion potential, and massive market share gains.",
+    "Nike and Bath & Body Works are highlighted as his top two dividend stock picks, offering near 4% yields and strong margin recovery opportunities."
    ],
-   "market_view": "Public account value hits $4,938,885.99, showing strong progress over the past year despite broader market chop and divergences.",
+   "market_view": "Jeremy notes tremendous volatility with multiple six-figure daily swings, expressing confidence in market opportunities especially for growth acceleration stories and resilient dividend-paying value companies.",
    "portfolio_snapshot": [],
    "sentiment": "bullish",
    "stock_moves": [
     {
-     "action": "ACCUMULATE",
-     "company": "Advanced Micro Devices",
-     "is_own_position": true,
-     "position_note": "Public account holding",
+     "action": "MENTION",
+     "company": "Nvidia Corporation",
+     "is_own_position": false,
+     "position_note": "",
      "price": "",
-     "rationale": "AMD is in a growth acceleration cycle with strong revenue and earnings expansion.",
+     "rationale": "Jeremy believes Nvidia's 60%+ net profit margins are at peak levels and will compress, while decelerating revenue growth makes it harder to attract growth investors compared to peers like AMD.",
+     "ticker": "NVDA",
+     "timeframe": "this video",
+     "timestamp": "02:00"
+    },
+    {
+     "action": "HOLD",
+     "company": "Advanced Micro Devices, Inc.",
+     "is_own_position": true,
+     "position_note": "Position value over $1.2M, up over $1M total gain",
+     "price": "",
+     "rationale": "AMD is entering a clear revenue and margin growth acceleration cycle, which justifies a higher forward valuation multiple than decelerating peers.",
      "ticker": "AMD",
-     "timeframe": "",
-     "timestamp": "00:36"
+     "timeframe": "this video",
+     "timestamp": "00:40"
     },
     {
      "action": "HOLD",
-     "company": "Meta Platforms",
+     "company": "Meta Platforms, Inc.",
      "is_own_position": true,
-     "position_note": "Public account holding",
+     "position_note": "Position value around $644k",
      "price": "",
-     "rationale": "Solid gains in public portfolio over time.",
+     "rationale": "Jeremy highlights strong performance and steady long-term compounding with over $500k in total unrealized gains.",
      "ticker": "META",
-     "timeframe": "",
-     "timestamp": "01:02"
+     "timeframe": "this video",
+     "timestamp": "01:03"
     },
     {
      "action": "HOLD",
-     "company": "The Honest Company",
+     "company": "The Honest Company, Inc.",
      "is_own_position": true,
-     "position_note": "Public account holding",
+     "position_note": "Position value over $214k at $5.08 per share",
      "price": "",
-     "rationale": "Strong performance heading towards year-end price targets.",
+     "rationale": "Jeremy reiterated his year-end price target of at least $5, noting potential to reach $7 if execution remains strong.",
      "ticker": "HNST",
-     "timeframe": "",
-     "timestamp": "01:10"
-    },
-    {
-     "action": "ACCUMULATE",
-     "company": "Celsius Holdings",
-     "is_own_position": true,
-     "position_note": "Public account holding",
-     "price": "",
-     "rationale": "Celsius is catching strong momentum with high revenue growth potential.",
-     "ticker": "CELH",
-     "timeframe": "",
-     "timestamp": "01:30"
+     "timeframe": "this video",
+     "timestamp": "01:13"
     },
     {
      "action": "HOLD",
-     "company": "Palantir Technologies",
+     "company": "Celsius Holdings, Inc.",
      "is_own_position": true,
-     "position_note": "Public account holding",
+     "position_note": "Position value around $282k in public account",
      "price": "",
-     "rationale": "Delivering massive multi-thousand percent gains.",
+     "rationale": "Celsius delivered significant revenue and earnings beats, and Jeremy sees the stock heading to the $40s if upcoming Nielsen brand volume data continues to improve.",
+     "ticker": "CELH",
+     "timeframe": "this video",
+     "timestamp": "01:31"
+    },
+    {
+     "action": "HOLD",
+     "company": "Palantir Technologies Inc.",
+     "is_own_position": true,
+     "position_note": "Up over 2,200% total gain, position value over $162k",
+     "price": "",
+     "rationale": "Palantir continues to show massive upward momentum in his portfolio.",
      "ticker": "PLTR",
-     "timeframe": "",
+     "timeframe": "this video",
      "timestamp": "01:42"
     },
     {
      "action": "HOLD",
-     "company": "Revolve Group",
+     "company": "Revolve Group, Inc.",
      "is_own_position": true,
-     "position_note": "Public account holding",
+     "position_note": "Position value around $89k",
      "price": "",
-     "rationale": "Solid double-digit percentage mover in the portfolio.",
+     "rationale": "Noted as a strong daily performer in the public account, moving up nearly 10%.",
      "ticker": "RVLV",
-     "timeframe": "",
-     "timestamp": "01:53"
+     "timeframe": "this video",
+     "timestamp": "01:54"
     },
     {
      "action": "HOLD",
-     "company": "Nvidia Corporation",
+     "company": "e.l.f. Beauty, Inc.",
      "is_own_position": true,
-     "position_note": "Discussed as a high-margin chip leader facing deceleration discussions",
+     "position_note": "Position value over $190k in public account; substantially larger in private accounts",
      "price": "",
-     "rationale": "Despite recent media scandals and growth deceleration, Nvidia remains a solid core holding with exceptional net profit margins.",
-     "ticker": "NVDA",
-     "timeframe": "",
-     "timestamp": "02:00"
-    },
-    {
-     "action": "MENTION",
-     "company": "Micron Technology",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Used as an example of extreme cyclic net profit margins.",
-     "ticker": "MU",
-     "timeframe": "",
-     "timestamp": "09:51"
-    },
-    {
-     "action": "MENTION",
-     "company": "Salesforce",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Compared against hardware companies on gross and net margins.",
-     "ticker": "CRM",
-     "timeframe": "",
-     "timestamp": "12:08"
-    },
-    {
-     "action": "ACCUMULATE",
-     "company": "e.l.f. Beauty",
-     "is_own_position": true,
-     "position_note": "$190,000+ position in public account; larger position in private accounts",
-     "price": "",
-     "rationale": "Superior long-term revenue growth and modern social media marketing alignment compared to peers.",
+     "rationale": "ELF delivers superior 50%+ net sales growth, incredible operating income expansion, and represents a much higher long-term upside opportunity than traditional cosmetics players.",
      "ticker": "ELF",
-     "timeframe": "",
-     "timestamp": "31:52"
+     "timeframe": "this video",
+     "timestamp": "32:00"
     },
     {
      "action": "HOLD",
-     "company": "Estee Lauder Companies",
+     "company": "The Estee Lauder Companies Inc.",
      "is_own_position": true,
-     "position_note": "$203,000+ position in public account",
+     "position_note": "Position value around $203k in public account",
      "price": "",
-     "rationale": "A strong money-maker, though e.l.f. Beauty is preferred for higher growth.",
+     "rationale": "Estee Lauder is a solid turnaround play showing strong operating profit growth despite low single-digit sales growth, though Jeremy prefers ELF.",
      "ticker": "EL",
-     "timeframe": "",
-     "timestamp": "32:51"
+     "timeframe": "this video",
+     "timestamp": "31:24"
     },
     {
      "action": "WATCH",
-     "company": "NIKE",
+     "company": "NIKE, Inc.",
      "is_own_position": false,
-     "position_note": "Top dividend stock pick to buy",
+     "position_note": "Top dividend pick #1",
      "price": "",
-     "rationale": "Trading in an earnings trough with an over 4% dividend yield and international market recovery potential.",
+     "rationale": "Nike is currently in an earnings trough, but with a dividend yield exceeding 4% and expected margin and earnings recovery into 2027, Jeremy considers it an exceptional turnaround buy.",
      "ticker": "NKE",
-     "timeframe": "",
-     "timestamp": "36:13"
+     "timeframe": "this video",
+     "timestamp": "36:15"
     },
     {
      "action": "WATCH",
-     "company": "Bath & Body Works",
+     "company": "Bath & Body Works, Inc.",
      "is_own_position": false,
-     "position_note": "Top dividend stock pick to buy",
+     "position_note": "Top dividend pick #2, trading around $21",
      "price": "",
-     "rationale": "Reliable profit generator with a low payout ratio and steady dividend growth regardless of economic conditions.",
-     "ticker": "BBWI",
-     "timeframe": "",
+     "rationale": "Trading near $21 with a 4% dividend yield and low payout ratio, Bath & Body Works generates resilient cash flows regardless of economic cycles.",
+     "ticker": "BBW",
+     "timeframe": "this video",
      "timestamp": "37:39"
     }
    ],
-   "summary": "Jeremy updates his public and private portfolios, celebrating strong gains in companies like AMD, Meta, and Palantir while analyzing Nvidia and Micron's net margins and revenue deceleration. He explains the psychological differences between growth and value investors, especially regarding forward P/E ratios and growth cycles. Finally, he shares his top two dividend stock picks—Nike and Bath & Body Works—and compares Elf Beauty and Estee Lauder.",
+   "summary": "Jeremy provides an update on his public brokerage account, which reached approximately $4.94 million following strong daily gains across major holdings like AMD, Meta, and Celsius. He addresses recent controversies surrounding Nvidia and breaks down why its decelerating growth and peak net profit margins make it less attractive than AMD. He also analyzes Celsius's turnaround prospects following earnings and compares beauty brands e.l.f. Beauty and Estee Lauder, reiterating his strong preference for e.l.f. Finally, he highlights Nike and Bath & Body Works as his top two favorite dividend stocks to buy in the current market.",
    "topics": [
     "Portfolio Update",
-    "Nvidia",
-    "Growth vs Value Investing",
-    "Net Margins",
-    "Dividend Stocks"
+    "Semiconductors",
+    "Dividend Stocks",
+    "AI Stocks",
+    "Earnings Reaction"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
   "channel_title": "Financial Education",
   "duration_sec": 2312,
   "id": "Q-WF5RdHpgw",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-10T19:58:56Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-11-28T20:27:40Z",
   "published_at": "2026-11-10T00:38:18Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/Q-WF5RdHpgw/mqdefault.jpg",
   "title": "The #1 Stock to Buy Right Now‼️",
-  "tokens": 199247,
+  "tokens": 200723,
   "url": "https://www.youtube.com/watch?v=Q-WF5RdHpgw"
  },
  "Q6G8pXFkKLk": {
@@ -11342,18 +11320,111 @@
   "url": "https://www.youtube.com/watch?v=dDcol7evk20"
  },
  "dwY2kV7fIyc": {
-  "attempts": 0,
+  "analysis": {
+   "category": "Buy/Sell Decision",
+   "key_points": [
+    "Purchased shares of SoFi (SOFI) and Celsius Holdings (CELH) as hyper-growth additions to his portfolio.",
+    "Discusses recent CNBC Halftime Report commentary regarding tech stock pullbacks and momentum shifts.",
+    "Analyzes the latest April CPI inflation data (3.8% annually) and argues it should not overly panic long-term investors.",
+    "Reiterates his extremely bullish view on AMD, driven by secular demand in CPUs and GPUs.",
+    "Distinguishes between momentum-driven speculative stocks and fundamentally strong businesses with structural growth drivers."
+   ],
+   "market_view": "The overall market is experiencing healthy caution and minor pullbacks after massive rallies, but long-term fundamentals for strong technology and growth sectors remain intact.",
+   "portfolio_snapshot": [],
+   "sentiment": "bullish",
+   "stock_moves": [
+    {
+     "action": "HOLD",
+     "company": "Advanced Micro Devices Inc",
+     "is_own_position": true,
+     "position_note": "Long-term holding, targeting between $1,100 and $2,600 over the coming years.",
+     "price": "",
+     "rationale": "AMD has dominant structural growth drivers in CPU and GPU demand with expanding margins and no major roadblocks in its path.",
+     "ticker": "AMD",
+     "timeframe": "long-term",
+     "timestamp": "02:02"
+    },
+    {
+     "action": "BUY",
+     "company": "SoFi Technologies Inc",
+     "is_own_position": true,
+     "position_note": "Bought 650 shares at $15.71 market day.",
+     "price": "15.71",
+     "rationale": "Purchased as a hyper-growth stock with exceptional fundamentals and long-term potential to become a major financial institution.",
+     "ticker": "SOFI",
+     "timeframe": "today",
+     "timestamp": "08:35"
+    },
+    {
+     "action": "BUY",
+     "company": "Celsius Holdings Inc",
+     "is_own_position": true,
+     "position_note": "Bought 500 shares at $29.70 market day.",
+     "price": "29.70",
+     "rationale": "Added to his position as a high-growth consumer beverage company delivering hyper-growth earnings and revenue numbers.",
+     "ticker": "CELH",
+     "timeframe": "today",
+     "timestamp": "09:08"
+    },
+    {
+     "action": "MENTION",
+     "company": "Micron Technology Inc",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Discussed during a CNBC segment regarding semiconductor stock pullbacks and market momentum shifts.",
+     "ticker": "MU",
+     "timeframe": "recent",
+     "timestamp": "13:28"
+    },
+    {
+     "action": "MENTION",
+     "company": "Western Digital Corp",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Mentioned in the CNBC Halftime Report discussion regarding AI-related capital expenditure momentum.",
+     "ticker": "WDC",
+     "timeframe": "recent",
+     "timestamp": "15:51"
+    },
+    {
+     "action": "MENTION",
+     "company": "Qualcomm Inc",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Discussed as a panelist trimmed their position by half following a 13% drop due to valuation and market sentiment.",
+     "ticker": "QCOM",
+     "timeframe": "recent",
+     "timestamp": "25:07"
+    }
+   ],
+   "summary": "Jeremy Lefebvre reacts to market commentary and CNBC clips, discussing tech stock pullbacks, rising inflation reports, and bond yields. He highlights two hyper-growth stocks he recently purchased—SoFi and Celsius Holdings—and explains his long-term bullish thesis on semiconductor and high-growth names like AMD.",
+   "topics": [
+    "Growth Stocks",
+    "Inflation",
+    "Semiconductors",
+    "Portfolio Update",
+    "Market Commentary"
+   ]
+  },
+  "analysis_version": 1,
+  "attempts": 1,
   "channel_id": "UC12lnsYNt8_VthTNOuOGTmQ",
   "channel_title": "Jeremy Lefebvre Makes Money",
   "duration_sec": 2871,
-  "error": "All models busy or out of quota (gemini-flash-latest:busy, gemini-flash-lite-latest:busy, gemini-3.8-flash:busy)",
   "id": "dwY2kV7fIyc",
   "last_attempt_at": "2026-11-28T08:15:51Z",
   "live_status": "none",
+  "method": "video",
+  "model": "gemini-flash-lite-latest",
+  "processed_at": "2026-11-28T20:23:07Z",
   "published_at": "2026-05-12T21:00:40Z",
-  "status": "pending",
+  "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/dwY2kV7fIyc/mqdefault.jpg",
   "title": "2 HYPER GROWTH STOCKS I just bought‼️",
+  "tokens": 246203,
   "url": "https://www.youtube.com/watch?v=dwY2kV7fIyc"
  },
  "eugYDXXxerU": {
@@ -14092,16 +14163,371 @@
   "url": "https://www.youtube.com/watch?v=pPMG50H1HeY"
  },
  "pahf8lmurnE": {
-  "attempts": 0,
+  "analysis": {
+   "category": "Stock Deep Dive",
+   "key_points": [
+    "Over 35% of the Russell 3000 is down more than 30% from its all-time high, representing a stealth stock market crash masked by mega-cap chip stocks.",
+    "Semiconductor giants like AMD, Micron, TSM, and SK Hynix are driving the bulk of current market gains and capturing the vast majority of short-term capital.",
+    "Consumer and retail stocks like Nike, Lululemon, Bath & Body Works, and Elf Beauty are severely depressed, presenting multi-year buying opportunities for long-term investors.",
+    "Jeremy predicts that the current 'hated' stocks will become loved over the next 1 to 2 years as capital eventually rotates out of overvalued chips."
+   ],
+   "market_view": "The broader stock market is experiencing a stealth crash where 65% of stocks are down significantly, while a select group of semiconductor giants artificially hold up the major indexes.",
+   "portfolio_snapshot": [
+    {
+     "ticker": "AMD",
+     "weight_pct": 0.0
+    },
+    {
+     "ticker": "MU",
+     "weight_pct": 0.0
+    }
+   ],
+   "sentiment": "mixed",
+   "stock_moves": [
+    {
+     "action": "HOLD",
+     "company": "Advanced Micro Devices",
+     "is_own_position": true,
+     "position_note": "Public account value on AMD alone is over $1,193,568 with $908,399 in total gain.",
+     "price": "various",
+     "rationale": "Jeremy highlights his massive gains in AMD and remains a long-term bull on the company despite noting it will face future cyclical challenges.",
+     "ticker": "AMD",
+     "timeframe": "this video",
+     "timestamp": "00:00"
+    },
+    {
+     "action": "HOLD",
+     "company": "Micron Technology",
+     "is_own_position": true,
+     "position_note": "Up over 764% over the past year.",
+     "price": "802.29",
+     "rationale": "Micron has been his best investment in years, delivering life-changing gains due to the memory chip boom.",
+     "ticker": "MU",
+     "timeframe": "past year",
+     "timestamp": "00:17"
+    },
+    {
+     "action": "MENTION",
+     "company": "NVIDIA",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Discussed as the largest market cap semiconductor company dominating the market.",
+     "ticker": "NVDA",
+     "timeframe": "this video",
+     "timestamp": "00:32"
+    },
+    {
+     "action": "MENTION",
+     "company": "Taiwan Semiconductor Manufacturing",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "404.64",
+     "rationale": "Mentioned as the primary builder of chips with a $2.1 trillion market cap.",
+     "ticker": "TSM",
+     "timeframe": "this video",
+     "timestamp": "00:54"
+    },
+    {
+     "action": "MENTION",
+     "company": "Broadcom",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Mentioned as one of the largest chip companies by market cap.",
+     "ticker": "AVGO",
+     "timeframe": "this video",
+     "timestamp": "01:00"
+    },
+    {
+     "action": "MENTION",
+     "company": "Intel",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Discussed as a legacy semiconductor stock that was heavily hated last year.",
+     "ticker": "INTC",
+     "timeframe": "this video",
+     "timestamp": "13:30"
+    },
+    {
+     "action": "WATCH",
+     "company": "The Trade Desk",
+     "is_own_position": false,
+     "position_note": "Down 71% over the past year.",
+     "price": "21.41",
+     "rationale": "Highlighted as a severely beaten-down advertising tech stock that could present a future buying opportunity.",
+     "ticker": "TTD",
+     "timeframe": "this video",
+     "timestamp": "09:09"
+    },
+    {
+     "action": "WATCH",
+     "company": "Bath & Body Works",
+     "is_own_position": false,
+     "position_note": "Down 42% over the past year.",
+     "price": "19.15",
+     "rationale": "Pointed out as a struggling consumer stock down significantly from highs.",
+     "ticker": "BBWI",
+     "timeframe": "this video",
+     "timestamp": "09:28"
+    },
+    {
+     "action": "WATCH",
+     "company": "Meta Platforms",
+     "is_own_position": false,
+     "position_note": "Down 20% from all-time highs despite 33% revenue growth.",
+     "price": "599.59",
+     "rationale": "Discussed as an example of a great business seeing its stock price pull back despite solid earnings.",
+     "ticker": "META",
+     "timeframe": "this video",
+     "timestamp": "09:48"
+    },
+    {
+     "action": "WATCH",
+     "company": "ServiceNow",
+     "is_own_position": false,
+     "position_note": "Down 55% over the past year.",
+     "price": "91.13",
+     "rationale": "Highlighted as a premier SaaS business experiencing a brutal stock drawdown.",
+     "ticker": "NOW",
+     "timeframe": "this video",
+     "timestamp": "10:05"
+    },
+    {
+     "action": "WATCH",
+     "company": "PayPal Holdings",
+     "is_own_position": false,
+     "position_note": "Down 38% over the past year.",
+     "price": "45.24",
+     "rationale": "Listed as a payment sector stock that has been heavily beaten down.",
+     "ticker": "PYPL",
+     "timeframe": "this video",
+     "timestamp": "10:16"
+    },
+    {
+     "action": "WATCH",
+     "company": "Adobe",
+     "is_own_position": false,
+     "position_note": "Down 38% over the past year.",
+     "price": "245.26",
+     "rationale": "Identified as a major software stock down significantly from highs.",
+     "ticker": "ADBE",
+     "timeframe": "this video",
+     "timestamp": "10:35"
+    },
+    {
+     "action": "WATCH",
+     "company": "RH",
+     "is_own_position": false,
+     "position_note": "Down 42% over the past year.",
+     "price": "130.00",
+     "rationale": "Discussed as a high-end furniture retailer struggling alongside the housing market.",
+     "ticker": "RH",
+     "timeframe": "this video",
+     "timestamp": "10:41"
+    },
+    {
+     "action": "WATCH",
+     "company": "Nike",
+     "is_own_position": false,
+     "position_note": "Down 32% over the past year.",
+     "price": "42.55",
+     "rationale": "Noted as a top consumer brand going through a multi-year downtrend.",
+     "ticker": "NKE",
+     "timeframe": "this video",
+     "timestamp": "10:52"
+    },
+    {
+     "action": "MENTION",
+     "company": "Deckers Outdoor",
+     "is_own_position": false,
+     "position_note": "Down 25% over the past year.",
+     "price": "96.92",
+     "rationale": "Mentioned as a footwear competitor to Nike experiencing a pullback.",
+     "ticker": "DECK",
+     "timeframe": "this video",
+     "timestamp": "11:16"
+    },
+    {
+     "action": "MENTION",
+     "company": "On Holding",
+     "is_own_position": false,
+     "position_note": "Down 34% over the past year.",
+     "price": "34.01",
+     "rationale": "Mentioned as another competitor in the footwear space facing downward pressure.",
+     "ticker": "ONON",
+     "timeframe": "this video",
+     "timestamp": "11:20"
+    },
+    {
+     "action": "MENTION",
+     "company": "Under Armour",
+     "is_own_position": false,
+     "position_note": "Down over 70% over the past 5 years.",
+     "price": "5.88",
+     "rationale": "Discussed as a long-term underperformer in athletic apparel.",
+     "ticker": "UAA",
+     "timeframe": "this video",
+     "timestamp": "11:27"
+    },
+    {
+     "action": "WATCH",
+     "company": "Lululemon Athletica",
+     "is_own_position": false,
+     "position_note": "Down 57% over the past year.",
+     "price": "127.16",
+     "rationale": "Highlighted as a former high-flying retail stock that is currently deeply out of favor.",
+     "ticker": "LULU",
+     "timeframe": "this video",
+     "timestamp": "11:39"
+    },
+    {
+     "action": "WATCH",
+     "company": "Celsius Holdings",
+     "is_own_position": false,
+     "position_note": "Down 20% over the past year.",
+     "price": "30.15",
+     "rationale": "Discussed as an energy drink stock pulling back from previous highs.",
+     "ticker": "CELH",
+     "timeframe": "this video",
+     "timestamp": "12:01"
+    },
+    {
+     "action": "WATCH",
+     "company": "Hims & Hers Health",
+     "is_own_position": false,
+     "position_note": "Down 47% over the past year.",
+     "price": "29.64",
+     "rationale": "Highlighted as a telehealth company experiencing a major pullback.",
+     "ticker": "HIMS",
+     "timeframe": "this video",
+     "timestamp": "12:17"
+    },
+    {
+     "action": "WATCH",
+     "company": "Whirlpool",
+     "is_own_position": false,
+     "position_note": "Down 52% over the past year.",
+     "price": "40.80",
+     "rationale": "Discussed as an appliance manufacturer approaching Great Financial Crisis pricing due to a dead housing market.",
+     "ticker": "WHR",
+     "timeframe": "this video",
+     "timestamp": "12:25"
+    },
+    {
+     "action": "MENTION",
+     "company": "Robinhood Markets",
+     "is_own_position": false,
+     "position_note": "Down 30% year-to-date.",
+     "price": "80.39",
+     "rationale": "Acknowledged as an innovative financial platform experiencing a short-term pullback.",
+     "ticker": "HOOD",
+     "timeframe": "this video",
+     "timestamp": "13:12"
+    },
+    {
+     "action": "MENTION",
+     "company": "FuboTV",
+     "is_own_position": false,
+     "position_note": "Down 71% over the past year.",
+     "price": "9.80",
+     "rationale": "Mentioned as a streaming stock with improving fundamentals despite a weak share price.",
+     "ticker": "FUBO",
+     "timeframe": "this video",
+     "timestamp": "13:39"
+    },
+    {
+     "action": "WATCH",
+     "company": "SoFi Technologies",
+     "is_own_position": false,
+     "position_note": "Down 39% year-to-date.",
+     "price": "16.23",
+     "rationale": "Identified as a future financial giant that is heavily hated right now but poised for massive multi-year gains.",
+     "ticker": "SOFI",
+     "timeframe": "this video",
+     "timestamp": "14:03"
+    },
+    {
+     "action": "WATCH",
+     "company": "e.l.f. Beauty",
+     "is_own_position": false,
+     "position_note": "Down 26% over the past year and over 70% from all-time highs.",
+     "price": "55.02",
+     "rationale": "Highlighted as a top cosmetics brand that has fallen out of favor with the market.",
+     "ticker": "ELF",
+     "timeframe": "this video",
+     "timestamp": "14:40"
+    },
+    {
+     "action": "MENTION",
+     "company": "Dollar Tree",
+     "is_own_position": false,
+     "position_note": "Down 27% year-to-date.",
+     "price": "89.65",
+     "rationale": "Discussed as a dollar store retailer suffering from the broader consumer slump.",
+     "ticker": "DLTR",
+     "timeframe": "this video",
+     "timestamp": "15:13"
+    },
+    {
+     "action": "WATCH",
+     "company": "Salesforce",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "177.49",
+     "rationale": "Highlighted as a major enterprise software player that Wall Street will love again during the AI wave.",
+     "ticker": "CRM",
+     "timeframe": "this video",
+     "timestamp": "13:31"
+    },
+    {
+     "action": "MENTION",
+     "company": "Cheesecake Factory",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "61.17",
+     "rationale": "Mentioned as a consistently loved dining stock that he recently enjoyed visiting.",
+     "ticker": "CAKE",
+     "timeframe": "this video",
+     "timestamp": "13:36"
+    },
+    {
+     "action": "MENTION",
+     "company": "Wynn Resorts",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "99.37",
+     "rationale": "Mentioned after a recent dinner visit, noting its strong positioning in Macau and Las Vegas.",
+     "ticker": "WYNN",
+     "timeframe": "this video",
+     "timestamp": "14:02"
+    }
+   ],
+   "summary": "In this video, Jeremy Lefebvre breaks down how the stock market is currently being held up by a handful of mega-cap semiconductor stocks while roughly two-thirds of the Russell 3000 is in a stealth crash. He analyzes multiple beaten-down consumer, retail, and tech stocks that are down 30% to 70% from their all-time highs and argues they will become the next 'loved' stocks in 1-2 years. He also shares a personal portfolio update highlighting gains in AMD and Micron.",
+   "topics": [
+    "Semiconductors",
+    "Market Crash",
+    "Stock Rotation",
+    "Consumer Stocks",
+    "Long Term Investing"
+   ]
+  },
+  "analysis_version": 1,
+  "attempts": 1,
   "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
   "channel_title": "Financial Education",
   "duration_sec": 2346,
   "id": "pahf8lmurnE",
   "live_status": "none",
+  "method": "video",
+  "model": "gemini-flash-lite-latest",
+  "processed_at": "2026-11-28T20:23:40Z",
   "published_at": "2026-05-11T22:21:32Z",
-  "status": "pending",
+  "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/pahf8lmurnE/mqdefault.jpg",
   "title": "This Stock is the Next AMD or Micron‼️",
+  "tokens": 204483,
   "url": "https://www.youtube.com/watch?v=pahf8lmurnE"
  },
  "qXM5TnZ6IKM": {
