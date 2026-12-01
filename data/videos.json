@@ -12859,6 +12859,129 @@
   "tokens": 19530,
   "url": "https://www.youtube.com/watch?v=kk5_a94VOS0"
  },
+ "kolUQ5JgC0g": {
+  "analysis": {
+   "category": "Stock Deep Dive",
+   "key_points": [
+    "December tends to bring volatility and potential pullbacks, which the creator views as an opportunity to deploy $400,000 in cash.",
+    "Wall Street forecasts for 2023 and 2024 were overly bearish and missed the actual strong market rallies, showing that short-term consensus is often wrong.",
+    "The creator shares six stocks he is excited to accumulate: Netflix, American Express, Celsius, The Honest Company, Restoration Hardware, and SoFi.",
+    "Long-term investing and compound growth matter far more than short-term monthly market fluctuations."
+   ],
+   "market_view": "The creator maintains a bullish long-term outlook while expecting a potentially choppy or rough December, which he sees as a healthy buying opportunity.",
+   "portfolio_snapshot": [
+    {
+     "ticker": "CELH",
+     "weight_pct": 0.0
+    },
+    {
+     "ticker": "HNST",
+     "weight_pct": 0.0
+    },
+    {
+     "ticker": "RH",
+     "weight_pct": 0.0
+    },
+    {
+     "ticker": "SOFI",
+     "weight_pct": 0.0
+    }
+   ],
+   "sentiment": "bullish",
+   "stock_moves": [
+    {
+     "action": "ACCUMULATE",
+     "company": "Netflix, Inc.",
+     "is_own_position": true,
+     "position_note": "Public account holding",
+     "price": "",
+     "rationale": "Strong projected revenue and net income growth with solid multi-year compounding potential.",
+     "ticker": "NFLX",
+     "timeframe": "",
+     "timestamp": "33:04"
+    },
+    {
+     "action": "ACCUMULATE",
+     "company": "American Express Company",
+     "is_own_position": true,
+     "position_note": "Public account holding",
+     "price": "",
+     "rationale": "A well-protected business model with strong earnings growth and significant long-term upside.",
+     "ticker": "AXP",
+     "timeframe": "",
+     "timestamp": "34:33"
+    },
+    {
+     "action": "ACCUMULATE",
+     "company": "Celsius Holdings, Inc.",
+     "is_own_position": true,
+     "position_note": "Public account holding",
+     "price": "",
+     "rationale": "Modest growth assumptions still yield a very attractive multi-year compound annual growth rate.",
+     "ticker": "CELH",
+     "timeframe": "",
+     "timestamp": "35:53"
+    },
+    {
+     "action": "ACCUMULATE",
+     "company": "The Honest Company, Inc.",
+     "is_own_position": true,
+     "position_note": "Public account holding",
+     "price": "",
+     "rationale": "Exploding profitability, strong balance sheet, and a path toward double-digit share prices.",
+     "ticker": "HNST",
+     "timeframe": "",
+     "timestamp": "37:27"
+    },
+    {
+     "action": "ACCUMULATE",
+     "company": "RH",
+     "is_own_position": true,
+     "position_note": "Public account holding",
+     "price": "",
+     "rationale": "Massive potential upside if the housing market thaws out over the next few years.",
+     "ticker": "RH",
+     "timeframe": "",
+     "timestamp": "38:15"
+    },
+    {
+     "action": "ACCUMULATE",
+     "company": "SoFi Technologies, Inc.",
+     "is_own_position": true,
+     "position_note": "Public account holding",
+     "price": "",
+     "rationale": "A steal of a deal with a strong long-term business model despite short-term weakness.",
+     "ticker": "SOFI",
+     "timeframe": "",
+     "timestamp": "39:01"
+    }
+   ],
+   "summary": "The creator reviews his portfolio performance and discusses his outlook for December, highlighting historical market trends and his plan to deploy $400,000 if the market pulls back. He then breaks down six specific stocks he is excited to buy in December: Netflix, American Express, Celsius, The Honest Company, SoFi, and Restoration Hardware.",
+   "topics": [
+    "Market Outlook",
+    "December Strategy",
+    "Stock Picks",
+    "Compound Interest",
+    "Portfolio Review"
+   ]
+  },
+  "analysis_version": 1,
+  "attempts": 1,
+  "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
+  "channel_title": "Financial Education",
+  "duration_sec": 2385,
+  "id": "kolUQ5JgC0g",
+  "live_status": "none",
+  "method": "video",
+  "model": "gemini-flash-lite-latest",
+  "processed_at": "2026-12-01T02:50:01Z",
+  "published_at": "2026-12-01T00:57:16Z",
+  "status": "ok",
+  "thumbnail": "https://i.ytimg.com/vi/kolUQ5JgC0g/mqdefault.jpg",
+  "title": "The Next huge Move is Coming‼️",
+  "tokens": 204944,
+  "url": "https://www.youtube.com/watch?v=kolUQ5JgC0g"
+ },
  "lZ57UuJOYYY": {
   "analysis": {
    "category": "Portfolio Update",
