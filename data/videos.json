@@ -10163,6 +10163,20 @@
   "tokens": 175434,
   "url": "https://www.youtube.com/watch?v=_cvBQfQQKPY"
  },
+ "ahZMAcIid3Y": {
+  "attempts": 0,
+  "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
+  "channel_title": "Financial Education",
+  "duration_sec": 179,
+  "error": "shorter than 180s (Short)",
+  "id": "ahZMAcIid3Y",
+  "live_status": "none",
+  "published_at": "2026-12-01T23:56:35Z",
+  "status": "skipped",
+  "thumbnail": "https://i.ytimg.com/vi/ahZMAcIid3Y/mqdefault.jpg",
+  "title": "Rip Warren Buffett",
+  "url": "https://www.youtube.com/watch?v=ahZMAcIid3Y"
+ },
  "cAEpnfP760w": {
   "analysis": {
    "category": "Portfolio Update",
@@ -12740,6 +12754,121 @@
   "thumbnail": "https://i.ytimg.com/vi/k5cuMgr2bf4/mqdefault.jpg",
   "title": "Investing $1,000,000 in this stock‼️",
   "url": "https://www.youtube.com/watch?v=k5cuMgr2bf4"
+ },
+ "kZh7f6fmfN0": {
+  "analysis": {
+   "category": "Portfolio Update",
+   "key_points": [
+    "Reflecting on the legacy and teachings of Warren Buffett following his passing.",
+    "Reviewing portfolio gains and activity in AMD, Palantir, Meta, and Nike.",
+    "Analyzing Waymo's multi-year strategic partnership with AMD for embedded computing chips.",
+    "Reacting to Tom Lee's bullish prediction for the S&P 500 through 2027.",
+    "Reviewing Ed Yardeni's market outlook and consumer spending trends."
+   ],
+   "market_view": "The creator remains bullish on the long-term market and advises investors to focus on buying and holding great companies through market corrections.",
+   "portfolio_snapshot": [
+    {
+     "ticker": "AMD",
+     "weight_pct": 25.0
+    },
+    {
+     "ticker": "PLTR",
+     "weight_pct": 25.0
+    },
+    {
+     "ticker": "META",
+     "weight_pct": 25.0
+    },
+    {
+     "ticker": "NKE",
+     "weight_pct": 25.0
+    }
+   ],
+   "sentiment": "bullish",
+   "stock_moves": [
+    {
+     "action": "HOLD",
+     "company": "Advanced Micro Devices",
+     "is_own_position": true,
+     "position_note": "",
+     "price": "",
+     "rationale": "The creator holds AMD as a core long-term position and highlights its recent inclusion in Waymo's robotaxi fleet as a major catalyst.",
+     "ticker": "AMD",
+     "timeframe": "",
+     "timestamp": "05:14"
+    },
+    {
+     "action": "HOLD",
+     "company": "e.l.f. Beauty",
+     "is_own_position": true,
+     "position_note": "",
+     "price": "",
+     "rationale": "The creator holds e.l.f. Beauty as part of the portfolio and notes steady gains despite volatility.",
+     "ticker": "ELF",
+     "timeframe": "",
+     "timestamp": "06:26"
+    },
+    {
+     "action": "HOLD",
+     "company": "Palantir Technologies",
+     "is_own_position": true,
+     "position_note": "",
+     "price": "",
+     "rationale": "The creator holds Palantir and notes strong revenue growth and new enterprise deals driving share price gains.",
+     "ticker": "PLTR",
+     "timeframe": "",
+     "timestamp": "06:50"
+    },
+    {
+     "action": "HOLD",
+     "company": "Meta Platforms",
+     "is_own_position": true,
+     "position_note": "",
+     "price": "",
+     "rationale": "The creator holds Meta as a steady climber and notes strong user growth and engagement for its AI-driven features.",
+     "ticker": "META",
+     "timeframe": "",
+     "timestamp": "07:42"
+    },
+    {
+     "action": "HOLD",
+     "company": "Nike",
+     "is_own_position": true,
+     "position_note": "",
+     "price": "",
+     "rationale": "The creator acknowledges that the Nike position has underperformed and lost significant value, but continues to hold.",
+     "ticker": "NKE",
+     "timeframe": "",
+     "timestamp": "07:55"
+    }
+   ],
+   "summary": "In this video, the creator discusses the passing of Warren Buffett and reflects on his massive influence on investing. He then reviews his portfolio's performance, highlighting major moves in AMD, Palantir, Meta, and Nike. Finally, he reacts to market commentary from Tom Lee and Ed Yardeni regarding the outlook for 2027 and broader economic trends.",
+   "topics": [
+    "Portfolio Update",
+    "Warren Buffett",
+    "AMD",
+    "Palantir",
+    "Meta",
+    "Nike",
+    "Market Outlook"
+   ]
+  },
+  "analysis_version": 1,
+  "attempts": 1,
+  "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
+  "channel_title": "Financial Education",
+  "duration_sec": 3208,
+  "id": "kZh7f6fmfN0",
+  "live_status": "none",
+  "method": "video",
+  "model": "gemini-flash-lite-latest",
+  "processed_at": "2026-12-02T03:15:25Z",
+  "published_at": "2026-12-02T01:59:33Z",
+  "status": "ok",
+  "thumbnail": "https://i.ytimg.com/vi/kZh7f6fmfN0/mqdefault.jpg",
+  "title": "Millions will be Made‼️",
+  "tokens": 274745,
+  "url": "https://www.youtube.com/watch?v=kZh7f6fmfN0"
  },
  "kk5_a94VOS0": {
   "analysis": {
