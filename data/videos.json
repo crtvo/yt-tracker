@@ -956,6 +956,157 @@
   "tokens": 189901,
   "url": "https://www.youtube.com/watch?v=1BBlwjC6QNY"
  },
+ "1vnSrOvMjNI": {
+  "analysis": {
+   "category": "Portfolio Update",
+   "key_points": [
+    "Celsius dropped 9% after an investor conference indicated no short-term recovery for the brand.",
+    "Jeremy bought around $40,000 worth of stocks across five companies, including Netflix, Celsius, SoFi, RH, and Wynn Resorts.",
+    "He grades Salesforce's earnings report as a B, noting strong revenue growth offset by high interest expenses from debt used for share buybacks.",
+    "Jeremy rejects the notion that the market has definitively bottomed for the year, warning viewers to be prepared for volatility.",
+    "He highlights that Salesforce's agentic work units (AWUs) surged to 7.2 billion in Q3, demonstrating strong long-term AI-driven business growth."
+   ],
+   "market_view": "Jeremy remains cautious about calling a market bottom for the year, advising investors to prepare for potential volatility while viewing any short-term market dips as long-term buying opportunities.",
+   "portfolio_snapshot": [],
+   "sentiment": "mixed",
+   "stock_moves": [
+    {
+     "action": "ADD",
+     "company": "Celsius Holdings, Inc.",
+     "is_own_position": true,
+     "position_note": "Bought 100 shares",
+     "price": "$32.22",
+     "rationale": "Bought more shares following the recent sharp price drop, maintaining long-term conviction in the brand.",
+     "ticker": "CELH",
+     "timeframe": "this video",
+     "timestamp": "41:48"
+    },
+    {
+     "action": "ADD",
+     "company": "Netflix, Inc.",
+     "is_own_position": true,
+     "position_note": "Bought 200 shares",
+     "price": "$60.12",
+     "rationale": "Added to the position during recent deployment of cash.",
+     "ticker": "NFLX",
+     "timeframe": "this video",
+     "timestamp": "41:48"
+    },
+    {
+     "action": "ADD",
+     "company": "SoFi Technologies, Inc.",
+     "is_own_position": true,
+     "position_note": "Bought 500 shares",
+     "price": "$13.83",
+     "rationale": "Bought more shares as part of his regular weekly deployment of cash.",
+     "ticker": "SOFI",
+     "timeframe": "this video",
+     "timestamp": "41:48"
+    },
+    {
+     "action": "ADD",
+     "company": "RH",
+     "is_own_position": true,
+     "position_note": "Bought 100 shares",
+     "price": "$102.85",
+     "rationale": "Added to the position during his recent buying session.",
+     "ticker": "RH",
+     "timeframe": "this video",
+     "timestamp": "41:48"
+    },
+    {
+     "action": "ADD",
+     "company": "Wynn Resorts, Limited",
+     "is_own_position": true,
+     "position_note": "Bought 77 shares",
+     "price": "$82.44",
+     "rationale": "Added to his position as part of his deployment of available cash.",
+     "ticker": "WYNN",
+     "timeframe": "this video",
+     "timestamp": "41:48"
+    },
+    {
+     "action": "HOLD",
+     "company": "Salesforce, Inc.",
+     "is_own_position": true,
+     "position_note": "Holding existing position; not buying or selling more right now.",
+     "price": "",
+     "rationale": "Graded B due to solid revenue growth and massive share buybacks offset by rising interest expenses from debt.",
+     "ticker": "CRM",
+     "timeframe": "long term",
+     "timestamp": "39:50"
+    },
+    {
+     "action": "HOLD",
+     "company": "Palantir Technologies Inc.",
+     "is_own_position": true,
+     "position_note": "Holding remaining 1,000 shares after taking massive profits.",
+     "price": "",
+     "rationale": "Wants to let the remaining shares ride for the super long term as the company grows.",
+     "ticker": "PLTR",
+     "timeframe": "long term",
+     "timestamp": "06:50"
+    },
+    {
+     "action": "HOLD",
+     "company": "Advanced Micro Devices, Inc.",
+     "is_own_position": true,
+     "position_note": "Holding full position",
+     "price": "",
+     "rationale": "Views AMD as a strong long-term winner that rebounds strongly after every sell-off.",
+     "ticker": "AMD",
+     "timeframe": "long term",
+     "timestamp": "21:10"
+    },
+    {
+     "action": "HOLD",
+     "company": "Amazon.com, Inc.",
+     "is_own_position": true,
+     "position_note": "Holding position",
+     "price": "",
+     "rationale": "Long-term position with strong growth potential over the next several years.",
+     "ticker": "AMZN",
+     "timeframe": "long term",
+     "timestamp": "19:40"
+    },
+    {
+     "action": "SELL",
+     "company": "Alphabet Inc.",
+     "is_own_position": true,
+     "position_note": "Recently sold entire position for an incredible profit.",
+     "price": "",
+     "rationale": "Took profits on a successful investment.",
+     "ticker": "GOOGL",
+     "timeframe": "recently",
+     "timestamp": "18:30"
+    }
+   ],
+   "summary": "Jeremy Lefebvre discusses his recent stock purchases, Celcius's drop following its investor conference, and his reactions to Tom Lee's bullish outlook on the 2027 stock market. He breaks down Salesforce's earnings report, emphasizing its massive share buyback and rising interest expenses, and shares why he deploys cash strategically regardless of market fluctuations.",
+   "topics": [
+    "Stock Purchases",
+    "Celsius",
+    "Salesforce Earnings",
+    "Market Outlook",
+    "Share Buybacks"
+   ]
+  },
+  "analysis_version": 1,
+  "attempts": 1,
+  "channel_id": "UC12lnsYNt8_VthTNOuOGTmQ",
+  "channel_title": "Jeremy Lefebvre Makes Money",
+  "duration_sec": 2629,
+  "id": "1vnSrOvMjNI",
+  "live_status": "none",
+  "method": "video",
+  "model": "gemini-flash-lite-latest",
+  "processed_at": "2026-12-03T07:54:26Z",
+  "published_at": "2026-12-03T02:23:56Z",
+  "status": "ok",
+  "thumbnail": "https://i.ytimg.com/vi/1vnSrOvMjNI/mqdefault.jpg",
+  "title": "It's crashing‼️",
+  "tokens": 226080,
+  "url": "https://www.youtube.com/watch?v=1vnSrOvMjNI"
+ },
  "2Te0UcehJMk": {
   "analysis": {
    "category": "Watchlist",
