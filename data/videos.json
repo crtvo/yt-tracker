@@ -13535,6 +13535,167 @@
   "tokens": 152938,
   "url": "https://www.youtube.com/watch?v=mJrp04S7cB8"
  },
+ "mLZE5F2J6vc": {
+  "analysis": {
+   "category": "Portfolio Update",
+   "key_points": [
+    "Portfolio value is approaching $5 million, up from $1.7 million three years ago.",
+    "Bitcoin's downturn has broad ramifications for corporations holding crypto and high net worth individuals.",
+    "CELH and ELF are highlighted as strong long-term growth opportunities trading at a discount.",
+    "RH is viewed as a high-risk, high-reward generational buying opportunity amid a real estate slowdown.",
+    "HONEST and SOFI are praised for strong fundamental execution regardless of broader economic conditions."
+   ],
+   "market_view": "The overall market is currently in a risk-off phase, but long-term opportunities remain strong for fundamentally sound growth companies. The 10-year Treasury yield remains a key headwind for housing and risk assets.",
+   "portfolio_snapshot": [
+    {
+     "ticker": "CELH",
+     "weight_pct": 0
+    },
+    {
+     "ticker": "AMD",
+     "weight_pct": 0
+    },
+    {
+     "ticker": "ELF",
+     "weight_pct": 0
+    },
+    {
+     "ticker": "HNST",
+     "weight_pct": 0
+    },
+    {
+     "ticker": "AMZN",
+     "weight_pct": 0
+    }
+   ],
+   "sentiment": "bullish",
+   "stock_moves": [
+    {
+     "action": "HOLD",
+     "company": "Celsius Holdings, Inc.",
+     "is_own_position": true,
+     "position_note": "Up 8.56% today, part of the core portfolio.",
+     "price": "$33.58",
+     "rationale": "Celsius is an exceptional growth stock with expanding margins, strong market share, and tremendous long-term upside.",
+     "ticker": "CELH",
+     "timeframe": "this video",
+     "timestamp": "00:46"
+    },
+    {
+     "action": "MENTION",
+     "company": "Advanced Micro Devices, Inc.",
+     "is_own_position": false,
+     "position_note": "Up 7.13% today.",
+     "price": "",
+     "rationale": "Mentioned as a strong daily market mover.",
+     "ticker": "AMD",
+     "timeframe": "this video",
+     "timestamp": "00:51"
+    },
+    {
+     "action": "HOLD",
+     "company": "e.l.f. Beauty, Inc.",
+     "is_own_position": true,
+     "position_note": "Up 4.36% today, multi-brand growth strategy.",
+     "price": "$125.23",
+     "rationale": "Elf Beauty continues to scale revenue and gain market share across multiple successful brands, offering massive long-term potential.",
+     "ticker": "ELF",
+     "timeframe": "this video",
+     "timestamp": "01:16"
+    },
+    {
+     "action": "MENTION",
+     "company": "Robinhood Markets, Inc.",
+     "is_own_position": false,
+     "position_note": "Dropped from 120+ to around 73.",
+     "price": "$73.00",
+     "rationale": "Robinhood has seen a pullback alongside crypto and fintech weakness.",
+     "ticker": "HOOD",
+     "timeframe": "this video",
+     "timestamp": "19:08"
+    },
+    {
+     "action": "WATCH",
+     "company": "RH",
+     "is_own_position": false,
+     "position_note": "Down 32% past month, market cap under $2 billion.",
+     "price": "$98.39",
+     "rationale": "RH presents a potential generational buying opportunity despite severe headwinds in the housing market.",
+     "ticker": "RH",
+     "timeframe": "this video",
+     "timestamp": "30:42"
+    },
+    {
+     "action": "WATCH",
+     "company": "Netflix, Inc.",
+     "is_own_position": false,
+     "position_note": "Down 44% over the past year.",
+     "price": "$59.78",
+     "rationale": "Netflix offers significant long-term upside despite short-term tax-loss harvesting pressure.",
+     "ticker": "NFLX",
+     "timeframe": "this video",
+     "timestamp": "35:21"
+    },
+    {
+     "action": "HOLD",
+     "company": "The Honest Company, Inc.",
+     "is_own_position": true,
+     "position_note": "Up 77% over the past year with strong cash balance.",
+     "price": "$4.66",
+     "rationale": "The company shows consistent execution, solid revenue growth, and zero debt, making it a reliable performer.",
+     "ticker": "HNST",
+     "timeframe": "this video",
+     "timestamp": "36:08"
+    },
+    {
+     "action": "HOLD",
+     "company": "SoFi Technologies, Inc.",
+     "is_own_position": true,
+     "position_note": "Down 53% past year, scaling into a financial giant.",
+     "price": "$13.48",
+     "rationale": "SoFi continues to execute well operationally and is on a path to becoming a dominant financial institution.",
+     "ticker": "SOFI",
+     "timeframe": "this video",
+     "timestamp": "37:50"
+    },
+    {
+     "action": "ACCUMULATE",
+     "company": "Amazon.com, Inc.",
+     "is_own_position": true,
+     "position_note": "Total gain over $183k, core long-term position.",
+     "price": "",
+     "rationale": "Amazon is always a buy for the long term, though investors should maintain low expectations over the next 6 to 12 months.",
+     "ticker": "AMZN",
+     "timeframe": "this video",
+     "timestamp": "38:25"
+    }
+   ],
+   "summary": "The creator reviews his portfolio performance, which is approaching $5 million, and discusses the broader macroeconomic picture including interest rates and housing. He explains the compounding effect of long-term investing, the reach of Bitcoin, and highlights CELH, ELF, RH, HONEST, and SOFI as key stock opportunities.",
+   "topics": [
+    "Portfolio Update",
+    "Bitcoin",
+    "Growth Stocks",
+    "Macroeconomics",
+    "Stock Analysis"
+   ]
+  },
+  "analysis_version": 1,
+  "attempts": 1,
+  "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
+  "channel_title": "Financial Education",
+  "duration_sec": 2371,
+  "id": "mLZE5F2J6vc",
+  "live_status": "none",
+  "method": "video",
+  "model": "gemini-flash-lite-latest",
+  "processed_at": "2026-12-04T08:09:15Z",
+  "published_at": "2026-12-04T01:15:46Z",
+  "status": "ok",
+  "thumbnail": "https://i.ytimg.com/vi/mLZE5F2J6vc/mqdefault.jpg",
+  "title": "This 1 Stock is BOOMING‼️",
+  "tokens": 204321,
+  "url": "https://www.youtube.com/watch?v=mLZE5F2J6vc"
+ },
  "n1dXGMGkorY": {
   "analysis": {
    "category": "Market Commentary",
