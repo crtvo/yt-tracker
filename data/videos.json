@@ -13539,33 +13539,35 @@
   "analysis": {
    "category": "Portfolio Update",
    "key_points": [
-    "Portfolio value is approaching $5 million, up from $1.7 million three years ago.",
-    "Bitcoin's downturn has broad ramifications for corporations holding crypto and high net worth individuals.",
-    "CELH and ELF are highlighted as strong long-term growth opportunities trading at a discount.",
-    "RH is viewed as a high-risk, high-reward generational buying opportunity amid a real estate slowdown.",
-    "HONEST and SOFI are praised for strong fundamental execution regardless of broader economic conditions."
+    "Public portfolio reached $4,935,480, gaining over $66,000 on the day and steadily climbing back toward $5M.",
+    "Highlights strong daily gains in key portfolio positions: Celsius (+8.56%), AMD (+7.13%), and e.l.f. Beauty (+4.36%).",
+    "Explains that Bitcoin drops impact the stock market through corporate treasuries, negative wealth effects on high earners, and fund deleveraging.",
+    "Argues Celsius and e.l.f. Beauty are growing market share in the 2020s and will evolve into margin-rich dividend and cash flow powerhouses in the 2030s.",
+    "Warns that year-end tax-loss harvesting will intensify selling pressure in December, creating high-upside contrarian entry points.",
+    "Identifies RH as a generational buying opportunity below $100 and outlines plans to buy RH and Netflix."
    ],
-   "market_view": "The overall market is currently in a risk-off phase, but long-term opportunities remain strong for fundamentally sound growth companies. The 10-year Treasury yield remains a key headwind for housing and risk assets.",
+   "market_view": "Portfolio reached $4,935,480. Expects December tax-loss harvesting to hammer beaten-down stocks further due to algorithmic selling, but sees this creating exceptional buying opportunities as 10-year yields eventually peak and reverse.",
    "portfolio_snapshot": [
     {
-     "ticker": "CELH",
-     "weight_pct": 0
+     "ticker": "CELH"
     },
     {
-     "ticker": "AMD",
-     "weight_pct": 0
+     "ticker": "AMD"
     },
     {
-     "ticker": "ELF",
-     "weight_pct": 0
+     "ticker": "ELF"
     },
     {
-     "ticker": "HNST",
-     "weight_pct": 0
+     "ticker": "NKE"
     },
     {
-     "ticker": "AMZN",
-     "weight_pct": 0
+     "ticker": "HNST"
+    },
+    {
+     "ticker": "RVLV"
+    },
+    {
+     "ticker": "AMZN"
     }
    ],
    "sentiment": "bullish",
@@ -13574,53 +13576,53 @@
      "action": "HOLD",
      "company": "Celsius Holdings, Inc.",
      "is_own_position": true,
-     "position_note": "Up 8.56% today, part of the core portfolio.",
-     "price": "$33.58",
-     "rationale": "Celsius is an exceptional growth stock with expanding margins, strong market share, and tremendous long-term upside.",
+     "position_note": "Gained $23,858 (+8.56%) on the day; up $59,336 (+24.43%) total",
+     "price": "",
+     "rationale": "CELH is gaining substantial beverage market share alongside Alani Nu, trading at an attractive forward P/E of 16 with immense multi-year margin expansion potential.",
      "ticker": "CELH",
      "timeframe": "this video",
-     "timestamp": "00:46"
+     "timestamp": "00:58"
     },
     {
-     "action": "MENTION",
+     "action": "HOLD",
      "company": "Advanced Micro Devices, Inc.",
-     "is_own_position": false,
-     "position_note": "Up 7.13% today.",
+     "is_own_position": true,
+     "position_note": "Gained $83,497 (+7.13%) on the day; up $967,880 (+339.40%) total",
      "price": "",
-     "rationale": "Mentioned as a strong daily market mover.",
+     "rationale": "Logged a large single-day gain as high-beta growth stocks rallied heavily.",
      "ticker": "AMD",
      "timeframe": "this video",
-     "timestamp": "00:51"
+     "timestamp": "00:50"
     },
     {
      "action": "HOLD",
      "company": "e.l.f. Beauty, Inc.",
      "is_own_position": true,
-     "position_note": "Up 4.36% today, multi-brand growth strategy.",
-     "price": "$125.23",
-     "rationale": "Elf Beauty continues to scale revenue and gain market share across multiple successful brands, offering massive long-term potential.",
+     "position_note": "Gained $8,384 (+4.36%) on the day; up $151,528 (+310.25%) total",
+     "price": "",
+     "rationale": "ELF continues taking dominant shelf space in Target and Walmart, compounding rapid top-line growth and building an enduring multi-brand cosmetic empire.",
      "ticker": "ELF",
      "timeframe": "this video",
      "timestamp": "01:16"
     },
     {
      "action": "MENTION",
-     "company": "Robinhood Markets, Inc.",
+     "company": "Salesforce, Inc.",
      "is_own_position": false,
-     "position_note": "Dropped from 120+ to around 73.",
-     "price": "$73.00",
-     "rationale": "Robinhood has seen a pullback alongside crypto and fintech weakness.",
-     "ticker": "HOOD",
+     "position_note": "",
+     "price": "",
+     "rationale": "Noted Salesforce had a solid intraday recovery after an initial post-earnings drop, finishing down only around 5%.",
+     "ticker": "CRM",
      "timeframe": "this video",
-     "timestamp": "19:08"
+     "timestamp": "01:51"
     },
     {
-     "action": "WATCH",
+     "action": "ACCUMULATE",
      "company": "RH",
-     "is_own_position": false,
-     "position_note": "Down 32% past month, market cap under $2 billion.",
-     "price": "$98.39",
-     "rationale": "RH presents a potential generational buying opportunity despite severe headwinds in the housing market.",
+     "is_own_position": true,
+     "position_note": "Planning to buy more tomorrow; market cap under $2B",
+     "price": "",
+     "rationale": "Believes RH below $100 is a generational buying opportunity with 5x upside potential as existing home sales recover from historic lows and capital expenditures wind down.",
      "ticker": "RH",
      "timeframe": "this video",
      "timestamp": "30:42"
@@ -13629,9 +13631,9 @@
      "action": "WATCH",
      "company": "Netflix, Inc.",
      "is_own_position": false,
-     "position_note": "Down 44% over the past year.",
-     "price": "$59.78",
-     "rationale": "Netflix offers significant long-term upside despite short-term tax-loss harvesting pressure.",
+     "position_note": "Planning to buy shares tomorrow",
+     "price": "",
+     "rationale": "Down over 40% over the past year and facing heavy tax-loss harvesting pressure, making it an attractive long-term turnaround value play.",
      "ticker": "NFLX",
      "timeframe": "this video",
      "timestamp": "35:21"
@@ -13640,9 +13642,9 @@
      "action": "HOLD",
      "company": "The Honest Company, Inc.",
      "is_own_position": true,
-     "position_note": "Up 77% over the past year with strong cash balance.",
-     "price": "$4.66",
-     "rationale": "The company shows consistent execution, solid revenue growth, and zero debt, making it a reliable performer.",
+     "position_note": "Up $45,840 (+28.42%) total",
+     "price": "",
+     "rationale": "Executing well with over $100M in cash, no debt, and expanding profit margins regardless of macroeconomic headwinds.",
      "ticker": "HNST",
      "timeframe": "this video",
      "timestamp": "36:08"
@@ -13651,49 +13653,49 @@
      "action": "HOLD",
      "company": "SoFi Technologies, Inc.",
      "is_own_position": true,
-     "position_note": "Down 53% past year, scaling into a financial giant.",
-     "price": "$13.48",
-     "rationale": "SoFi continues to execute well operationally and is on a path to becoming a dominant financial institution.",
+     "position_note": "",
+     "price": "",
+     "rationale": "Consistently executing quarter after quarter toward becoming a major diversified financial giant under CEO Anthony Noto.",
      "ticker": "SOFI",
      "timeframe": "this video",
      "timestamp": "37:50"
     },
     {
-     "action": "ACCUMULATE",
+     "action": "HOLD",
      "company": "Amazon.com, Inc.",
      "is_own_position": true,
-     "position_note": "Total gain over $183k, core long-term position.",
+     "position_note": "Owns 1,555 shares valued at $402,402",
      "price": "",
-     "rationale": "Amazon is always a buy for the long term, though investors should maintain low expectations over the next 6 to 12 months.",
+     "rationale": "Considers Amazon a perpetual long-term buy; cautions investors to keep 6-12 month expectations modest while maintaining high 6-12 year expectations.",
      "ticker": "AMZN",
      "timeframe": "this video",
-     "timestamp": "38:25"
+     "timestamp": "38:24"
     }
    ],
-   "summary": "The creator reviews his portfolio performance, which is approaching $5 million, and discusses the broader macroeconomic picture including interest rates and housing. He explains the compounding effect of long-term investing, the reach of Bitcoin, and highlights CELH, ELF, RH, HONEST, and SOFI as key stock opportunities.",
+   "summary": "Jeremy provides an update on his public portfolio as it reaches $4.935 million, nearing the $5 million milestone and showing massive growth from $1.7 million three years ago. He highlights major single-day gains in core holdings including Celsius, AMD, and e.l.f. Beauty, while explaining how Bitcoin weakness creates broader market ripple effects through margin leverage and corporate balance sheets. Jeremy also details why impending December tax-loss harvesting will present major contrarian buying opportunities in beaten-down names, highlighting RH, Netflix, The Honest Company, SoFi, and Amazon as top long-term picks.",
    "topics": [
     "Portfolio Update",
-    "Bitcoin",
+    "Tax-Loss Harvesting",
     "Growth Stocks",
-    "Macroeconomics",
-    "Stock Analysis"
+    "Bitcoin Impact",
+    "Contrarian Investing"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
   "channel_title": "Financial Education",
   "duration_sec": 2371,
   "id": "mLZE5F2J6vc",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-12-04T08:09:15Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-04T21:06:08Z",
   "published_at": "2026-12-04T01:15:46Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/mLZE5F2J6vc/mqdefault.jpg",
   "title": "This 1 Stock is BOOMING‼️",
-  "tokens": 204321,
+  "tokens": 206856,
   "url": "https://www.youtube.com/watch?v=mLZE5F2J6vc"
  },
  "n1dXGMGkorY": {
