@@ -960,151 +960,152 @@
   "analysis": {
    "category": "Portfolio Update",
    "key_points": [
-    "Celsius dropped 9% after an investor conference indicated no short-term recovery for the brand.",
-    "Jeremy bought around $40,000 worth of stocks across five companies, including Netflix, Celsius, SoFi, RH, and Wynn Resorts.",
-    "He grades Salesforce's earnings report as a B, noting strong revenue growth offset by high interest expenses from debt used for share buybacks.",
-    "Jeremy rejects the notion that the market has definitively bottomed for the year, warning viewers to be prepared for volatility.",
-    "He highlights that Salesforce's agentic work units (AWUs) surged to 7.2 billion in Q3, demonstrating strong long-term AI-driven business growth."
+    "Celsius dropped ~9% after an investor chat; Jeremy remains a long-term bull and believes short-term struggles are expected.",
+    "If forced to sell one winning green position, Jeremy would choose Revolve (RVLV) over Estee Lauder (EL).",
+    "Warns that calling a market bottom right now is dangerous given potential December tax-loss harvesting selling pressure.",
+    "Cautioned that Big Tech (Hyperscalers) face heavy capex and depreciation cycles that could trigger sentiment hits.",
+    "Graded Salesforce's earnings report a 'B', noting massive share buybacks offset by surging interest expenses on debt, deciding to hold.",
+    "Executed roughly $40,000 across five stock buys: NFLX, CELH, SOFI, RH, and WYNN, keeping $360,000 cash on the sidelines."
    ],
-   "market_view": "Jeremy remains cautious about calling a market bottom for the year, advising investors to prepare for potential volatility while viewing any short-term market dips as long-term buying opportunities.",
+   "market_view": "He rejects overly bullish claims of a definitive market bottom, warning that December tax-loss harvesting and massive upcoming Big Tech capex could lead to continued volatility or selloffs, though he is prepared to buy dips with $360k cash.",
    "portfolio_snapshot": [],
-   "sentiment": "mixed",
+   "sentiment": "neutral",
    "stock_moves": [
     {
      "action": "ADD",
-     "company": "Celsius Holdings, Inc.",
+     "company": "Celsius Holdings",
      "is_own_position": true,
-     "position_note": "Bought 100 shares",
-     "price": "$32.22",
-     "rationale": "Bought more shares following the recent sharp price drop, maintaining long-term conviction in the brand.",
+     "position_note": "Bought 100 shares; executed trade shown at $32.225",
+     "price": "$32.225",
+     "rationale": "Views short-term brand weakness as already known and expects a longer-term turnaround; maintains multi-year high conviction.",
      "ticker": "CELH",
      "timeframe": "this video",
-     "timestamp": "41:48"
+     "timestamp": "41:57"
     },
     {
      "action": "ADD",
-     "company": "Netflix, Inc.",
+     "company": "Netflix",
      "is_own_position": true,
      "position_note": "Bought 200 shares",
-     "price": "$60.12",
-     "rationale": "Added to the position during recent deployment of cash.",
+     "price": "$60.124",
+     "rationale": "Part of roughly $40,000 in buys executed during market weakness.",
      "ticker": "NFLX",
      "timeframe": "this video",
-     "timestamp": "41:48"
+     "timestamp": "41:50"
     },
     {
      "action": "ADD",
-     "company": "SoFi Technologies, Inc.",
+     "company": "SoFi Technologies",
      "is_own_position": true,
      "position_note": "Bought 500 shares",
-     "price": "$13.83",
-     "rationale": "Bought more shares as part of his regular weekly deployment of cash.",
+     "price": "$13.835",
+     "rationale": "Added to existing position during market dip; considers it a core non-negotiable holding.",
      "ticker": "SOFI",
      "timeframe": "this video",
-     "timestamp": "41:48"
+     "timestamp": "42:35"
     },
     {
      "action": "ADD",
      "company": "RH",
      "is_own_position": true,
      "position_note": "Bought 100 shares",
-     "price": "$102.85",
-     "rationale": "Added to the position during his recent buying session.",
+     "price": "$102.855",
+     "rationale": "Executed buy as part of deploying dry powder into beaten-down stocks.",
      "ticker": "RH",
      "timeframe": "this video",
-     "timestamp": "41:48"
+     "timestamp": "42:39"
     },
     {
      "action": "ADD",
-     "company": "Wynn Resorts, Limited",
+     "company": "Wynn Resorts",
      "is_own_position": true,
      "position_note": "Bought 77 shares",
-     "price": "$82.44",
-     "rationale": "Added to his position as part of his deployment of available cash.",
+     "price": "$82.449",
+     "rationale": "Deployed capital into existing position.",
      "ticker": "WYNN",
      "timeframe": "this video",
-     "timestamp": "41:48"
+     "timestamp": "42:42"
     },
     {
      "action": "HOLD",
-     "company": "Salesforce, Inc.",
+     "company": "Salesforce",
      "is_own_position": true,
-     "position_note": "Holding existing position; not buying or selling more right now.",
+     "position_note": "Position already built; holding through volatility",
      "price": "",
-     "rationale": "Graded B due to solid revenue growth and massive share buybacks offset by rising interest expenses from debt.",
+     "rationale": "Earnings were a 'B' grade due to surging interest expense from debt-financed share buybacks, but low forward P/E and Agentforce growth make it worth holding.",
      "ticker": "CRM",
-     "timeframe": "long term",
-     "timestamp": "39:50"
+     "timeframe": "this video",
+     "timestamp": "39:52"
     },
     {
      "action": "HOLD",
-     "company": "Palantir Technologies Inc.",
+     "company": "Revolve Group",
      "is_own_position": true,
-     "position_note": "Holding remaining 1,000 shares after taking massive profits.",
+     "position_note": "Chosen as the stock he would sell if forced, but did not actually sell",
      "price": "",
-     "rationale": "Wants to let the remaining shares ride for the super long term as the company grows.",
+     "rationale": "Lacks long-term conviction compared to legacy brand Estee Lauder, though he likes the balance sheet.",
+     "ticker": "RVLV",
+     "timeframe": "this video",
+     "timestamp": "08:42"
+    },
+    {
+     "action": "HOLD",
+     "company": "The Estee Lauder Companies",
+     "is_own_position": true,
+     "position_note": "Up $87k in portfolio; non-negotiable hold over RVLV",
+     "price": "",
+     "rationale": "Believes the beauty brands are timeless and will endure for decades.",
+     "ticker": "EL",
+     "timeframe": "this video",
+     "timestamp": "08:44"
+    },
+    {
+     "action": "HOLD",
+     "company": "Palantir Technologies",
+     "is_own_position": true,
+     "position_note": "Holding remaining 1,000 shares",
+     "price": "",
+     "rationale": "Holding the final shares long-term after locking in large profits.",
      "ticker": "PLTR",
-     "timeframe": "long term",
-     "timestamp": "06:50"
+     "timeframe": "this video",
+     "timestamp": "06:51"
     },
     {
      "action": "HOLD",
-     "company": "Advanced Micro Devices, Inc.",
+     "company": "Advanced Micro Devices",
      "is_own_position": true,
-     "position_note": "Holding full position",
+     "position_note": "Plans to trim only after the next big semiconductor run",
      "price": "",
-     "rationale": "Views AMD as a strong long-term winner that rebounds strongly after every sell-off.",
+     "rationale": "Expects strong semiconductor demand and massive upside long term, potentially to $700-$1000+.",
      "ticker": "AMD",
-     "timeframe": "long term",
-     "timestamp": "21:10"
-    },
-    {
-     "action": "HOLD",
-     "company": "Amazon.com, Inc.",
-     "is_own_position": true,
-     "position_note": "Holding position",
-     "price": "",
-     "rationale": "Long-term position with strong growth potential over the next several years.",
-     "ticker": "AMZN",
-     "timeframe": "long term",
-     "timestamp": "19:40"
-    },
-    {
-     "action": "SELL",
-     "company": "Alphabet Inc.",
-     "is_own_position": true,
-     "position_note": "Recently sold entire position for an incredible profit.",
-     "price": "",
-     "rationale": "Took profits on a successful investment.",
-     "ticker": "GOOGL",
-     "timeframe": "recently",
-     "timestamp": "18:30"
+     "timeframe": "this video",
+     "timestamp": "07:24"
     }
    ],
-   "summary": "Jeremy Lefebvre discusses his recent stock purchases, Celcius's drop following its investor conference, and his reactions to Tom Lee's bullish outlook on the 2027 stock market. He breaks down Salesforce's earnings report, emphasizing its massive share buyback and rising interest expenses, and shares why he deploys cash strategically regardless of market fluctuations.",
+   "summary": "Jeremy reviews Celsius (CELH) falling after a fireside chat, reiterating that a brand recovery will take several quarters and his long-term thesis is intact. He discusses an X poll on which winner he'd sell if forced, selecting Revolve (RVLV). He reacts to CNBC commentary from Tom Lee and Jeremy Siegel, cautioning viewers against assuming market bottoms or an 'easy year' in 2027 due to December tax-loss harvesting and big tech capex risks. Finally, he breaks down Salesforce (CRM) earnings, deciding to hold, and shares five stock buys he executed totaling around $40,000.",
    "topics": [
-    "Stock Purchases",
-    "Celsius",
-    "Salesforce Earnings",
-    "Market Outlook",
-    "Share Buybacks"
+    "Tax-Loss Harvesting",
+    "Celsius Stock",
+    "Big Tech Capex",
+    "Earnings Reaction",
+    "Portfolio Buys"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UC12lnsYNt8_VthTNOuOGTmQ",
   "channel_title": "Jeremy Lefebvre Makes Money",
   "duration_sec": 2629,
   "id": "1vnSrOvMjNI",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-12-03T07:54:26Z",
+  "model": "gemini-flash-latest",
+  "processed_at": "2026-12-05T08:13:33Z",
   "published_at": "2026-12-03T02:23:56Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/1vnSrOvMjNI/mqdefault.jpg",
   "title": "It's crashing‼️",
-  "tokens": 226080,
+  "tokens": 226259,
   "url": "https://www.youtube.com/watch?v=1vnSrOvMjNI"
  },
  "2Te0UcehJMk": {
@@ -8014,6 +8015,157 @@
   "tokens": 181245,
   "url": "https://www.youtube.com/watch?v=PMPXANHKQRY"
  },
+ "PsoUPc09IAY": {
+  "analysis": {
+   "category": "Buy/Sell Decision",
+   "key_points": [
+    "Jeremy deployed over $60,000 into six stocks (CRM, NKE, NFLX, AXP, SOFI, and RH), leaving $300,000 in cash to deploy over the next month.",
+    "Expects aggressive tax-loss harvesting and institutional selling to continue for the next two weeks leading into the Christmas holidays.",
+    "Believes the selloff in Bitcoin and speculative tech creates negative wealth effects that could spill over into the broader economy if not contained by 2027.",
+    "Argues AMD offers better upside than NVDA if semiconductors rebound, as NVDA faces decelerating growth and executive distractions.",
+    "A massive 2027 rally could be sparked if big tech hyperscalers maintain reasonable CapEx expectations and the Fed signals inflation is defeated."
+   ],
+   "market_view": "Anticipates continued market pressure and tax-loss harvesting into mid-to-late December, but sees a strong potential setup for a 2027 market rally if Fed rate cuts and tech CapEx align favorably.",
+   "portfolio_snapshot": [],
+   "sentiment": "mixed",
+   "stock_moves": [
+    {
+     "action": "ADD",
+     "company": "Salesforce Inc.",
+     "is_own_position": true,
+     "position_note": "Bought 100 shares",
+     "price": "$179.64",
+     "rationale": "Added to Salesforce as institutions dump red SaaS positions for year-end tax-loss harvesting.",
+     "ticker": "CRM",
+     "timeframe": "this video",
+     "timestamp": "37:57"
+    },
+    {
+     "action": "ADD",
+     "company": "Nike Inc.",
+     "is_own_position": true,
+     "position_note": "Bought 100 shares",
+     "price": "$34.935",
+     "rationale": "Capitalized on extreme tax-loss harvesting pressure driving shares to deep discounts.",
+     "ticker": "NKE",
+     "timeframe": "this video",
+     "timestamp": "38:00"
+    },
+    {
+     "action": "ADD",
+     "company": "Netflix Inc.",
+     "is_own_position": true,
+     "position_note": "Bought 250 shares",
+     "price": "$58.19",
+     "rationale": "Took advantage of heavy year-end institutional selling in a widely held consumer franchise.",
+     "ticker": "NFLX",
+     "timeframe": "this video",
+     "timestamp": "38:05"
+    },
+    {
+     "action": "ADD",
+     "company": "American Express Co.",
+     "is_own_position": true,
+     "position_note": "Bought 30 shares",
+     "price": "$309.03",
+     "rationale": "Added to a dependable, high-cash-flow financial position outside the AI trade.",
+     "ticker": "AXP",
+     "timeframe": "this video",
+     "timestamp": "38:09"
+    },
+    {
+     "action": "ADD",
+     "company": "SoFi Technologies Inc.",
+     "is_own_position": true,
+     "position_note": "Bought 1,112 shares; position now at 10,000 shares total",
+     "price": "$12.9268",
+     "rationale": "Views SoFi as a phenomenal long-term buy after steep end-of-year pullback.",
+     "ticker": "SOFI",
+     "timeframe": "this video",
+     "timestamp": "38:12"
+    },
+    {
+     "action": "ADD",
+     "company": "RH",
+     "is_own_position": true,
+     "position_note": "Bought 35 shares",
+     "price": "$100.56",
+     "rationale": "Purchased additional shares of the luxury home retailer at depressed levels.",
+     "ticker": "RH",
+     "timeframe": "this video",
+     "timestamp": "38:33"
+    },
+    {
+     "action": "MENTION",
+     "company": "NVIDIA Corporation",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Points out NVDA's mounting headwinds from decelerating growth, circular financing scrutiny, and executive controversy.",
+     "ticker": "NVDA",
+     "timeframe": "this video",
+     "timestamp": "07:37"
+    },
+    {
+     "action": "MENTION",
+     "company": "Advanced Micro Devices Inc.",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Notes AMD acts like a leveraged call option on semiconductors and could outperform NVDA on any eventual rebound.",
+     "ticker": "AMD",
+     "timeframe": "this video",
+     "timestamp": "07:55"
+    },
+    {
+     "action": "MENTION",
+     "company": "Caterpillar Inc.",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Sees more potential downside toward $400 driven by tax-loss harvesting before it looks attractive.",
+     "ticker": "CAT",
+     "timeframe": "this video",
+     "timestamp": "12:08"
+    },
+    {
+     "action": "MENTION",
+     "company": "Oracle Corporation",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Observes severe continued decline driven by market skepticism regarding debt levels taken on for AI infrastructure.",
+     "ticker": "ORCL",
+     "timeframe": "this video",
+     "timestamp": "06:23"
+    }
+   ],
+   "summary": "Jeremy reacts to widespread market panic, specifically looking at severe selloffs in the AI trade, Bitcoin, and semiconductor stocks. He explains that year-end tax-loss harvesting and Wall Street institutional window dressing are amplifying downward pressure into late December. Despite the carnage, he views this volatility as an opportunity and invested over $60,000 across several beaten-down non-AI holdings while maintaining $300,000 in dry powder. He also analyzes clips from CNBC featuring Steve Weiss, Rick Rieder, and Lori Calvasina regarding the macro and AI debt outlook.",
+   "topics": [
+    "Market Crash",
+    "Tax-Loss Harvesting",
+    "AI Trade",
+    "Portfolio Buys",
+    "Federal Reserve"
+   ]
+  },
+  "analysis_version": 1,
+  "attempts": 1,
+  "channel_id": "UC12lnsYNt8_VthTNOuOGTmQ",
+  "channel_title": "Jeremy Lefebvre Makes Money",
+  "duration_sec": 2393,
+  "id": "PsoUPc09IAY",
+  "live_status": "none",
+  "method": "video",
+  "model": "gemini-flash-latest",
+  "processed_at": "2026-12-05T08:10:45Z",
+  "published_at": "2026-12-04T22:01:37Z",
+  "status": "ok",
+  "thumbnail": "https://i.ytimg.com/vi/PsoUPc09IAY/mqdefault.jpg",
+  "title": "Biggest Panic Selloff in years‼️",
+  "tokens": 207308,
+  "url": "https://www.youtube.com/watch?v=PsoUPc09IAY"
+ },
  "Q-WF5RdHpgw": {
   "analysis": {
    "category": "Portfolio Update",
@@ -12910,115 +13062,108 @@
   "analysis": {
    "category": "Portfolio Update",
    "key_points": [
-    "Reflecting on the legacy and teachings of Warren Buffett following his passing.",
-    "Reviewing portfolio gains and activity in AMD, Palantir, Meta, and Nike.",
-    "Analyzing Waymo's multi-year strategic partnership with AMD for embedded computing chips.",
-    "Reacting to Tom Lee's bullish prediction for the S&P 500 through 2027.",
-    "Reviewing Ed Yardeni's market outlook and consumer spending trends."
+    "Reflects on Warren Buffett's death and legacy, emphasizing long-term compound investing and staying the course through drawdowns.",
+    "Highlights AMD's partnership with Waymo for autonomous robotaxis, positioning AMD strongly in physical real-world AI computing.",
+    "Maintains high conviction in Palantir despite extreme valuation controversy, citing continuous enterprise deal signings and massive revenue growth.",
+    "Explains his decision to hold Nike despite being down nearly 48%, noting that competitors like Crocs, On, Hoka, and Lululemon have already peaked.",
+    "Analyzes Meta's new Muse AI assistant and its potential to unlock tens of billions in annual revenue by 2030.",
+    "Cautions against basing investment decisions on 12-month macro forecasts from Wall Street analysts."
    ],
-   "market_view": "The creator remains bullish on the long-term market and advises investors to focus on buying and holding great companies through market corrections.",
-   "portfolio_snapshot": [
-    {
-     "ticker": "AMD",
-     "weight_pct": 25.0
-    },
-    {
-     "ticker": "PLTR",
-     "weight_pct": 25.0
-    },
-    {
-     "ticker": "META",
-     "weight_pct": 25.0
-    },
-    {
-     "ticker": "NKE",
-     "weight_pct": 25.0
-    }
-   ],
+   "market_view": "Jeremy remains bullish long-term and advises investors to keep accumulating shares in great companies rather than trying to time 12-month market swings. Public account value stands at approximately $4.91 million.",
+   "portfolio_snapshot": [],
    "sentiment": "bullish",
    "stock_moves": [
     {
      "action": "HOLD",
      "company": "Advanced Micro Devices",
      "is_own_position": true,
-     "position_note": "",
+     "position_note": "Position valued at ~$1.18M",
      "price": "",
-     "rationale": "The creator holds AMD as a core long-term position and highlights its recent inclusion in Waymo's robotaxi fleet as a major catalyst.",
+     "rationale": "Waymo selected AMD chips for its autonomous robotaxi fleet, reinforcing AMD's long-term competitive moat in physical real-world AI computing.",
      "ticker": "AMD",
-     "timeframe": "",
+     "timeframe": "this video",
      "timestamp": "05:14"
-    },
-    {
-     "action": "HOLD",
-     "company": "e.l.f. Beauty",
-     "is_own_position": true,
-     "position_note": "",
-     "price": "",
-     "rationale": "The creator holds e.l.f. Beauty as part of the portfolio and notes steady gains despite volatility.",
-     "ticker": "ELF",
-     "timeframe": "",
-     "timestamp": "06:26"
     },
     {
      "action": "HOLD",
      "company": "Palantir Technologies",
      "is_own_position": true,
-     "position_note": "",
+     "position_note": "Position valued at ~$180K; up over 2,360% total gain",
      "price": "",
-     "rationale": "The creator holds Palantir and notes strong revenue growth and new enterprise deals driving share price gains.",
+     "rationale": "Palantir continues securing major enterprise multi-year deals like Bain Capital/FIS, maintaining rapid commercial growth despite a volatile and controversial high P/E valuation.",
      "ticker": "PLTR",
-     "timeframe": "",
-     "timestamp": "06:50"
+     "timeframe": "this video",
+     "timestamp": "06:52"
     },
     {
      "action": "HOLD",
      "company": "Meta Platforms",
      "is_own_position": true,
-     "position_note": "",
+     "position_note": "Position valued at ~$648K",
      "price": "",
-     "rationale": "The creator holds Meta as a steady climber and notes strong user growth and engagement for its AI-driven features.",
+     "rationale": "Meta's stock continues to steadily grind higher while its Muse AI agent adoption is accelerating, creating significant long-term monetization optionality.",
      "ticker": "META",
-     "timeframe": "",
-     "timestamp": "07:42"
+     "timeframe": "this video",
+     "timestamp": "07:44"
     },
     {
      "action": "HOLD",
      "company": "Nike",
      "is_own_position": true,
+     "position_note": "Position valued at ~$146K; down ~48%",
+     "price": "",
+     "rationale": "Refuses to sell at a major loss because Nike's enduring brand moats remain unmatched, while temporary competitors like Crocs, On, Deckers, and Lululemon have already peaked.",
+     "ticker": "NKE",
+     "timeframe": "this video",
+     "timestamp": "07:56"
+    },
+    {
+     "action": "HOLD",
+     "company": "e.l.f. Beauty",
+     "is_own_position": true,
+     "position_note": "Position valued at ~$191K",
+     "price": "",
+     "rationale": "Highlighted the stock's massive recovery from $49 less than six months ago to around $119, illustrating how rapidly sentiment can shift.",
+     "ticker": "ELF",
+     "timeframe": "this video",
+     "timestamp": "06:26"
+    },
+    {
+     "action": "MENTION",
+     "company": "Nvidia",
+     "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "The creator acknowledges that the Nike position has underperformed and lost significant value, but continues to hold.",
-     "ticker": "NKE",
-     "timeframe": "",
-     "timestamp": "07:55"
+     "rationale": "Discussed Jensen Huang testifying on Capitol Hill and the broader rotation in the AI hardware investment trade.",
+     "ticker": "NVDA",
+     "timeframe": "this video",
+     "timestamp": "52:18"
     }
    ],
-   "summary": "In this video, the creator discusses the passing of Warren Buffett and reflects on his massive influence on investing. He then reviews his portfolio's performance, highlighting major moves in AMD, Palantir, Meta, and Nike. Finally, he reacts to market commentary from Tom Lee and Ed Yardeni regarding the outlook for 2027 and broader economic trends.",
+   "summary": "Jeremy pays tribute to the passing of Warren Buffett and reflects on the timeless investing principles of thinking long-term and holding great companies. He reviews substantial single-day gains in his public portfolio positions, led by AMD's partnership with Waymo and strong moves in Palantir and Meta. He also addresses his losing position in Nike, outlining why he refuses to sell at a loss and expects brand dominance to outlast competitors. Finally, he reacts to market commentary from Tom Lee, Ed Yardeni, and Dan Ives, reiterating that investors should avoid obsessing over short-term index forecasts.",
    "topics": [
-    "Portfolio Update",
     "Warren Buffett",
-    "AMD",
-    "Palantir",
-    "Meta",
-    "Nike",
-    "Market Outlook"
+    "AI Stocks",
+    "Autonomous Driving",
+    "Market Commentary",
+    "Portfolio Update"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
   "channel_title": "Financial Education",
   "duration_sec": 3208,
   "id": "kZh7f6fmfN0",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-12-02T03:15:25Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-05T08:15:41Z",
   "published_at": "2026-12-02T01:59:33Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/kZh7f6fmfN0/mqdefault.jpg",
   "title": "Millions will be Made‼️",
-  "tokens": 274745,
+  "tokens": 276001,
   "url": "https://www.youtube.com/watch?v=kZh7f6fmfN0"
  },
  "kk5_a94VOS0": {
