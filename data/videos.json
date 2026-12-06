@@ -248,116 +248,128 @@
   "analysis": {
    "category": "Market Commentary",
    "key_points": [
-    "Nasdaq and major tech stocks have seen corrections of 10% or more, with some semiconductor names down 30% to 55% from their highs.",
-    "Intel's weak outlook on PC demand and spending has sparked broader fears across the semiconductor sector, though Jeremy considers Intel a low-quality company compared to leaders like AMD.",
-    "Big tech companies like Amazon and Google are significantly increasing their capital expenditures (CapEx) and debt to fund AI infrastructure.",
-    "Jeremy views current market weakness as a normal correction rather than the start of a multi-year bear market, drawing parallels to past pullbacks.",
-    "He prefers high-quality tech leaders like AMD, Amazon, Google, and Microsoft over weaker alternatives like Intel and Broadcom."
+    "The QQQ entered correction territory with a 10% decline from recent highs.",
+    "Semiconductor stocks plunged following weak guidance from Intel, which Jeremy considers a fundamentally inferior competitor to AMD.",
+    "Jeremy assigns roughly a 25% probability to a full market crash over the next 12 months, viewing the current drawdown as routine.",
+    "He predicts a 'rip rally' for top semiconductor names like AMD between November and April.",
+    "Among the Magnificent 7, Jeremy ranks Amazon as the top buy, followed closely by Meta and Alphabet, with Tesla as the worst buy.",
+    "Alphabet's earnings impressed Jeremy the most among mega-cap tech due to accelerating Google Cloud revenue growth."
    ],
-   "market_view": "The recent 10% tech correction is a normal pullback and a healthy buying opportunity for long-term investors, rather than a sign of a looming market crash.",
+   "market_view": "Views the 10% Nasdaq correction as normal volatility, estimating only a 25% chance of a full market crash and expecting high-quality tech and semiconductors to stage a strong rally into spring.",
    "portfolio_snapshot": [],
-   "sentiment": "mixed",
+   "sentiment": "bullish",
    "stock_moves": [
+    {
+     "action": "HOLD",
+     "company": "Advanced Micro Devices, Inc.",
+     "is_own_position": true,
+     "position_note": "Core semiconductor holding",
+     "price": "",
+     "rationale": "Has taken market share from Intel for years and has 3 to 4 years of massive guaranteed growth ahead.",
+     "ticker": "AMD",
+     "timeframe": "",
+     "timestamp": "25:35"
+    },
+    {
+     "action": "HOLD",
+     "company": "Alphabet Inc.",
+     "is_own_position": true,
+     "position_note": "Smaller position in public portfolio",
+     "price": "",
+     "rationale": "Walked away from the latest quarterly report feeling exceptionally bullish due to over 30% Google Cloud growth.",
+     "ticker": "GOOGL",
+     "timeframe": "",
+     "timestamp": "28:01"
+    },
+    {
+     "action": "HOLD",
+     "company": "The Honest Company, Inc.",
+     "is_own_position": true,
+     "position_note": "Targeting $5+ exit by year-end",
+     "price": "",
+     "rationale": "Believes the sell-off makes no sense and remains confident the stock will finish the year well above $5.",
+     "ticker": "HNST",
+     "timeframe": "",
+     "timestamp": "14:41"
+    },
     {
      "action": "MENTION",
      "company": "Intel Corporation",
      "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "Jeremy considers Intel a weak company that has dragged down the wider semiconductor sector due to slowing PC demand and lower guidance.",
+     "rationale": "Considers Intel a low-quality 'Kmart' business with deteriorating financials and ongoing market share losses.",
      "ticker": "INTC",
-     "timeframe": "this video",
-     "timestamp": "00:10"
+     "timeframe": "",
+     "timestamp": "09:23"
     },
     {
-     "action": "ACCUMULATE",
-     "company": "Advanced Micro Devices, Inc.",
-     "is_own_position": true,
-     "position_note": "Favored top-tier semiconductor holding alongside Micron.",
-     "price": "394",
-     "rationale": "Jeremy prefers AMD over Intel as a high-quality semiconductor holding with multi-year growth ahead.",
-     "ticker": "AMD",
-     "timeframe": "this video",
-     "timestamp": "05:32"
-    },
-    {
-     "action": "ACCUMULATE",
+     "action": "WATCH",
      "company": "Amazon.com, Inc.",
-     "is_own_position": true,
-     "position_note": "Top pick among mega-cap tech stocks.",
-     "price": "226",
-     "rationale": "Jeremy considers Amazon his number one buy despite near-term free cash flow pressure from heavy AI CapEx spending.",
+     "is_own_position": false,
+     "position_note": "Top pick among Mag 7",
+     "price": "",
+     "rationale": "Offers the best risk-reward among mega-cap tech, with AWS re-accelerating and high operating margins.",
      "ticker": "AMZN",
-     "timeframe": "this video",
-     "timestamp": "00:58"
+     "timeframe": "",
+     "timestamp": "27:45"
     },
     {
-     "action": "ACCUMULATE",
-     "company": "Alphabet Inc.",
-     "is_own_position": true,
-     "position_note": "Strong positive view after recent quarterly earnings.",
-     "price": "",
-     "rationale": "Jeremy is very bullish on Google following strong cloud and AI growth metrics, ranking it just behind Amazon.",
-     "ticker": "GOOGL",
-     "timeframe": "this video",
-     "timestamp": "07:05"
-    },
-    {
-     "action": "HOLD",
+     "action": "WATCH",
      "company": "Meta Platforms, Inc.",
-     "is_own_position": true,
-     "position_note": "Second favorite behind Amazon, though spending remains a concern.",
+     "is_own_position": false,
+     "position_note": "Ranked second in Mag 7",
      "price": "",
-     "rationale": "Jeremy holds Meta as a strong long-term buy despite concerns over aggressive infrastructure spending.",
+     "rationale": "Offers compelling valuation despite concerns around aggressive capital expenditures without direct near-term monetization.",
      "ticker": "META",
-     "timeframe": "this video",
+     "timeframe": "",
      "timestamp": "27:50"
     },
     {
-     "action": "ACCUMULATE",
-     "company": "Microsoft Corporation",
-     "is_own_position": true,
-     "position_note": "Expected double-digit annual returns.",
+     "action": "MENTION",
+     "company": "Tesla, Inc.",
+     "is_own_position": false,
+     "position_note": "Least preferred Mag 7 stock",
      "price": "",
-     "rationale": "Jeremy likes Microsoft as a solid, high-quality buy that should comfortably beat the broader market over the next few years.",
+     "rationale": "Views Tesla as by far the least interesting and least attractive buy among the Magnificent 7.",
+     "ticker": "TSLA",
+     "timeframe": "",
+     "timestamp": "27:08"
+    },
+    {
+     "action": "MENTION",
+     "company": "Microsoft Corporation",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Represents a solid buy capable of delivering mid-teens annualized returns over the next 4 to 5 years.",
      "ticker": "MSFT",
-     "timeframe": "this video",
+     "timeframe": "",
      "timestamp": "29:09"
     },
     {
-     "action": "HOLD",
+     "action": "MENTION",
      "company": "NVIDIA Corporation",
-     "is_own_position": true,
-     "position_note": "Trades at a reasonable forward P/E of around 20.",
+     "is_own_position": false,
+     "position_note": "",
      "price": "",
-     "rationale": "Jeremy considers Nvidia a decent holding with reasonable valuation and at least one more year of massive AI-driven growth.",
+     "rationale": "Trading at a reasonable forward PE near 20, but growth could moderate after one more strong year.",
      "ticker": "NVDA",
-     "timeframe": "this video",
-     "timestamp": "13:03"
-    },
-    {
-     "action": "HOLD",
-     "company": "Tesla, Inc.",
-     "is_own_position": true,
-     "position_note": "Least interesting of the major tech stocks discussed.",
-     "price": "",
-     "rationale": "Jeremy ranks Tesla as his least favorite among major growth picks due to valuation and near-term headwinds.",
-     "ticker": "TSLA",
-     "timeframe": "this video",
-     "timestamp": "27:09"
+     "timeframe": "",
+     "timestamp": "13:06"
     }
    ],
-   "summary": "Jeremy Lefebvre discusses the recent sharp tech sell-off, with major indices like the Nasdaq correcting around 10% and individual tech stocks down significantly. He reacts to reports on Intel's weak guidance and Amazon's massive capital expenditures, breaking down the broader market implications for semiconductor and mega-cap tech stocks. Despite near-term volatility and poor sentiment surrounding companies like Intel, Jeremy views the broader tech pullback as a normal correction and an opportunity for long-term investors rather than a market crash.",
+   "summary": "Jeremy Lefebvre analyzes a sharp market sell-off that pushed the Nasdaq (QQQ) into a 10% correction, reacting to CNBC coverage of Intel's drop and Amazon's earnings. He argues that broad semiconductor weakness caused by Intel's soft forecast is irrational, calling Intel a structurally weak company losing share to AMD. Jeremy outlines his perspective on Mag 7 opportunities, ranking Amazon as the best risk-reward followed by Meta and Alphabet, while calling Tesla the least appealing. Overall, he remains optimistic that semiconductors could see a strong rally between November and April despite near-term headwinds.",
    "topics": [
-    "Tech Selloff",
+    "Tech Correction",
     "Semiconductors",
-    "CapEx",
-    "AI Spending",
-    "Earnings Reaction"
+    "Earnings",
+    "Big Tech",
+    "Market Outlook"
    ]
   },
   "analysis_version": 1,
-  "attempts": 2,
+  "attempts": 3,
   "channel_id": "UC12lnsYNt8_VthTNOuOGTmQ",
   "channel_title": "Jeremy Lefebvre Makes Money",
   "duration_sec": 2197,
@@ -365,13 +377,13 @@
   "last_attempt_at": "2026-11-05T13:37:33Z",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-05T14:31:57Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-06T07:54:56Z",
   "published_at": "2026-10-30T20:13:50Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/-pK9xC1M7wE/mqdefault.jpg",
   "title": "Tech Stocks Plunge, Here’s What’s Next",
-  "tokens": 189216,
+  "tokens": 190362,
   "url": "https://www.youtube.com/watch?v=-pK9xC1M7wE"
  },
  "0KlPqyW4hZY": {
@@ -9611,144 +9623,167 @@
   "analysis": {
    "category": "Portfolio Update",
    "key_points": [
-    "Public portfolio reached $4.9 million with strong performance over the past three years.",
-    "Semiconductor stocks are experiencing a rotation as hedge funds reduce leverage and risk.",
-    "e.l.f. Beauty reported strong Q3 numbers with 51% net sales growth and raised 2027 guidance.",
-    "Amazon, Meta, and Alphabet are highlighted as top Magnificent Seven stocks to buy right now.",
-    "Shopify is praised as an extraordinary growth company with 32% revenue growth and strong Q3 performance."
+    "Jeremy's Public account hit $4.9M, up over $140k on the day amidst broad market strength led by the Dow and consumer stocks.",
+    "Semiconductor stocks are experiencing hedge fund de-leveraging and unfounded election-related data center fears, offering long-term buying opportunities.",
+    "Jeremy presents his AMD valuation model with a base case expecting $162B in revenue and a $1,000+ share price by 2029–2030.",
+    "e.l.f. Beauty received an 'A+' earnings grade with raised 2027 fiscal guidance; Jeremy maintains a 2026 exit target of $120–$140 and a $300–$500 long-term target.",
+    "Top 3 small-cap picks to buy now: The Honest Company (HNST), Revolve Group (RVLV), and The Cheesecake Factory (CAKE).",
+    "Top 3 Magnificent Seven stocks to buy now: Amazon (#1), Meta (#2), and Alphabet/Google (#3).",
+    "Shopify reported 32% revenue growth with strong Q4 guidance, making it Jeremy's top underrated mega-cap stock."
    ],
-   "market_view": "The overall market is showing strong momentum with the S&P 500 near all-time highs, though semiconductor stocks are facing a period of de-risking and unwinding of leverage.",
+   "market_view": "Jeremy remains highly bullish on broad market earnings power over the next 5 to 10 years, viewing current pullbacks in high-quality tech and semiconductor names as leverage shakeouts rather than structural deterioration. Total Public account value stands at approximately $4.90M.",
    "portfolio_snapshot": [
     {
-     "ticker": "AMZN",
-     "weight_pct": 8.35
-    },
-    {
-     "ticker": "META",
-     "weight_pct": 12.72
-    },
-    {
-     "ticker": "SHOP.TO",
+     "ticker": "SHOP",
      "weight_pct": 6.71
-    },
-    {
-     "ticker": "GOOG",
-     "weight_pct": 1.28
     }
    ],
    "sentiment": "bullish",
    "stock_moves": [
     {
-     "action": "ACCUMULATE",
+     "action": "HOLD",
      "company": "Advanced Micro Devices",
      "is_own_position": true,
-     "position_note": "Position value over $1.24M, 2,555 shares",
-     "price": "$489.78",
-     "rationale": "Strong compound annual growth potential with conservative base case targets showing attractive returns.",
+     "position_note": "Owns 2,555 shares valued at ~$1.25M",
+     "price": "",
+     "rationale": "Semiconductor weakness is a cyclical de-leveraging flush; long-term data center demand remains intact, and Jeremy's base-case model projects the stock reaching $1,000+ by 2029–2030.",
      "ticker": "AMD",
-     "timeframe": "long-term",
+     "timeframe": "this video",
      "timestamp": "02:27"
     },
     {
      "action": "HOLD",
-     "company": "e.l.f. Beauty",
+     "company": "e.l.f. Beauty, Inc.",
      "is_own_position": true,
-     "position_note": "Position value over $187k, 42,222 shares",
-     "price": "$118.75",
-     "rationale": "Exceptional revenue and net income growth with strong balance sheet and raised future guidance.",
+     "position_note": "Target price $120-$140 by end of 2026; $300-$500 long term",
+     "price": "",
+     "rationale": "Delivered outstanding 51% sales growth and raised fiscal 2027 outlook to over $2B in net sales; operating income surged 579% year-over-year.",
      "ticker": "ELF",
-     "timeframe": "long-term",
+     "timeframe": "this video",
      "timestamp": "19:15"
     },
     {
-     "action": "ACCUMULATE",
-     "company": "Amazon",
-     "is_own_position": true,
-     "position_note": "Position value over $413k, 1,555 shares",
-     "price": "$266.03",
-     "rationale": "Dominant e-commerce and AWS cloud business with high ROI on capital expenditures.",
-     "ticker": "AMZN",
-     "timeframe": "long-term",
-     "timestamp": "30:02"
-    },
-    {
-     "action": "ACCUMULATE",
-     "company": "Meta Platforms",
-     "is_own_position": true,
-     "position_note": "Position value over $630k, 1,000 shares",
-     "price": "$630.00",
-     "rationale": "Phenomenal growth rates and strong leadership, though tempered by staggering capital expenditures.",
-     "ticker": "META",
-     "timeframe": "long-term",
-     "timestamp": "32:44"
-    },
-    {
-     "action": "ACCUMULATE",
-     "company": "Alphabet",
-     "is_own_position": true,
-     "position_note": "Position value over $63k, 222 shares",
-     "price": "$287.30",
-     "rationale": "Search business remains strong, YouTube is performing amazingly, and Google Cloud growth is staggering.",
-     "ticker": "GOOG",
-     "timeframe": "long-term",
-     "timestamp": "33:59"
-    },
-    {
-     "action": "ACCUMULATE",
-     "company": "Shopify",
-     "is_own_position": true,
-     "position_note": "Position value over $75k, 6,711 shares",
-     "price": "$115.98",
-     "rationale": "Exceptional revenue growth of 32% and strong operating income growth making it a top tier execution company.",
-     "ticker": "SHOP.TO",
-     "timeframe": "long-term",
-     "timestamp": "36:35"
-    },
-    {
-     "action": "ACCUMULATE",
+     "action": "HOLD",
      "company": "The Honest Company",
      "is_own_position": true,
-     "position_note": "Position value over $187k, 42,222 shares",
-     "price": "$4.44",
-     "rationale": "Successfully turned the company to profitability with a strong balance sheet for a sub-$1B market cap stock.",
+     "position_note": "Targeting $5+ exit in 2026",
+     "price": "",
+     "rationale": "Ranked #1 small cap to buy; leadership has successfully restored profitability and balance sheet health, making it the best sub-$1B market cap play.",
      "ticker": "HNST",
-     "timeframe": "long-term",
+     "timeframe": "this video",
      "timestamp": "24:26"
     },
     {
-     "action": "ACCUMULATE",
+     "action": "HOLD",
      "company": "Revolve Group",
      "is_own_position": true,
-     "position_note": "Position value over $75k, 3,795 shares",
-     "price": "$19.98",
-     "rationale": "Strong net sales growth of 20% despite short-term expense pressures.",
+     "position_note": "Up ~$20k overall in Public account",
+     "price": "",
+     "rationale": "Ranked #2 small cap; despite a 'D' grade for recent margin compression from higher operational costs, top-line sales grew 20% and the balance sheet is exceptionally strong.",
      "ticker": "RVLV",
-     "timeframe": "long-term",
+     "timeframe": "this video",
      "timestamp": "25:38"
     },
     {
-     "action": "ACCUMULATE",
-     "company": "Cheesecake Factory",
+     "action": "HOLD",
+     "company": "The Cheesecake Factory",
      "is_own_position": true,
-     "position_note": "Position value over $375k, 3,250 shares",
-     "price": "$115.39",
-     "rationale": "Consistent dividend payments, strong portfolio of restaurant concepts, and solid financial growth.",
+     "position_note": "Up over $242k total in Public account",
+     "price": "",
+     "rationale": "Ranked #3 small cap; delivered an 'A+' earnings quarter with 14% revenue growth and 101% operating income growth while paying a dependable dividend.",
      "ticker": "CAKE",
-     "timeframe": "long-term",
+     "timeframe": "this video",
      "timestamp": "27:27"
+    },
+    {
+     "action": "HOLD",
+     "company": "Amazon.com, Inc.",
+     "is_own_position": true,
+     "position_note": "Ranked #1 Mag 7 stock to buy",
+     "price": "",
+     "rationale": "AWS and high-margin advertising deliver proven returns on invested capital, while e-commerce dominance continues unabated.",
+     "ticker": "AMZN",
+     "timeframe": "this video",
+     "timestamp": "30:01"
+    },
+    {
+     "action": "HOLD",
+     "company": "Meta Platforms, Inc.",
+     "is_own_position": true,
+     "position_note": "Ranked #2 Mag 7 stock to buy",
+     "price": "",
+     "rationale": "An outstanding compounder long-term, though massive CapEx commitments create near-term stock performance headwinds over the next 1–2 years.",
+     "ticker": "META",
+     "timeframe": "this video",
+     "timestamp": "32:44"
+    },
+    {
+     "action": "HOLD",
+     "company": "Alphabet Inc.",
+     "is_own_position": true,
+     "position_note": "Ranked #3 Mag 7 stock to buy",
+     "price": "",
+     "rationale": "Core search and YouTube remain exceptionally robust, while Google Cloud growth is accelerating at staggering rates.",
+     "ticker": "GOOG",
+     "timeframe": "this video",
+     "timestamp": "33:58"
+    },
+    {
+     "action": "HOLD",
+     "company": "Shopify Inc.",
+     "is_own_position": true,
+     "position_note": "#6 position in Patreon portfolio (~6.71% weight)",
+     "price": "",
+     "rationale": "Delivered 'Grade A' earnings with 32% revenue growth and raised Q4 guidance to low-30s percentage growth; Jeremy views it as the most overlooked $100B+ growth compounder.",
+     "ticker": "SHOP",
+     "timeframe": "this video",
+     "timestamp": "36:35"
+    },
+    {
+     "action": "MENTION",
+     "company": "Micron Technology",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Highlighted as part of the broader semiconductor selloff where leverage unwinding and margin calls have hit retail investors.",
+     "ticker": "MU",
+     "timeframe": "",
+     "timestamp": "05:11"
+    },
+    {
+     "action": "MENTION",
+     "company": "Intel Corporation",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Discussed as an example of semiconductor stock volatility and how quickly cyclical sentiment changes.",
+     "ticker": "INTC",
+     "timeframe": "",
+     "timestamp": "05:23"
+    },
+    {
+     "action": "MENTION",
+     "company": "NVIDIA Corporation",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Noted that despite massive multi-year gains, the stock has traded flat over the past year as market expectations stabilized.",
+     "ticker": "NVDA",
+     "timeframe": "",
+     "timestamp": "05:50"
     }
    ],
-   "summary": "Jeremy Lefebvre reviews his public portfolio performance, noting it has grown to $4.9M. He discusses the semiconductor sector, why past semiconductor winners may not repeat, and shares his top stock picks and analysis for AMD, e.l.f. Beauty, Shopify, Amazon, Meta, and Alphabet.",
+   "summary": "Jeremy updates viewers on his Public portfolio reaching $4.9M following a massive market rally and addresses recent volatility across semiconductor stocks. He explains why the pullback in semis like AMD, Micron, and Sandisk represents an overreaction to data center regulations and hedge fund de-risking, presenting his updated valuation models for AMD. In addition, Jeremy analyzes recent earnings reports for e.l.f. Beauty and Revolve, shares his top three small-cap stock picks, ranks his top three Magnificent Seven stocks to buy, and highlights Shopify as the most underrated mega-cap compounder.",
    "topics": [
-    "Semiconductor Stocks",
-    "Earnings Reports",
-    "Top Stock Picks",
-    "Portfolio Growth",
-    "Tech Stocks"
+    "Portfolio Update",
+    "Semiconductors",
+    "Earnings Reaction",
+    "Small Caps",
+    "Magnificent Seven"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
   "channel_title": "Financial Education",
   "duration_sec": 2346,
@@ -9756,13 +9791,13 @@
   "last_attempt_at": "2026-11-05T13:34:44Z",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-05T14:29:35Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-06T07:54:13Z",
   "published_at": "2026-11-05T01:27:57Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/XostOIXQ7Mw/mqdefault.jpg",
   "title": "My Stock just BLUE UP‼️",
-  "tokens": 202218,
+  "tokens": 203947,
   "url": "https://www.youtube.com/watch?v=XostOIXQ7Mw"
  },
  "YUzb-q54dk4": {
@@ -12185,70 +12220,71 @@
   "analysis": {
    "category": "Earnings Reaction",
    "key_points": [
-    "Alphabet reported stellar Q3 results with 25% revenue growth and explosive Google Cloud performance.",
-    "Cheesecake Factory beat expectations with a massive Q3 earnings report, strong margin expansion, and a solid restaurant expansion pipeline.",
-    "ServiceNow disappointed with rising costs and operating expenses, leading the creator to regret not selling the position sooner.",
-    "AMD remains a strong long-term AI play, and the creator plans to hold through any short-term noise.",
-    "Microsoft posted strong cloud revenue growth and heavy AI capex spending, though capex came in below analyst expectations."
+    "Jeremy admits he 'F'd up' by not completely exiting ServiceNow (NOW) after previously trimming, as operating income cratered 33% due to surging expenses.",
+    "Alphabet (GOOGL) reported 25% revenue growth with Google Cloud revenue doubling and cloud operating income more than tripling year-over-year.",
+    "Jeremy considers Alphabet undervalued at roughly 19x forward earnings and views the post-earnings sell-off as a long-term buying opportunity.",
+    "The Cheesecake Factory (CAKE) delivered an 'A+ quarter' with 14% revenue growth and operating income up 101%; Jeremy plans to hold it through 2030.",
+    "Jeremy favors Salesforce (CRM) over ServiceNow (NOW) due to more modest market expectations and superior margin discipline.",
+    "Microsoft (MSFT) reported 48% Azure growth, but Q1 capex slightly missed estimates due to third-party chip delivery delays, providing read-throughs for AMD."
    ],
-   "market_view": "The creator remains bullish on the broader mega-cap AI trade, noting that massive capex spending on AI infrastructure is yielding strong revenue results for major cloud and chip companies.",
+   "market_view": "Investors should focus on earnings call details, fundamentals, and financial statements rather than knee-jerk price action or short-term volatility.",
    "portfolio_snapshot": [],
-   "sentiment": "bullish",
+   "sentiment": "neutral",
    "stock_moves": [
-    {
-     "action": "HOLD",
-     "company": "Advanced Micro Devices",
-     "is_own_position": true,
-     "position_note": "",
-     "price": "",
-     "rationale": "The creator holds a large position in AMD, views it as a premier long-term AI stock, and treats short-term price dips as buying opportunities.",
-     "ticker": "AMD",
-     "timeframe": "",
-     "timestamp": ""
-    },
     {
      "action": "HOLD",
      "company": "Alphabet Inc.",
      "is_own_position": true,
-     "position_note": "",
+     "position_note": "Holds 222 shares valued at ~$71k; previously trimmed part of position",
      "price": "",
-     "rationale": "The creator is extremely bullish on Alphabet following stellar Q3 results, particularly in Google Cloud and search query growth.",
-     "ticker": "GOOG",
-     "timeframe": "",
-     "timestamp": ""
+     "rationale": "Google Cloud operating income tripled and revenue doubled, making the post-earnings crash an attractive long-term buying opportunity at ~19x forward P/E.",
+     "ticker": "GOOGL",
+     "timeframe": "this video",
+     "timestamp": "16:15"
     },
     {
      "action": "HOLD",
      "company": "ServiceNow, Inc.",
      "is_own_position": true,
-     "position_note": "",
+     "position_note": "Holds remaining 667 shares valued at ~$100k; plans to sell the rest",
      "price": "",
-     "rationale": "The creator is disappointed with ServiceNow's high valuation and rising expenses relative to its revenue growth, and plans to reduce the position further.",
+     "rationale": "Operating expenses grew out of control, causing operating profit to decline 33% and net income to fall 45%, prompting plans to exit the rest of the position.",
      "ticker": "NOW",
-     "timeframe": "",
-     "timestamp": ""
+     "timeframe": "this video",
+     "timestamp": "20:50"
     },
     {
      "action": "HOLD",
-     "company": "The Cheesecake Factory Incorporated",
+     "company": "The Cheesecake Factory Inc.",
      "is_own_position": true,
-     "position_note": "",
+     "position_note": "Holds position valued at ~$341k; intends to hold into the 2030s",
      "price": "",
-     "rationale": "The creator praises Cheesecake Factory's exceptional Q3 earnings report, margin expansion, and multi-year growth roadmap, intending to hold long-term.",
+     "rationale": "Delivered an outstanding quarter with 14% top-line growth and 101% operating income growth, with strong multi-year expansion upside from Flower Child.",
      "ticker": "CAKE",
-     "timeframe": "",
-     "timestamp": ""
+     "timeframe": "this video",
+     "timestamp": "28:30"
     },
     {
      "action": "HOLD",
      "company": "Salesforce, Inc.",
      "is_own_position": true,
-     "position_note": "",
+     "position_note": "Holds position valued at ~$257k",
      "price": "",
-     "rationale": "The creator prefers Salesforce over ServiceNow due to lower expectations and confidence in management.",
+     "rationale": "Prefers Salesforce over ServiceNow due to lower market expectations and higher confidence in Marc Benioff's leadership and cost controls.",
      "ticker": "CRM",
-     "timeframe": "",
-     "timestamp": ""
+     "timeframe": "this video",
+     "timestamp": "23:15"
+    },
+    {
+     "action": "HOLD",
+     "company": "Advanced Micro Devices, Inc.",
+     "is_own_position": true,
+     "position_note": "Holds 2,526 shares valued at ~$1.47M",
+     "price": "",
+     "rationale": "Remains high on AMD as a premier multi-year AI beneficiary through 2027, despite near-term revenue beats potentially being constrained by customer capex timing.",
+     "ticker": "AMD",
+     "timeframe": "this video",
+     "timestamp": "34:45"
     },
     {
      "action": "MENTION",
@@ -12256,24 +12292,34 @@
      "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "Discussed in the context of strong Azure cloud growth and heavy AI capital expenditures.",
+     "rationale": "Reported 48% Azure cloud growth, while capex came in below analyst projections due to delayed third-party chip deliveries.",
      "ticker": "MSFT",
      "timeframe": "",
-     "timestamp": ""
+     "timestamp": "32:51"
+    },
+    {
+     "action": "MENTION",
+     "company": "Palantir Technologies Inc.",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Praised Alex Karp and Palantir's ability to monetize AI with operating discipline, in contrast to ServiceNow's soaring expenses.",
+     "ticker": "PLTR",
+     "timeframe": "",
+     "timestamp": "24:40"
     }
    ],
-   "summary": "Jeremy Lefebvre reviews recent Q3 earnings reports for Alphabet, ServiceNow, Cheesecake Factory, and AMD. He analyzes Alphabet and Cheesecake Factory favorably, expressing long-term conviction, while expressing disappointment with ServiceNow's rising expenses and slowing acceleration. He also briefly discusses Microsoft's earnings and AI-related capital expenditure trends.",
+   "summary": "Jeremy reviews major earnings reports and reactions across tech and consumer stocks, addressing where he made a mistake in his portfolio. He expresses regret for not completely selling out of ServiceNow (NOW) before earnings, as runaway operating expenses caused net income and operating profit to drop sharply. In contrast, he views Alphabet's (GOOGL) post-earnings dip as a compelling buying opportunity given the massive growth in Google Cloud and AI infrastructure. He also reiterates his commitment to holding The Cheesecake Factory (CAKE) into the 2030s following an outstanding quarter, and evaluates what Microsoft and Big Tech capex figures mean for AMD.",
    "topics": [
-    "Earnings",
-    "Alphabet",
-    "ServiceNow",
-    "Cheesecake Factory",
-    "AMD",
-    "Microsoft"
+    "Earnings Reaction",
+    "Cloud Computing",
+    "AI Stocks",
+    "Portfolio Management",
+    "Tech Capex"
    ]
   },
   "analysis_version": 1,
-  "attempts": 2,
+  "attempts": 3,
   "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
   "channel_title": "Financial Education",
   "duration_sec": 2216,
@@ -12281,13 +12327,13 @@
   "last_attempt_at": "2026-11-06T07:08:14Z",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-06T19:35:10Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-06T07:55:45Z",
   "published_at": "2026-10-29T00:47:33Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/hZHvYGnaxGQ/mqdefault.jpg",
   "title": "I F’d up‼️",
-  "tokens": 190417,
+  "tokens": 192498,
   "url": "https://www.youtube.com/watch?v=hZHvYGnaxGQ"
  },
  "icM65FPixWU": {
@@ -13286,125 +13332,109 @@
  },
  "kolUQ5JgC0g": {
   "analysis": {
-   "category": "Stock Deep Dive",
+   "category": "Watchlist",
    "key_points": [
-    "December tends to bring volatility and potential pullbacks, which the creator views as an opportunity to deploy $400,000 in cash.",
-    "Wall Street forecasts for 2023 and 2024 were overly bearish and missed the actual strong market rallies, showing that short-term consensus is often wrong.",
-    "The creator shares six stocks he is excited to accumulate: Netflix, American Express, Celsius, The Honest Company, Restoration Hardware, and SoFi.",
-    "Long-term investing and compound growth matter far more than short-term monthly market fluctuations."
+    "Anticipates significant December tax-loss harvesting in heavily declined tech and consumer discretionary names.",
+    "Holds $400,000 in cash ready to aggressively deploy in December if market weakness materializes.",
+    "Believes a rough, volatile December would set up a healthier foundation for stock market gains in 2027.",
+    "Highlights strong Amazon sales ranks and upcoming investor conference catalysts for Celsius Holdings (CELH).",
+    "Reveals his 6 top stocks to buy in December: NFLX, AXP, CELH, HNST, RH, and SOFI.",
+    "Warns that consensus Wall Street year-end price targets have historically been wildly inaccurate."
    ],
-   "market_view": "The creator maintains a bullish long-term outlook while expecting a potentially choppy or rough December, which he sees as a healthy buying opportunity.",
-   "portfolio_snapshot": [
-    {
-     "ticker": "CELH",
-     "weight_pct": 0.0
-    },
-    {
-     "ticker": "HNST",
-     "weight_pct": 0.0
-    },
-    {
-     "ticker": "RH",
-     "weight_pct": 0.0
-    },
-    {
-     "ticker": "SOFI",
-     "weight_pct": 0.0
-    }
-   ],
-   "sentiment": "bullish",
+   "market_view": "Jeremy leans towards a down or volatile market in December due to aggressive tax-loss harvesting and fund rebalancing, with $400,000 cash ready to deploy. Total public account value shown is $4,781,245.38.",
+   "portfolio_snapshot": [],
+   "sentiment": "mixed",
    "stock_moves": [
     {
      "action": "ACCUMULATE",
-     "company": "Netflix, Inc.",
+     "company": "Celsius Holdings",
      "is_own_position": true,
-     "position_note": "Public account holding",
+     "position_note": "Holds 9,000 shares worth ~$289k in public account",
      "price": "",
-     "rationale": "Strong projected revenue and net income growth with solid multi-year compounding potential.",
+     "rationale": "Product sales remain strong, ranking near the top of Amazon beverage bestsellers, and upcoming investor conference appearances could serve as positive catalysts.",
+     "ticker": "CELH",
+     "timeframe": "December",
+     "timestamp": "35:54"
+    },
+    {
+     "action": "WATCH",
+     "company": "Netflix",
+     "is_own_position": false,
+     "position_note": "Targeting 20%+ CAGR even under a conservative bear-case scenario",
+     "price": "",
+     "rationale": "High upside potential driven by long-term revenue growth toward $78B by 2030 and strong net margins.",
      "ticker": "NFLX",
-     "timeframe": "",
+     "timeframe": "December",
      "timestamp": "33:04"
     },
     {
-     "action": "ACCUMULATE",
-     "company": "American Express Company",
-     "is_own_position": true,
-     "position_note": "Public account holding",
+     "action": "WATCH",
+     "company": "American Express",
+     "is_own_position": false,
+     "position_note": "Targeting 20%+ CAGR potential",
      "price": "",
-     "rationale": "A well-protected business model with strong earnings growth and significant long-term upside.",
+     "rationale": "Possesses a virtually irreplaceable premier brand and business model trading at attractive valuation multiples.",
      "ticker": "AXP",
-     "timeframe": "",
+     "timeframe": "December",
      "timestamp": "34:33"
     },
     {
      "action": "ACCUMULATE",
-     "company": "Celsius Holdings, Inc.",
+     "company": "The Honest Company",
      "is_own_position": true,
-     "position_note": "Public account holding",
+     "position_note": "Holds 44,444 shares worth ~$208k",
      "price": "",
-     "rationale": "Modest growth assumptions still yield a very attractive multi-year compound annual growth rate.",
-     "ticker": "CELH",
-     "timeframe": "",
-     "timestamp": "35:53"
-    },
-    {
-     "action": "ACCUMULATE",
-     "company": "The Honest Company, Inc.",
-     "is_own_position": true,
-     "position_note": "Public account holding",
-     "price": "",
-     "rationale": "Exploding profitability, strong balance sheet, and a path toward double-digit share prices.",
+     "rationale": "Strong financial turnaround with improving margins, an immaculate balance sheet, and explosive bottom-line potential making it a $10+ stock or buyout candidate.",
      "ticker": "HNST",
-     "timeframe": "",
-     "timestamp": "37:27"
+     "timeframe": "December",
+     "timestamp": "37:28"
     },
     {
      "action": "ACCUMULATE",
      "company": "RH",
      "is_own_position": true,
-     "position_note": "Public account holding",
+     "position_note": "Holds 1,000 shares worth ~$105k; looking to add aggressively if it falls into double digits ($80-$90)",
      "price": "",
-     "rationale": "Massive potential upside if the housing market thaws out over the next few years.",
+     "rationale": "Offers massive cyclical turnaround upside once housing and interest rate headwinds normalize over the multi-year horizon.",
      "ticker": "RH",
-     "timeframe": "",
-     "timestamp": "38:15"
+     "timeframe": "December",
+     "timestamp": "38:16"
     },
     {
      "action": "ACCUMULATE",
-     "company": "SoFi Technologies, Inc.",
+     "company": "SoFi Technologies",
      "is_own_position": true,
-     "position_note": "Public account holding",
+     "position_note": "Holds 8,888 shares worth ~$119k; happy to buy heavily in the $12-$13 range",
      "price": "",
-     "rationale": "A steal of a deal with a strong long-term business model despite short-term weakness.",
+     "rationale": "Views recent share price weakness as an attractive buying opportunity for a strong digital banking franchise.",
      "ticker": "SOFI",
-     "timeframe": "",
+     "timeframe": "December",
      "timestamp": "39:01"
     }
    ],
-   "summary": "The creator reviews his portfolio performance and discusses his outlook for December, highlighting historical market trends and his plan to deploy $400,000 if the market pulls back. He then breaks down six specific stocks he is excited to buy in December: Netflix, American Express, Celsius, The Honest Company, SoFi, and Restoration Hardware.",
+   "summary": "Jeremy reviews market performance heading into December, sharing his expectations for heightened volatility and significant tax-loss harvesting across heavily beaten-down large caps. He personally has $400,000 in cash ready to deploy if the market drops, preferring a pullback to set up an attractive entry for 2027. He highlights Celsius Holdings' recent strength and Amazon sales data, and shares six stocks he is most excited to purchase during December. Finally, he outlines his probabilistic market scenarios for the upcoming year and cautions viewers against placing faith in Wall Street analyst price targets.",
    "topics": [
     "Market Outlook",
-    "December Strategy",
-    "Stock Picks",
-    "Compound Interest",
-    "Portfolio Review"
+    "Tax-Loss Harvesting",
+    "Stocks to Buy",
+    "Portfolio Strategy"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
   "channel_title": "Financial Education",
   "duration_sec": 2385,
   "id": "kolUQ5JgC0g",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-12-01T02:50:01Z",
+  "model": "gemini-flash-latest",
+  "processed_at": "2026-12-06T07:52:38Z",
   "published_at": "2026-12-01T00:57:16Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/kolUQ5JgC0g/mqdefault.jpg",
   "title": "The Next huge Move is Coming‼️",
-  "tokens": 204944,
+  "tokens": 205995,
   "url": "https://www.youtube.com/watch?v=kolUQ5JgC0g"
  },
  "lZ57UuJOYYY": {
@@ -15951,36 +15981,59 @@
   "analysis": {
    "category": "Market Commentary",
    "key_points": [
-    "Retail investors have been dumping single stocks at the fastest pace since the 2020 COVID crash, largely driven by margin calls and fear.",
-    "The CBOE VIX index spiked nearly 70% in a single day, reflecting extreme market volatility.",
-    "Short-term stock fluctuations are heavily driven by election outcomes and sentiment rather than business fundamentals.",
-    "Long-term investors should maintain discipline, avoid margin, and focus on the multi-year growth of quality companies."
+    "A massive single-day plunge hit tech and semiconductor stocks, driving a 70% spike in the VIX and triggering widespread margin calls.",
+    "Data indicates retail investors dumped single stocks at the third-fastest single-day pace on record, trailing only March 2020.",
+    "Jeremy strongly warns against trading on margin or using leveraged products, noting that margin calls force selling at the worst possible times.",
+    "Short-term stock movements are dictated by sentiment, politics, and liquidity rather than quarterly earnings, but earnings dictate long-term performance.",
+    "Long-term AI computing needs and chip obsolescence mean demand for next-generation semiconductors and infrastructure will continue over the next decade."
    ],
-   "market_view": "The market is experiencing severe short-term volatility and fear driven by margin liquidations and election uncertainty, but long-term fundamentals for quality tech and semiconductor companies remain intact.",
+   "market_view": "In the near term, forced liquidations and margin calls could cause further downside or a severe flush, but long-term investors focusing on cash purchases and strong business fundamentals over a 5 to 10 year horizon will be rewarded.",
    "portfolio_snapshot": [],
    "sentiment": "mixed",
    "stock_moves": [
     {
-     "action": "MENTION",
-     "company": "Advanced Micro Devices",
-     "is_own_position": false,
-     "position_note": "",
+     "action": "HOLD",
+     "company": "Advanced Micro Devices, Inc.",
+     "is_own_position": true,
+     "position_note": "Target $1,000+ long term",
      "price": "",
-     "rationale": "Mentioned as part of the broader AI semiconductor sell-off, noting it is an attractive long-term buy despite short-term pressure.",
+     "rationale": "Believes AMD is an attractive long-term buy at $400 despite short-term downside risk toward $370-$380 from broader market selling pressure, projecting a $1,000+ share price over the multi-year AI cycle.",
      "ticker": "AMD",
-     "timeframe": "",
-     "timestamp": ""
+     "timeframe": "this video",
+     "timestamp": "25:52"
     },
     {
-     "action": "MENTION",
-     "company": "Micron Technology",
-     "is_own_position": false,
+     "action": "HOLD",
+     "company": "Celsius Holdings, Inc.",
+     "is_own_position": true,
      "position_note": "",
      "price": "",
-     "rationale": "Discussed as a cyclical memory stock experiencing heavy selling pressure.",
+     "rationale": "Held up relatively well during the sell-off after reporting earnings which he graded a 'B', noting better-than-expected revenue and maintaining a very optimistic multi-year outlook.",
+     "ticker": "CELH",
+     "timeframe": "this video",
+     "timestamp": "13:12"
+    },
+    {
+     "action": "WATCH",
+     "company": "Micron Technology, Inc.",
+     "is_own_position": false,
+     "position_note": "Interested if it drops to $500s or below",
+     "price": "",
+     "rationale": "Although generally avoiding cyclical memory chip producers, he finds the projected $350B-$450B in net income over the next two years compelling if the price drops to the $500s or $400s.",
      "ticker": "MU",
-     "timeframe": "",
-     "timestamp": ""
+     "timeframe": "this video",
+     "timestamp": "26:17"
+    },
+    {
+     "action": "WATCH",
+     "company": "Caterpillar Inc.",
+     "is_own_position": false,
+     "position_note": "Intriguing under $500",
+     "price": "",
+     "rationale": "Notes that Caterpillar will be a primary beneficiary of continuous data center construction and general infrastructure spending, making it very attractive if it falls below $500.",
+     "ticker": "CAT",
+     "timeframe": "this video",
+     "timestamp": "27:40"
     },
     {
      "action": "MENTION",
@@ -15988,58 +16041,36 @@
      "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "Highlighted as a major player in the AI trade that faces significant downside risk during broad tech contractions due to its high exposure.",
+     "rationale": "Highlights that Nvidia has experienced multiple 30% to 50% drawdowns during the AI run, noting it currently carries high downside risk if semiconductor capex moderates, even though compute demand remains structurally strong.",
      "ticker": "NVDA",
-     "timeframe": "",
-     "timestamp": ""
-    },
-    {
-     "action": "MENTION",
-     "company": "Palantir Technologies",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Mentioned as one of the growth stocks that got hit hard during the risk-off market sell-off.",
-     "ticker": "PLTR",
-     "timeframe": "",
-     "timestamp": ""
-    },
-    {
-     "action": "MENTION",
-     "company": "Shopify Inc.",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Discussed as part of the high-growth tech group experiencing severe drawdown.",
-     "ticker": "SHOP",
-     "timeframe": "",
-     "timestamp": ""
+     "timeframe": "this video",
+     "timestamp": "27:02"
     }
    ],
-   "summary": "In this video, Jeremy Lefebvre discusses the massive market sell-off, comparing retail investors' recent panic-selling to the March 2020 COVID crash. He analyzes the heavy drawdown in tech and AI-related stocks, emphasizing that short-term fear and margin calls dictate immediate price action rather than long-term fundamentals. He advises investors to focus on long-term time horizons and avoid leveraging up during volatile market downturns.",
+   "summary": "Jeremy reacts to a massive market sell-off in AI, semiconductor, and tech stocks, analyzing clips from Bloomberg and CNBC. He explains that the aggressive drawdown is heavily amplified by retail and institutional margin calls, forced liquidations, and panic selling. Rather than focusing on short-term price fluctuations or political headlines about data center regulations, he urges investors to avoid margin and stay focused on multi-year earnings fundamentals. He reviews how his own holdings performed during the bloodbath and discusses potential bargain price levels for high-conviction companies.",
    "topics": [
-    "Market Sell-off",
-    "Retail Investors",
-    "Margin Calls",
+    "Market Selloff",
     "AI Stocks",
-    "Volatility"
+    "Semiconductors",
+    "Margin Calls",
+    "Tech Stocks"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UC12lnsYNt8_VthTNOuOGTmQ",
   "channel_title": "Jeremy Lefebvre Makes Money",
   "duration_sec": 2843,
   "id": "sgawBWvCG2Y",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-06T07:05:25Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-06T07:53:26Z",
   "published_at": "2026-11-05T23:12:51Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/sgawBWvCG2Y/mqdefault.jpg",
   "title": "The Largest Move in your lifetime‼️",
-  "tokens": 243545,
+  "tokens": 245276,
   "url": "https://www.youtube.com/watch?v=sgawBWvCG2Y"
  },
  "skiruCmsaSQ": {
