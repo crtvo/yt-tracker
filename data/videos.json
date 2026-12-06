@@ -1295,119 +1295,98 @@
  },
  "2s6hZre4TJo": {
   "analysis": {
-   "category": "Stock Deep Dive",
+   "category": "Market Commentary",
    "key_points": [
-    "Falling 10-year Treasury yields can help boost interest rate-sensitive stocks.",
-    "SpaceX's projected CapEx increase to $35-40 billion is a massive positive for AI leaders like Nvidia.",
-    "Netflix reported an A+ quarter with strong revenue and operating income growth, making it a compelling buy.",
-    "Mike Wilson from Morgan Stanley suggests markets are in the final innings of the correction."
+    "Jeremy plans to heavily accumulate Netflix (NFLX) following its post-earnings after-hours sell-off, viewing its double-digit revenue growth and expanding operating margins as stellar.",
+    "Falling 10-year Treasury yields should provide major tailwinds for beaten-down real estate and rate-sensitive stocks like RH, which Jeremy expects could double over time.",
+    "SpaceX's capex forecast of $35B–$40B is significantly higher than Wall Street expectations, serving as a massive catalyst for Nvidia and the broader semiconductor industry.",
+    "Reacting to CNBC's Halftime Report, Jeremy strongly criticizes Micron (MU) for executing large share buybacks near cyclical peaks rather than hoarding cash to earn interest.",
+    "Jeremy anticipates that November and December will likely see a broad year-end momentum rally across equities, consistent with typical historical seasonality."
    ],
-   "market_view": "The market is in the final innings of a correction, and treasury yields moving down will create opportunities for growth and tech stocks.",
+   "market_view": "Jeremy remains bullish on equities heading into November and December, noting historical year-end seasonality favors momentum stocks and that lower Treasury yields will ignite rallies in rate-sensitive names.",
    "portfolio_snapshot": [],
    "sentiment": "bullish",
    "stock_moves": [
     {
-     "action": "ADD",
-     "company": "Netflix, Inc.",
+     "action": "ACCUMULATE",
+     "company": "Netflix",
      "is_own_position": true,
-     "position_note": "Buying more after hours at $64 and planning to continue buying.",
-     "price": "$64",
-     "rationale": "Netflix reported stellar A+ earnings with strong revenue and operating income growth.",
+     "position_note": "Planning to buy aggressively on post-earnings weakness through the remainder of the year",
+     "price": "",
+     "rationale": "Rated their quarter an A+ with revenue up 12% and net income surging 44%; believes Wall Street's reaction to conservative guidance provides an exceptional long-term buying opportunity.",
      "ticker": "NFLX",
-     "timeframe": "this video",
-     "timestamp": "07:05"
-    },
-    {
-     "action": "HOLD",
-     "company": "NVIDIA Corporation",
-     "is_own_position": true,
-     "position_note": "Up 2% after hours.",
-     "price": "",
-     "rationale": "Nvidia stands to be the biggest beneficiary of massive upcoming CapEx spending from companies like SpaceX.",
-     "ticker": "NVDA",
-     "timeframe": "this video",
-     "timestamp": "06:29"
-    },
-    {
-     "action": "MENTION",
-     "company": "Micron Technology, Inc.",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Mentioned during Halftime Report discussions on semiconductor pricing and valuation.",
-     "ticker": "MU",
-     "timeframe": "this video",
-     "timestamp": "00:56"
-    },
-    {
-     "action": "MENTION",
-     "company": "Lam Research Corporation",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Mentioned during a discussion on semiconductor stocks and upcoming earnings reports.",
-     "ticker": "LRCX",
-     "timeframe": "this video",
-     "timestamp": "19:37"
+     "timeframe": "recently and planning to buy more",
+     "timestamp": "07:11"
     },
     {
      "action": "ACCUMULATE",
-     "company": "Meta Platforms, Inc.",
+     "company": "RH",
      "is_own_position": true,
-     "position_note": "Increased position size recently.",
+     "position_note": "Recently bought shares",
      "price": "",
-     "rationale": "Meta is a product company that benefits from the AI CapEx cycle while maintaining a strong capital-intensive business model.",
-     "ticker": "META",
-     "timeframe": "this video",
-     "timestamp": "24:03"
-    },
-    {
-     "action": "HOLD",
-     "company": "Taiwan Semiconductor Manufacturing Company Limited",
-     "is_own_position": true,
-     "position_note": "One of his largest positions.",
-     "price": "",
-     "rationale": "Taiwan Semi is a core holding that benefits directly from semiconductor manufacturing demand.",
-     "ticker": "TSM",
-     "timeframe": "this video",
-     "timestamp": "24:54"
+     "rationale": "RH has been beaten down by high mortgage rates and a frozen housing market; falling 10-year yields should revive real estate activity and potentially cause the stock to double.",
+     "ticker": "RH",
+     "timeframe": "recent purchases",
+     "timestamp": "02:13"
     },
     {
      "action": "MENTION",
-     "company": "Dick's Sporting Goods, Inc.",
+     "company": "Nvidia",
      "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "Discussed as an ultimate consumer stock on Halftime Report.",
-     "ticker": "DKS",
-     "timeframe": "this video",
-     "timestamp": "30:50"
+     "rationale": "Identified as the primary beneficiary of surging AI infrastructure spending, specifically highlighted by SpaceX's $35B–$40B capex guidance.",
+     "ticker": "NVDA",
+     "timeframe": "",
+     "timestamp": "04:45"
+    },
+    {
+     "action": "MENTION",
+     "company": "Micron Technology",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Strongly disagrees with Micron using cash flow for share buybacks during cyclical peaks instead of building a high-yielding cash pile for cyclical downturns.",
+     "ticker": "MU",
+     "timeframe": "",
+     "timestamp": "21:10"
+    },
+    {
+     "action": "MENTION",
+     "company": "SoFi Technologies",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Noted that SoFi can execute in any interest rate environment, but lower yields should alleviate market skepticism regarding rate sensitivity.",
+     "ticker": "SOFI",
+     "timeframe": "",
+     "timestamp": "02:59"
     }
    ],
-   "summary": "Jeremy Lefebvre reacts to market commentary about treasury yields, rising CapEx in AI, and Netflix's earnings. He explains how 10-year Treasury yields going down can benefit certain cyclical stocks and discusses SpaceX's CapEx trajectory. He gives Netflix an A+ rating on its latest earnings and explains his strategy for buying Netflix and holding his tech positions.",
+   "summary": "Jeremy discusses the recent drop in 10-year Treasury yields and how interest-rate-sensitive stocks like RH could strongly benefit. He breaks down Netflix's latest earnings report, grading the numbers an 'A+' despite the stock selling off after hours, and declares his intention to aggressively accumulate shares. He also analyzes SpaceX's projected massive increase in AI capital expenditure, identifying semiconductor companies as prime beneficiaries. Finally, he reacts to CNBC panels featuring Morgan Stanley's Mike Wilson and Halftime Report traders discussing market breadth, AI sustainability, and Micron's capital allocation strategy.",
    "topics": [
-    "Interest Rates",
-    "AI Infrastructure",
     "Earnings Reaction",
-    "Tech Stocks",
-    "Market Correction"
+    "Interest Rates",
+    "Semiconductors",
+    "AI Stocks",
+    "Seasonality"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UC12lnsYNt8_VthTNOuOGTmQ",
   "channel_title": "Jeremy Lefebvre Makes Money",
   "duration_sec": 2030,
   "id": "2s6hZre4TJo",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-06T19:39:57Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-06T21:00:53Z",
   "published_at": "2026-10-21T02:15:32Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/2s6hZre4TJo/mqdefault.jpg",
   "title": "Emergency for 1 of my stocks‼️",
-  "tokens": 174805,
+  "tokens": 175878,
   "url": "https://www.youtube.com/watch?v=2s6hZre4TJo"
  },
  "31Q2K0f9kgU": {
@@ -3384,141 +3363,110 @@
  },
  "C2MEi_JFCG4": {
   "analysis": {
-   "category": "Portfolio Update",
+   "category": "Buy/Sell Decision",
    "key_points": [
-    "Market pullbacks and sell-offs are a healthy and necessary part of the long-term investing cycle.",
-    "AI spending and infrastructure build-out remain strong, with robust demand offsetting funding concerns.",
-    "Treasury yields pulling back below 5% and easing interest rates are viewed as positive developments for equities.",
-    "The creator took profits on ServiceNow and redeployed the proceeds into Netflix, American Express, and SoFi."
+    "Argues that a 20%+ correction in tech would be beneficial to eliminate reckless leverage and retail options speculation.",
+    "Trims roughly 555 shares of ServiceNow (NOW) for ~$87,000 in proceeds to lock in gains.",
+    "Reinvests proceeds by purchasing shares of Celsius (CELH), Netflix (NFLX), American Express (AXP), and The Honest Company (HNST).",
+    "Reacts to Tom Lee's view that the AI sell-off is a healthy near-term pullback rather than a bursting bubble.",
+    "Warns that semiconductor stocks face cyclical risks in 1-3 years once tech hyperscalers begin leveling off their massive AI capex spending.",
+    "Highlights severe weakness in consumer health and housing, noting pending home sales at multi-decade lows and guidance cuts across discretionary retail."
    ],
-   "market_view": "The creator views the current market correction as a healthy and normal cyclical event that presents long-term buying opportunities, expecting a broad rally once the near-term uncertainty passes.",
+   "market_view": "Jeremy believes a 20%+ Nasdaq sell-off would be healthy to purge speculative excess, but expects a post-election rally into year-end if historical seasonal patterns hold.",
    "portfolio_snapshot": [],
-   "sentiment": "bullish",
+   "sentiment": "mixed",
    "stock_moves": [
     {
-     "action": "MENTION",
-     "company": "RH",
-     "is_own_position": false,
-     "position_note": "",
+     "action": "TRIM",
+     "company": "ServiceNow",
+     "is_own_position": true,
+     "position_note": "Sold 555 shares (~$87,000 proceeds)",
      "price": "",
-     "rationale": "Mentioned as an example of a rare stock experiencing a massive gain recently.",
-     "ticker": "RH",
-     "timeframe": "",
-     "timestamp": "01:51"
+     "rationale": "Took substantial profits on a strong performer to redeploy capital into higher-conviction, long-term opportunities.",
+     "ticker": "NOW",
+     "timeframe": "this video",
+     "timestamp": "38:42"
     },
     {
-     "action": "MENTION",
-     "company": "Amazon",
-     "is_own_position": false,
-     "position_note": "",
+     "action": "ADD",
+     "company": "Celsius Holdings",
+     "is_own_position": true,
+     "position_note": "Bought 940 shares (~$31,490)",
      "price": "",
-     "rationale": "Discussed as his preferred choice for playing the AI and cloud wave over riskier options.",
-     "ticker": "AMZN",
-     "timeframe": "",
-     "timestamp": "02:49"
+     "rationale": "Strong conviction in the brand's multi-year growth trajectory, using proceeds from ServiceNow to accumulate shares.",
+     "ticker": "CELH",
+     "timeframe": "this video",
+     "timestamp": "39:18"
     },
     {
-     "action": "MENTION",
-     "company": "Advanced Micro Devices",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Discussed as a way to play the AI wave, though he prefers focusing on better risk-reward profiles.",
-     "ticker": "AMD",
-     "timeframe": "",
-     "timestamp": "02:59"
-    },
-    {
-     "action": "MENTION",
-     "company": "Meta Platforms",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Discussed as a higher-risk, higher-reward play in the AI space.",
-     "ticker": "META",
-     "timeframe": "",
-     "timestamp": "03:23"
-    },
-    {
-     "action": "BUY",
+     "action": "ADD",
      "company": "Netflix",
      "is_own_position": true,
-     "position_note": "Bought nearly $24,000 worth.",
+     "position_note": "Bought 37 shares (~$23,984)",
      "price": "",
-     "rationale": "Bought shares using proceeds from trimming ServiceNow, highlighting its long-term potential.",
+     "rationale": "Views Netflix as an elite long-term compounder and is eager to add to the position on market pullbacks.",
      "ticker": "NFLX",
      "timeframe": "this video",
      "timestamp": "38:54"
     },
     {
-     "action": "TRIM",
-     "company": "ServiceNow",
-     "is_own_position": true,
-     "position_note": "Sold 555 shares for about $87,000 in proceeds.",
-     "price": "",
-     "rationale": "Took a huge profit on ServiceNow to reallocate capital into other long-term stock ideas.",
-     "ticker": "NOW",
-     "timeframe": "this video",
-     "timestamp": "38:45"
-    },
-    {
-     "action": "BUY",
+     "action": "ADD",
      "company": "American Express",
      "is_own_position": true,
-     "position_note": "Bought $22,000 worth.",
+     "position_note": "Bought 85 shares (~$22,864)",
      "price": "",
-     "rationale": "Added to the position because it is a phenomenal company for the long term.",
+     "rationale": "Believes American Express is a phenomenal 5- to 10-year holding despite short-term consumer headwinds.",
      "ticker": "AXP",
      "timeframe": "this video",
      "timestamp": "39:00"
     },
     {
-     "action": "BUY",
-     "company": "Hims & Hers Health",
+     "action": "ADD",
+     "company": "The Honest Company",
      "is_own_position": true,
-     "position_note": "Bought $10,500 worth.",
+     "position_note": "Bought 2,425 shares (~$10,548)",
      "price": "",
-     "rationale": "Added to his position as part of his long-term growth stock strategy.",
-     "ticker": "HIMS",
+     "rationale": "Adding to his small-cap position for attractive long-term upside potential.",
+     "ticker": "HNST",
      "timeframe": "this video",
      "timestamp": "39:14"
     },
     {
-     "action": "BUY",
-     "company": "SoFi Technologies",
-     "is_own_position": true,
-     "position_note": "Bought $31,500 worth.",
+     "action": "MENTION",
+     "company": "NVIDIA",
+     "is_own_position": false,
+     "position_note": "",
      "price": "",
-     "rationale": "Bought more shares to build his long-term position in the fintech company.",
-     "ticker": "SOFI",
-     "timeframe": "this video",
-     "timestamp": "39:18"
+     "rationale": "Acknowledges Jensen Huang's bullishness on AI demand, but cautions that semiconductor suppliers will face severe cyclical downturns once capex growth eventually levels off.",
+     "ticker": "NVDA",
+     "timeframe": "",
+     "timestamp": "20:00"
     }
    ],
-   "summary": "Jeremy Lefebvre analyzes the recent market pullback, reacting to various news clips and discussing the current state of AI spending, interest rates, and housing. He emphasizes that drawdowns are a normal part of investing and shares his recent trades, which include buying Netflix, American Express, and SoFi while trimming Service Now.",
+   "summary": "Jeremy Lefebvre analyzes the recent volatility and tech sell-off, arguing that a 20%+ Nasdaq pullback would be healthy to reset investor discipline and flush out excess speculation. He reacts to commentary from Tom Lee on the AI pullback, Jensen Huang on AI demand and capital scarcity, Bloomberg analysis of the AI capex cycle, and weak housing data reflecting broader consumer strain. Concluding with his own portfolio activity, Jeremy shares that he trimmed a portion of his ServiceNow position for roughly $87,000 in profit and reallocated the capital into Netflix, American Express, Celsius, and The Honest Company.",
    "topics": [
-    "Market Pullback",
-    "AI Spending",
-    "Interest Rates",
-    "Portfolio Trades",
-    "Macroeconomics"
+    "Stock Purchases",
+    "AI Capex Cycle",
+    "Semiconductors",
+    "Market Correction",
+    "Consumer Health"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UC12lnsYNt8_VthTNOuOGTmQ",
   "channel_title": "Jeremy Lefebvre Makes Money",
   "duration_sec": 2393,
   "id": "C2MEi_JFCG4",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-06T19:37:53Z",
+  "model": "gemini-flash-latest",
+  "processed_at": "2026-12-06T20:55:56Z",
   "published_at": "2026-10-23T00:10:20Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/C2MEi_JFCG4/mqdefault.jpg",
   "title": "History is About to Be Made... [Stocks do this every 17 years]",
-  "tokens": 205806,
+  "tokens": 206986,
   "url": "https://www.youtube.com/watch?v=C2MEi_JFCG4"
  },
  "C4ypPDa-xsQ": {
@@ -8445,108 +8393,107 @@
   "analysis": {
    "category": "Portfolio Update",
    "key_points": [
-    "Reviews AMD position and performance in the public account.",
-    "Discusses Service Now and Salesforce earnings and growth expectations.",
-    "Analyzes Netflix fundamentals, past crashes, and future growth.",
-    "Evaluates Meta's current financial grade, high spending, and valuation.",
-    "Examines PayPal and why it differs from other value plays."
+    "Tempted to sell/trim ServiceNow (NOW) to take profits after a rapid 53%+ run-up and reallocate to higher-upside names.",
+    "Holding Salesforce (CRM) firmly as low analyst growth expectations and a modest P/E create an attractive risk/reward.",
+    "Views the Netflix (NFLX) double-digit selloff as an incredible long-term buying opportunity and plans to scale the position above $250k.",
+    "Predicts AMD could reach $1,000+ per share, buoyed by massive AI CapEx spending from companies like SpaceX and Meta.",
+    "Grades Meta's (META) latest numbers a 'D' due to surging expenses and CapEx, expecting the stock to remain range-bound ($575–$775) short term."
    ],
-   "market_view": "The market has mixed signals with high AI spending and some tech giants facing high capex, but strong growth opportunities remain.",
+   "market_view": "Jeremy notes that many Wall Street managers are trailing the market this year and will likely be forced to chase high-beta tech winners like AMD heading into year-end.",
    "portfolio_snapshot": [],
-   "sentiment": "mixed",
+   "sentiment": "bullish",
    "stock_moves": [
     {
      "action": "HOLD",
      "company": "Advanced Micro Devices",
      "is_own_position": true,
-     "position_note": "",
+     "position_note": "2,555 shares owned; position value ~$1.41M; up ~$1.13M (+395%)",
      "price": "",
-     "rationale": "The creator considers AMD a strong long-term holding and a must-own in any Wall Street portfolio.",
+     "rationale": "Jeremy believes AMD is a must-own beneficiary of expanding AI CapEx and GPU/CPU demand, with upside potential to $1,000+ per share, but will not buy more because his position is already very large.",
      "ticker": "AMD",
-     "timeframe": "",
-     "timestamp": ""
+     "timeframe": "this video",
+     "timestamp": "00:00"
     },
     {
      "action": "HOLD",
      "company": "ServiceNow",
      "is_own_position": true,
-     "position_note": "",
+     "position_note": "1,220 shares owned; position value ~$187k; up ~$65k (+53.7%); considering trimming/selling",
      "price": "",
-     "rationale": "ServiceNow has been a strong performer with significant gains, though the creator is tempted to start cashing out.",
+     "rationale": "The stock has pulled forward significant future gains rapidly; Jeremy is tempted to use it as an 'ATM machine' to fund other opportunities with better risk/reward.",
      "ticker": "NOW",
-     "timeframe": "",
-     "timestamp": ""
+     "timeframe": "this video",
+     "timestamp": "07:46"
     },
     {
      "action": "HOLD",
      "company": "Salesforce",
      "is_own_position": true,
-     "position_note": "",
+     "position_note": "1,065 shares owned; position value ~$257k; up ~$48k (+23%)",
      "price": "",
-     "rationale": "Salesforce is up significantly, but the creator is not tempted to sell any shares due to its low forward P/E and solid growth.",
+     "rationale": "Salesforce has very low bar analyst expectations, trades at an attractive forward P/E well under 20, and Jeremy has no desire to sell any shares.",
      "ticker": "CRM",
-     "timeframe": "",
-     "timestamp": ""
+     "timeframe": "this video",
+     "timestamp": "03:10"
     },
     {
-     "action": "WATCH",
+     "action": "ACCUMULATE",
      "company": "Netflix",
      "is_own_position": true,
-     "position_note": "Currently a $136k position, wants to scale it up to $250k or more.",
+     "position_note": "2,090 shares owned; position value ~$136k; currently down ~11.6%; aiming to build to $250k+",
      "price": "",
-     "rationale": "The creator sees Netflix as a strong buying opportunity and wants to increase his position size significantly.",
+     "rationale": "Jeremy considers the post-earnings double-digit drop a prime buying opportunity with strong business fundamentals, comparing the unwarranted panic to Netflix's 2012 crash.",
      "ticker": "NFLX",
-     "timeframe": "",
-     "timestamp": ""
-    },
-    {
-     "action": "HOLD",
-     "company": "PayPal Holdings",
-     "is_own_position": true,
-     "position_note": "",
-     "price": "",
-     "rationale": "The creator previously held PayPal for several years without major gains, drawing parallels to current value plays.",
-     "ticker": "PYPL",
-     "timeframe": "",
-     "timestamp": ""
+     "timeframe": "this video",
+     "timestamp": "18:27"
     },
     {
      "action": "HOLD",
      "company": "Meta Platforms",
      "is_own_position": true,
-     "position_note": "",
+     "position_note": "1,000 shares owned; position value ~$497k; up ~$400k (+610%)",
      "price": "",
-     "rationale": "Meta is facing high capex and spending pressures, making it range-bound in the short term, but remains a solid long-term hold.",
+     "rationale": "Jeremy grades the quarter a 'D' due to massive CapEx and expense growth, anticipating the stock will remain range-bound ($575–$775) in the near term, but he remains committed to holding long term.",
      "ticker": "META",
-     "timeframe": "",
-     "timestamp": ""
+     "timeframe": "this video",
+     "timestamp": "21:14"
+    },
+    {
+     "action": "HOLD",
+     "company": "RH",
+     "is_own_position": true,
+     "position_note": "Up 18.5% over the past week",
+     "price": "",
+     "rationale": "Briefly highlighted his recent buying of RH stock a couple of weeks ago and noted its strong 18.5% one-week gain.",
+     "ticker": "RH",
+     "timeframe": "a couple weeks ago",
+     "timestamp": "00:31"
     }
    ],
-   "summary": "In this video, the creator reviews his positions in AMD, Service Now, Salesforce, Netflix, Meta, and PayPal. He discusses profitability, revenue growth, and whether he plans to buy, hold, or sell shares of these major tech companies. He also touches on SpaceX's rising capex and market sentiment.",
+   "summary": "Jeremy provides an update on several key portfolio holdings following recent market developments and earnings reports. He reveals he is strongly tempted to take profits on ServiceNow (NOW) after rapid 50%+ gains, while remaining very comfortable holding Salesforce (CRM). He views the post-earnings double-digit plunge in Netflix (NFLX) as a major buying opportunity reminiscent of its 2012 crash and plans to expand his position significantly. Meanwhile, he highlights booming AI CapEx as a massive tailwind for AMD (projecting it could eventually reach $1,000+) while giving Meta's quarterly report a 'D' grade due to out-of-control expenses.",
    "topics": [
-    "AMD",
-    "ServiceNow",
-    "Salesforce",
-    "Netflix",
-    "Meta",
-    "PayPal"
+    "AI stocks",
+    "Earnings Reaction",
+    "Tech Stocks",
+    "Semiconductors",
+    "Portfolio Update"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
   "channel_title": "Financial Education",
   "duration_sec": 2295,
   "id": "QJKwg0ZknMM",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-06T19:39:05Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-06T20:59:06Z",
   "published_at": "2026-10-22T00:34:35Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/QJKwg0ZknMM/mqdefault.jpg",
   "title": "I might SELL this Stock‼️",
-  "tokens": 197019,
+  "tokens": 198785,
   "url": "https://www.youtube.com/watch?v=QJKwg0ZknMM"
  },
  "S-lKHrgpKec": {
@@ -9319,106 +9266,110 @@
  },
  "XGMoP5jVZz4": {
   "analysis": {
-   "category": "Stock Deep Dive",
+   "category": "Earnings Reaction",
    "key_points": [
-    "SoFi reported record Q3 results with adjusted revenue up 44 percent and member growth up 35 percent to 17.1 million.",
-    "The Cheesecake Factory delivered shocking Q3 results with comparable restaurant sales up 15.2 percent year-over-year.",
-    "Robinhood shares have been pulling back, but Jeremy maintains a bullish outlook on the company's long-term growth.",
-    "Reacting to Mike Wilson from Morgan Stanley, Jeremy reiterates that market pullbacks and clearing events represent buying opportunities."
+    "SoFi reported record Q3 revenue of $1.4B (+44% YoY) and adjusted EBITDA of $470M (+70% YoY), showcasing rapid member growth.",
+    "The Cheesecake Factory delivered blowout Q3 results with 15.2% comparable sales growth and net income surging 92% YoY.",
+    "Lefebvre believes The Cheesecake Factory stock is heading to $200+ over time, supported by a 10-year runway led by Flower Child expansion.",
+    "Robinhood received a 'D+' grade for its Q3 earnings due to operating expenses rising 16% and net income falling 14% YoY, though Lefebvre remains constructive on a 5-year horizon.",
+    "Reacting to Morgan Stanley's Mike Wilson, Lefebvre argues that market volatility and 'clearing events' present premier buying opportunities in beaten-down stocks."
    ],
-   "market_view": "Market pullbacks and clearing events are buying opportunities, and investors should look for beaten-down stocks with strong fundamentals.",
+   "market_view": "Lefebvre anticipates market chop and potential pullbacks over the next 12 to 24 months, viewing any corrections as prime buying opportunities particularly in beaten-down, high-quality growth names.",
    "portfolio_snapshot": [
     {
-     "ticker": "SOFI",
-     "weight_pct": 0.0
+     "ticker": "AMD"
     },
     {
-     "ticker": "CAKE",
-     "weight_pct": 7.0
+     "ticker": "SOFI"
+    },
+    {
+     "ticker": "AMZN"
+    },
+    {
+     "ticker": "PLTR"
+    },
+    {
+     "ticker": "RH"
+    },
+    {
+     "ticker": "ELF"
+    },
+    {
+     "ticker": "CAKE"
     }
    ],
    "sentiment": "bullish",
    "stock_moves": [
     {
      "action": "HOLD",
-     "company": "SoFi Technologies Inc.",
+     "company": "SoFi Technologies, Inc.",
      "is_own_position": true,
-     "position_note": "A top holding in his portfolio",
+     "position_note": "Owned in public portfolio; gained over $10,000 on earnings day",
      "price": "",
-     "rationale": "SoFi delivered impressive Q3 results and continues to scale its digital financial services business rapidly.",
+     "rationale": "Reported outstanding Q3 earnings with 44% revenue growth and strong member expansion; its asset-light model gives it a massive structural advantage over traditional brick-and-mortar banks.",
      "ticker": "SOFI",
-     "timeframe": "long-term",
-     "timestamp": "01:28"
-    },
-    {
-     "action": "ACCUMULATE",
-     "company": "The Cheesecake Factory Incorporated",
-     "is_own_position": true,
-     "position_note": "A top five holding in his portfolio",
-     "price": "",
-     "rationale": "Cheesecake Factory reported stellar Q3 results with robust comparable sales growth and strong margins.",
-     "ticker": "CAKE",
-     "timeframe": "current",
-     "timestamp": "16:50"
+     "timeframe": "this video",
+     "timestamp": "01:27"
     },
     {
      "action": "HOLD",
-     "company": "Robinhood Markets, Inc.",
+     "company": "The Cheesecake Factory Incorporated",
      "is_own_position": true,
-     "position_note": "",
+     "position_note": "Top 5 holding across portfolios; accounts for roughly 7% of public portfolio",
      "price": "",
-     "rationale": "Robinhood shows solid transaction-based revenue growth despite higher expenses, making it a solid long-term holding.",
+     "rationale": "Delivered shocking Q3 results with 15.2% comparable restaurant sales and net income up 92% YoY; Lefebvre has zero interest in selling and sees a clear path to $200+ per share.",
+     "ticker": "CAKE",
+     "timeframe": "this video",
+     "timestamp": "16:51"
+    },
+    {
+     "action": "WATCH",
+     "company": "Robinhood Markets, Inc.",
+     "is_own_position": false,
+     "position_note": "Considers it a buying opportunity only for investors with a 5-year time horizon",
+     "price": "",
+     "rationale": "Reported lackluster Q3 numbers with expenses outpacing revenue growth, but the underlying multi-year turnaround and margin expansion potential remain intact.",
      "ticker": "HOOD",
-     "timeframe": "current",
-     "timestamp": "01:59"
+     "timeframe": "this video",
+     "timestamp": "20:00"
     },
     {
-     "action": "MENTION",
+     "action": "HOLD",
      "company": "Advanced Micro Devices, Inc.",
-     "is_own_position": false,
-     "position_note": "",
+     "is_own_position": true,
+     "position_note": "Largest holding in public account; gained $74,000 in a single day",
      "price": "",
-     "rationale": "Mentioned as an example of a stock with significant portfolio value movement.",
+     "rationale": "Highlighted as a core position that rebounded strongly, demonstrating how quickly portfolio value recovers after short-term market pullbacks.",
      "ticker": "AMD",
-     "timeframe": "",
-     "timestamp": "01:03"
-    },
-    {
-     "action": "MENTION",
-     "company": "Amazon.com, Inc.",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Mentioned as part of his portfolio performance review.",
-     "ticker": "AMZN",
-     "timeframe": "",
-     "timestamp": "01:10"
+     "timeframe": "this video",
+     "timestamp": "01:02"
     }
    ],
-   "summary": "Jeremy Lefebvre analyzes recent quarterly earnings for SoFi and The Cheesecake Factory, while also discussing Robinhood's performance and reacting to comments from Morgan Stanley's Mike Wilson. He provides detailed fundamental analysis on SoFi and Cheesecake Factory, concluding both remain strong long-term buys despite recent market fluctuations.",
+   "summary": "Jeremy Lefebvre breaks down the latest earnings reports for SoFi Technologies, The Cheesecake Factory, and Robinhood. He reacts to interviews with SoFi CEO Anthony Noto and Morgan Stanley strategist Mike Wilson, emphasizing that market pullbacks create prime buying opportunities. Lefebvre highlights SoFi's asset-light advantages over legacy banks and celebrates explosive earnings results from The Cheesecake Factory, reaffirming both as high-conviction holdings.",
    "topics": [
-    "Earnings Reaction",
+    "Earnings",
     "Fintech",
-    "Restaurants",
-    "Market Commentary",
-    "Portfolio Update"
+    "Restaurant Stocks",
+    "Market Volatility",
+    "SoFi",
+    "Banking"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UC12lnsYNt8_VthTNOuOGTmQ",
   "channel_title": "Jeremy Lefebvre Makes Money",
   "duration_sec": 2396,
   "id": "XGMoP5jVZz4",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-06T19:35:51Z",
+  "model": "gemini-flash-latest",
+  "processed_at": "2026-12-06T20:48:37Z",
   "published_at": "2026-10-27T23:16:32Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/XGMoP5jVZz4/mqdefault.jpg",
   "title": "These 2 Stocks have UNLIMITED UPSIDE‼️",
-  "tokens": 205699,
+  "tokens": 207054,
   "url": "https://www.youtube.com/watch?v=XGMoP5jVZz4"
  },
  "Xe-ShzCXgtQ": {
@@ -10679,23 +10630,23 @@
  },
  "cbnnNew54IM": {
   "analysis": {
-   "category": "Portfolio Update",
+   "category": "Market Commentary",
    "key_points": [
-    "Portfolio value is sitting around $4.96 million, down slightly from $5.2 million recently.",
-    "Anthropic is going public under the ticker ANT with a massive $2 trillion valuation target, but Jeremy warns against its high cash burn and steep valuation.",
-    "Cheesecake Factory (CAKE) is viewed as an attractive, steady business trading at a lower forward P/E compared to peers like CAVA.",
-    "Wynn Resorts (WYNN) is flagged as a rare deep-value investment due to heavy sell-offs tied to geopolitical fears and Middle East headwinds.",
-    "Consumer sentiment remains very weak, and restaurant traffic is softening outside of top-tier operators."
+    "Anthropic is preparing an IPO targeting a $2T+ valuation, which Jeremy considers absurd given massive losses and compute obligations compared to Meta's $1.6T valuation.",
+    "The broader economy is seeing severe consumer weakness and restaurant closures, yet Cheesecake Factory (CAKE) is thriving and expanding high-growth concepts Flower Child and North Italia.",
+    "Jeremy predicts another major semiconductor bull run starting between November and April, with AMD potentially surging towards $1,000 as gains get pulled forward.",
+    "Wynn Resorts (WYNN) is heavily discounted due to Middle East conflict fears despite having minimal near-term debt maturities and a transformative UAE casino opening in 2027.",
+    "RH is Jeremy's newest position, which he is aggressively accumulating while pending home sales sit at 25-year lows."
    ],
-   "market_view": "The market is experiencing high AI hype and stretched valuations for newer entrants, while general consumer sentiment is near historic lows, creating pockets of deep value in beaten-down legacy stocks.",
+   "market_view": "The underlying consumer and housing economy is notably weak with consumer sentiment at historic lows, but Jeremy believes the stock market is forward-looking and anticipates another major bull run in semiconductors from November through April.",
    "portfolio_snapshot": [
     {
      "ticker": "CAKE",
-     "weight_pct": 7.2
+     "weight_pct": 7.21
     },
     {
      "ticker": "RH",
-     "weight_pct": 1.3
+     "weight_pct": 1.32
     }
    ],
    "sentiment": "mixed",
@@ -10704,105 +10655,93 @@
      "action": "MENTION",
      "company": "Anthropic",
      "is_own_position": false,
-     "position_note": "",
+     "position_note": "Targeting $2T+ valuation",
      "price": "",
-     "rationale": "Discussing its upcoming IPO at a massive $2 trillion valuation target with explosive revenue growth offset by heavy losses.",
+     "rationale": "Jeremy considers the potential $2T+ valuation completely irrational given its $80B+ net losses and massive non-cancellable cloud commitments compared to established profitable giants like Meta.",
      "ticker": "ANT",
      "timeframe": "",
-     "timestamp": ""
+     "timestamp": "04:47"
     },
     {
      "action": "HOLD",
      "company": "Meta Platforms",
      "is_own_position": true,
-     "position_note": "Owned across multiple purchase lots starting from 2022.",
+     "position_note": "Owns position; notes stock dropped 17.5% in the prior two weeks",
      "price": "",
-     "rationale": "Holding as a core portfolio anchor with a massive 1.6T market cap and dominance across Facebook, Instagram, WhatsApp, and Threads.",
+     "rationale": "Jeremy is bearish/neutral on Meta in the short term due to range-bound trading, but remains extremely bullish long term on its generational ecosystem (Facebook, Instagram, WhatsApp, Threads).",
      "ticker": "META",
      "timeframe": "long-term",
-     "timestamp": ""
+     "timestamp": "05:04"
     },
     {
      "action": "HOLD",
      "company": "The Cheesecake Factory",
      "is_own_position": true,
-     "position_note": "Accumulated shares since mid-2023 at various price points in the 30s.",
-     "price": "",
-     "rationale": "Holding as a highly resilient restaurant operator trading at a low forward P/E of roughly 23 compared to higher-valued peers like CAVA.",
+     "position_note": "Holds 3,257 shares valued at ~$357,922; average cost $40.75",
+     "price": "110.13",
+     "rationale": "Despite huge gains from the $30s, Jeremy refuses to sell because CAKE trades at a steep discount to peers like CAVA while possessing powerful nationwide growth drivers in Flower Child and North Italia.",
      "ticker": "CAKE",
-     "timeframe": "long-term",
-     "timestamp": ""
-    },
-    {
-     "action": "MENTION",
-     "company": "Cava Group",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Compared to Cheesecake Factory; while growing fast, its valuation is significantly richer with a forward P/E around 54.",
-     "ticker": "CAVA",
-     "timeframe": "",
-     "timestamp": ""
+     "timeframe": "holding long-term",
+     "timestamp": "20:20"
     },
     {
      "action": "HOLD",
      "company": "Advanced Micro Devices",
      "is_own_position": true,
-     "position_note": "Substantial existing position with zero intent to add short-term call options.",
+     "position_note": "Holds several million dollars across accounts; 1,337+ shares in public account",
      "price": "",
-     "rationale": "Holding long-term for the semiconductor bull run despite warning of short-term volatility and stretched expectations.",
+     "rationale": "He expects semiconductor stocks to experience another 1 to 3 bull runs before the capex cycle ends and sees a potential path to $1,000 if Q3 earnings deliver a shock-and-awe metric.",
      "ticker": "AMD",
-     "timeframe": "long-term",
-     "timestamp": ""
+     "timeframe": "holding long-term",
+     "timestamp": "37:43"
     },
     {
-     "action": "WATCH",
+     "action": "ACCUMULATE",
      "company": "Wynn Resorts",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Identified as a rare deep-value opportunity down over 40% in the past year due to unfair Middle East and geopolitical penalties.",
+     "is_own_position": true,
+     "position_note": "Actively buying and building position",
+     "price": "74.20",
+     "rationale": "Down over 41% due to Middle East conflict fears, Jeremy sees massive upside from their upcoming 2027 UAE resort and noted that the company successfully refinanced near-term debt out past 2030.",
      "ticker": "WYNN",
-     "timeframe": "",
-     "timestamp": ""
+     "timeframe": "next few months",
+     "timestamp": "47:48"
     },
     {
-     "action": "HOLD",
+     "action": "ACCUMULATE",
      "company": "RH",
      "is_own_position": true,
-     "position_note": "Position valued at over $65,000 in the public account.",
-     "price": "",
-     "rationale": "Holding through near-term debt maturity concerns as long-term margins and operating cash flows are projected to improve significantly.",
+     "position_note": "Holds 488 shares valued at ~$65,417; average cost $124.10",
+     "price": "135.72",
+     "rationale": "Jeremy is greedily accumulating RH as housing sentiment hits 25-year lows, expecting significant revenue and margin expansion over the next 1 to 2 years.",
      "ticker": "RH",
-     "timeframe": "long-term",
-     "timestamp": ""
+     "timeframe": "this video / actively buying",
+     "timestamp": "50:03"
     }
    ],
-   "summary": "Jeremy Lefebvre discusses portfolio performance, the current state of consumer sentiment and the restaurant industry, and evaluates the IPO prospects of Anthropic alongside stock opportunities in Meta, AMD, Cheesecake Factory, and Wynn Resorts. He warns of speculative AI valuations while highlighting select undervalued restaurant and semiconductor plays.",
+   "summary": "Jeremy reviews his multi-million dollar portfolio mindset, emphasizing a long-term real estate perspective over short-term stock fluctuations. He critiques the upcoming Anthropic IPO and its rumored $2T+ valuation, comparing it unfavorably to Meta's current market cap. Additionally, he analyzes why The Cheesecake Factory remains a deeply undervalued growth restaurant story compared to CAVA, outlines a path for AMD to reach $1,000 during an upcoming semiconductor bull run, and reveals why he is actively accumulating Wynn Resorts and RH amidst peak market pessimism.",
    "topics": [
-    "AI stocks",
-    "IPO",
-    "Restaurant stocks",
-    "Valuation",
-    "Consumer sentiment",
-    "Portfolio management"
+    "AI Bubble",
+    "Semiconductors",
+    "Restaurant Stocks",
+    "Contrarian Investing",
+    "Portfolio Mindset"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
   "channel_title": "Financial Education",
   "duration_sec": 3457,
   "id": "cbnnNew54IM",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-06T19:36:36Z",
+  "model": "gemini-flash-latest",
+  "processed_at": "2026-12-06T20:51:43Z",
   "published_at": "2026-10-27T00:50:51Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/cbnnNew54IM/mqdefault.jpg",
   "title": "Early Buyers of this 1 Stock is life changing‼️",
-  "tokens": 296211,
+  "tokens": 297941,
   "url": "https://www.youtube.com/watch?v=cbnnNew54IM"
  },
  "cbuXlvvfblA": {
@@ -13536,83 +13475,140 @@
   "analysis": {
    "category": "Market Commentary",
    "key_points": [
-    "The Nasdaq and numerous tech stocks experienced heavy losses in October.",
-    "The creator notes similarities between current market action and the difficult environment of 2018.",
-    "Despite market declines, the creator confirms he was actively buying stocks just before recording.",
-    "Mentions the performance and drops of major companies like SpaceX, Meta, AMD, and Micron."
+    "Tech and Nasdaq stocks faced heavy selling pressure, including steep drops in Meta, AMD, Micron, Amazon, Shopify, and Nvidia.",
+    "Select non-tech and enterprise holdings, including RH, Salesforce, ServiceNow, and Nike, showed strong counter-trend gains.",
+    "October volatility typically resolves around Halloween, paving the way for November and December rallies.",
+    "Investors should stay mentally prepared for a severe late-2018 drawdown scenario where selling lasted until late December.",
+    "Jeremy was actively buying stocks during the intraday dip."
    ],
-   "market_view": "The market is experiencing a notable pullback in October, similar to historical periods like 2018, but the creator views it as an opportunity rather than a cause for panic.",
+   "market_view": "October is seasonally volatile but often cleans up around Halloween for a strong November and December rally; however, investors should remain prepared for a potential extended sell-off reminiscent of 2018.",
    "portfolio_snapshot": [],
    "sentiment": "mixed",
    "stock_moves": [
     {
      "action": "MENTION",
-     "company": "Meta Platforms Inc.",
+     "company": "Meta Platforms",
      "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "Discussed as one of the stocks experiencing a significant drop of over 8% on the day.",
+     "rationale": "Mentioned as down over 8% during the tech sell-off.",
      "ticker": "META",
-     "timeframe": "today",
+     "timeframe": "",
      "timestamp": "00:24"
     },
     {
      "action": "MENTION",
-     "company": "Advanced Micro Devices Inc.",
+     "company": "Advanced Micro Devices",
      "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "Mentioned as being down 8% on the day.",
+     "rationale": "Mentioned dropping 8% on the day amid broad semiconductor weakness.",
      "ticker": "AMD",
-     "timeframe": "today",
-     "timestamp": "00:27"
+     "timeframe": "",
+     "timestamp": "00:26"
     },
     {
      "action": "MENTION",
-     "company": "Micron Technology Inc.",
+     "company": "Micron Technology",
      "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "Mentioned as being down 5.6% on the day.",
+     "rationale": "Noted down 5.6% during the tech slide.",
      "ticker": "MU",
-     "timeframe": "today",
-     "timestamp": "00:30"
+     "timeframe": "",
+     "timestamp": "00:29"
     },
     {
      "action": "MENTION",
-     "company": "Shopify Inc.",
+     "company": "Amazon.com",
      "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "Mentioned as being down significantly during the broader tech sell-off.",
-     "ticker": "SHOP.TO",
-     "timeframe": "today",
+     "rationale": "Mentioned down 5% as tech stocks took a beating.",
+     "ticker": "AMZN",
+     "timeframe": "",
+     "timestamp": "00:32"
+    },
+    {
+     "action": "MENTION",
+     "company": "Shopify",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Highlighted as being down huge during the session.",
+     "ticker": "SHOP",
+     "timeframe": "",
      "timestamp": "00:34"
+    },
+    {
+     "action": "MENTION",
+     "company": "NVIDIA",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Noted down huge amid the broad Nasdaq downturn.",
+     "ticker": "NVDA",
+     "timeframe": "",
+     "timestamp": "00:35"
+    },
+    {
+     "action": "MENTION",
+     "company": "RH",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Highlighted for surging 8.5% on the day and gaining 25-26% over the prior six trading sessions.",
+     "ticker": "RH",
+     "timeframe": "",
+     "timestamp": "00:45"
+    },
+    {
+     "action": "HOLD",
+     "company": "Salesforce",
+     "is_own_position": true,
+     "position_note": "",
+     "price": "",
+     "rationale": "Jeremy bought earlier in the year and notes the position continues to do phenomenally and make significant profits.",
+     "ticker": "CRM",
+     "timeframe": "",
+     "timestamp": "00:58"
+    },
+    {
+     "action": "HOLD",
+     "company": "ServiceNow",
+     "is_own_position": true,
+     "position_note": "",
+     "price": "",
+     "rationale": "Owned position performing strongly in the same winning manner as Salesforce.",
+     "ticker": "NOW",
+     "timeframe": "",
+     "timestamp": "01:05"
     }
    ],
-   "summary": "The creator discusses the significant downturn in the Nasdaq and various major tech stocks in October, drawing parallels to the challenging market conditions seen in late 2018. Despite the widespread red across the market, he shares that he has been actively buying stocks in the past 30 minutes. He also directs viewers to a previous video on the channel regarding potential stock sales and investment opportunities.",
+   "summary": "Jeremy reviews a sharp sell-off across Nasdaq and major tech stocks, contrasted with relative strength in select retail and enterprise names like RH, Salesforce, and ServiceNow. He explains that October volatility is typical and often resolves around Halloween heading into year-end rallies, though investors must stay mentally prepared for an extended drawdown like 2018. Jeremy shares that he took advantage of the market weakness by buying stocks during the session.",
    "topics": [
-    "Nasdaq correction",
-    "Tech stocks",
-    "Market downturn",
-    "Buying opportunities"
+    "tech sell-off",
+    "market correction",
+    "October volatility",
+    "buying the dip",
+    "Nasdaq"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
   "channel_title": "Financial Education",
   "duration_sec": 180,
   "id": "lxEwtPOZqOw",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-06T19:38:09Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-06T20:57:41Z",
   "published_at": "2026-10-22T18:56:08Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/lxEwtPOZqOw/mqdefault.jpg",
   "title": "Stocks are Tanking‼️ I just did this ✅",
-  "tokens": 18302,
+  "tokens": 19841,
   "url": "https://www.youtube.com/watch?v=lxEwtPOZqOw"
  },
  "mJrp04S7cB8": {
