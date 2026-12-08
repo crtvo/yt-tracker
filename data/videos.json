@@ -7865,6 +7865,322 @@
   "tokens": 193027,
   "url": "https://www.youtube.com/watch?v=OhOwkO34Ryw"
  },
+ "P0Rv65QwVGk": {
+  "analysis": {
+   "category": "Stock Deep Dive",
+   "key_points": [
+    "Many retail investors are panic selling stocks at heavy losses despite the broader market being up for the year.",
+    "Market corrections and crashes historically create generational wealth for disciplined investors who delay gratification.",
+    "Using leverage or margin during market downturns significantly increases the risk of complete portfolio wipeout.",
+    "The creator ranks his top 11 favorite stocks to buy right now, highlighting companies like Netflix, RH, and American Express.",
+    "Long-term investing in strong companies outperforms short-term emotional trading and speculation."
+   ],
+   "market_view": "The overall stock market is still up slightly for the year, but severe tax-loss selling and panic in high-flying sectors like AI and tech are causing immense pain for over-leveraged investors.",
+   "portfolio_snapshot": [],
+   "sentiment": "mixed",
+   "stock_moves": [
+    {
+     "action": "MENTION",
+     "company": "Tradr 2X Long S&NDK Daily ETF",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Mentioned as a leveraged ETF experiencing significant downside in the current market environment.",
+     "ticker": "SNXX",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "MENTION",
+     "company": "Direxion Daily Semiconductor Bull 3X Shares",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Discussed as an example of heavily beaten-down 3X leveraged semiconductor exposure.",
+     "ticker": "SOXL",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "MENTION",
+     "company": "SanDisk",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Mentioned as part of the severely impacted AI and semiconductor trade.",
+     "ticker": "SNDK",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "MENTION",
+     "company": "Bloom Energy Corporation",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Mentioned as part of the energy and data center plays seeing steep pullbacks.",
+     "ticker": "BE",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "MENTION",
+     "company": "GE Vernova Inc.",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Discussed among the energy infrastructure stocks experiencing recent pullbacks.",
+     "ticker": "GEV",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "MENTION",
+     "company": "Micron Technology",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Mentioned as a major memory chip player affected by recent sector-wide sell-offs.",
+     "ticker": "MU",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "MENTION",
+     "company": "IREN Limited",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Mentioned in the context of recent drawdowns in AI-adjacent and data center stocks.",
+     "ticker": "IREN",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "MENTION",
+     "company": "Nebius Group N.V.",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Discussed as an AI-related stock experiencing substantial downside pressure.",
+     "ticker": "NBIS",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "MENTION",
+     "company": "NVIDIA Corporation",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Mentioned as the bellwether AI stock that has seen significant correction from its highs.",
+     "ticker": "NVDA",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "ACCUMULATE",
+     "company": "Advanced Micro Devices",
+     "is_own_position": true,
+     "position_note": "",
+     "price": "",
+     "rationale": "The creator owns AMD shares and highlights it as a top stock to accumulate during pullbacks due to its strong positioning in the AI space.",
+     "ticker": "AMD",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "MENTION",
+     "company": "Taiwan Semiconductor Manufacturing",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Discussed as a key semiconductor manufacturer facing broader sector selling.",
+     "ticker": "TSM",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "MENTION",
+     "company": "Caterpillar Inc.",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Grouped into discussion regarding energy and data center infrastructure tailwinds.",
+     "ticker": "CAT",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "MENTION",
+     "company": "Oracle Corporation",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Mentioned in the context of cloud and data center infrastructure demand.",
+     "ticker": "ORCL",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "MENTION",
+     "company": "Tesla, Inc.",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Discussed as a high-profile stock that has underperformed over the past 5 years despite massive growth potential.",
+     "ticker": "TSLA",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "WATCH",
+     "company": "Netflix Inc.",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Ranked as the creator's #1 favorite stock to buy now for its low risk and strong long-term reward profile.",
+     "ticker": "NFLX",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "WATCH",
+     "company": "RH",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Ranked as the creator's #2 favorite stock to buy now, offering asymmetric upside if the housing market recovers.",
+     "ticker": "RH",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "WATCH",
+     "company": "American Express Company",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Ranked as the creator's #3 favorite stock to buy now as a reliable, sleep-well-at-night financial holding.",
+     "ticker": "AXP",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "ACCUMULATE",
+     "company": "Celsius Holdings, Inc.",
+     "is_own_position": true,
+     "position_note": "",
+     "price": "",
+     "rationale": "Ranked as the creator's #4 favorite stock to buy now; he reveals his public account holds accumulated shares and notes solid ongoing gains.",
+     "ticker": "CELH",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "ACCUMULATE",
+     "company": "SoFi Technologies, Inc.",
+     "is_own_position": true,
+     "position_note": "",
+     "price": "",
+     "rationale": "Ranked as the creator's #5 favorite stock to buy now; he shows his public account positions and views it as an emerging financial giant.",
+     "ticker": "SOFI",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "WATCH",
+     "company": "Amazon.com, Inc.",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Ranked as the creator's #6 favorite stock to buy now, though he warns of potential short-term Q1/Q2 volatility.",
+     "ticker": "AMZN",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "WATCH",
+     "company": "Meta Platforms, Inc.",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Ranked as the creator's #7 favorite stock to buy now, viewing it similarly to Amazon with strong long-term fundamentals.",
+     "ticker": "META",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "WATCH",
+     "company": "Wynn Resorts, Limited",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Ranked as the creator's #8 favorite stock to buy now, highlighting its cheap valuation relative to its physical properties.",
+     "ticker": "WYNN",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "WATCH",
+     "company": "Salesforce, Inc.",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Ranked as the creator's #9 favorite stock to buy now as a solid long-term enterprise software play.",
+     "ticker": "CRM",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "WATCH",
+     "company": "The Honest Company, Inc.",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Ranked as the creator's #10 favorite stock to buy now, praising its business model and management.",
+     "ticker": "HNST",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "WATCH",
+     "company": "Nike, Inc.",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Ranked as the creator's #11 favorite stock to buy now, noting it as a heavily discounted brand with long-term recovery potential.",
+     "ticker": "NKE",
+     "timeframe": "",
+     "timestamp": ""
+    }
+   ],
+   "summary": "Jeremy Lefebvre discusses the current stock market environment where many investors are panic-selling, while the broader S&P 500 and Nasdaq remain slightly positive for the year. He emphasizes that market corrections create multi-millionaires for those who hold strong companies and avoid the dangers of margin. He ranks his top 11 favorite stocks to buy now, featuring companies like Netflix, RH, American Express, Celsius, SoFi, Amazon, Meta, Wynn Resorts, Salesforce, The Honest Company, and Nike. He also warns about the high risks of using leverage during volatile downturns.",
+   "topics": [
+    "Market Correction",
+    "Stock Rankings",
+    "Margin Risk",
+    "Long-term Investing",
+    "AI Trade"
+   ]
+  },
+  "analysis_version": 1,
+  "attempts": 1,
+  "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
+  "channel_title": "Financial Education",
+  "duration_sec": 2848,
+  "id": "P0Rv65QwVGk",
+  "live_status": "none",
+  "method": "video",
+  "model": "gemini-flash-lite-latest",
+  "processed_at": "2026-12-08T02:22:04Z",
+  "published_at": "2026-12-08T00:37:59Z",
+  "status": "ok",
+  "thumbnail": "https://i.ytimg.com/vi/P0Rv65QwVGk/mqdefault.jpg",
+  "title": "They are Panic Selling at any price‼️",
+  "tokens": 245575,
+  "url": "https://www.youtube.com/watch?v=P0Rv65QwVGk"
+ },
  "PMPXANHKQRY": {
   "analysis": {
    "category": "Market Commentary",
