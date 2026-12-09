@@ -3827,6 +3827,244 @@
   "title": "I’m Buying this Stock Rapidly Today‼️ Market in Chaos",
   "url": "https://www.youtube.com/watch?v=DvV6-C0-AR4"
  },
+ "EDKHFut8smc": {
+  "analysis": {
+   "category": "Stock Deep Dive",
+   "key_points": [
+    "Analyzes multi-year bear and bull cycles in housing versus AI sectors.",
+    "Reviews CNBC commentary from Mike Wilson (Morgan Stanley) and Julian Emanuel (Evercore ISI) regarding market valuations and Fed policy.",
+    "Discusses the implications of AI spending, massive IPO valuations, and capital reallocation.",
+    "Names Celsius Holdings as his top confidence stock for outperformance heading toward 2027."
+   ],
+   "market_view": "The market is moving past peak fears of Fed tightening and macroeconomic shocks, entering a healthier cyclical expansion phase heading toward 2027.",
+   "portfolio_snapshot": [],
+   "sentiment": "bullish",
+   "stock_moves": [
+    {
+     "action": "HOLD",
+     "company": "Meta Platforms Inc",
+     "is_own_position": true,
+     "position_note": "Mentioned as part of the public account holdings.",
+     "price": "",
+     "rationale": "Held in the public portfolio as a strong AI leader, though subject to potential short-term valuation scrutiny.",
+     "ticker": "META",
+     "timeframe": "this video",
+     "timestamp": "00:15"
+    },
+    {
+     "action": "HOLD",
+     "company": "Palantir Technologies Inc",
+     "is_own_position": true,
+     "position_note": "Mentioned as part of the public account holdings.",
+     "price": "",
+     "rationale": "Part of the public portfolio benefiting from secular AI tailwinds.",
+     "ticker": "PLTR",
+     "timeframe": "this video",
+     "timestamp": "00:15"
+    },
+    {
+     "action": "HOLD",
+     "company": "Amazon.com Inc",
+     "is_own_position": true,
+     "position_note": "Mentioned as part of the public account holdings.",
+     "price": "",
+     "rationale": "Held as a core cloud and e-commerce infrastructure provider.",
+     "ticker": "AMZN",
+     "timeframe": "this video",
+     "timestamp": "00:15"
+    },
+    {
+     "action": "HOLD",
+     "company": "SoFi Technologies Inc",
+     "is_own_position": true,
+     "position_note": "Mentioned as part of the public account holdings.",
+     "price": "",
+     "rationale": "Maintained in the public account during market rotations.",
+     "ticker": "SOFI",
+     "timeframe": "this video",
+     "timestamp": "00:15"
+    },
+    {
+     "action": "HOLD",
+     "company": "Salesforce Inc",
+     "is_own_position": true,
+     "position_note": "Mentioned as part of the public account holdings.",
+     "price": "",
+     "rationale": "Held as a legacy tech enterprise software player.",
+     "ticker": "CRM",
+     "timeframe": "this video",
+     "timestamp": "00:15"
+    },
+    {
+     "action": "HOLD",
+     "company": "Estee Lauder Companies Inc",
+     "is_own_position": true,
+     "position_note": "Mentioned as part of the public account holdings.",
+     "price": "",
+     "rationale": "Maintained in the public portfolio.",
+     "ticker": "ESTE",
+     "timeframe": "this video",
+     "timestamp": "00:15"
+    },
+    {
+     "action": "HOLD",
+     "company": "Netflix Inc",
+     "is_own_position": true,
+     "position_note": "Mentioned as part of the public account holdings.",
+     "price": "",
+     "rationale": "Held in the public account.",
+     "ticker": "NFLX",
+     "timeframe": "this video",
+     "timestamp": "00:15"
+    },
+    {
+     "action": "HOLD",
+     "company": "Advanced Micro Devices Inc",
+     "is_own_position": true,
+     "position_note": "Discussed as his top conviction AI stock.",
+     "price": "",
+     "rationale": "Viewed as the top semiconductor play with a proven management team and massive multi-year roadmaps.",
+     "ticker": "AMD",
+     "timeframe": "this video",
+     "timestamp": "02:00"
+    },
+    {
+     "action": "MENTION",
+     "company": "RH",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Discussed as an example of a severe housing-related cyclical downturn.",
+     "ticker": "RH",
+     "timeframe": "past multi-year",
+     "timestamp": "04:13"
+    },
+    {
+     "action": "MENTION",
+     "company": "Whirlpool Corporation",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Mentioned to illustrate the brutal impact of the housing bust cycle.",
+     "ticker": "WHR",
+     "timeframe": "past multi-year",
+     "timestamp": "04:17"
+    },
+    {
+     "action": "MENTION",
+     "company": "Lennar Corporation",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Cited to show how homebuilder stocks have experienced steep multi-year drawdowns.",
+     "ticker": "LEN",
+     "timeframe": "past multi-year",
+     "timestamp": "04:22"
+    },
+    {
+     "action": "MENTION",
+     "company": "Enphase Energy Inc",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Used as an example of an over-hyped green energy stock suffering massive declines.",
+     "ticker": "ENPH",
+     "timeframe": "past multi-year",
+     "timestamp": "04:25"
+    },
+    {
+     "action": "MENTION",
+     "company": "KB Home",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Mentioned as part of the broader housing sector decline.",
+     "ticker": "KBH",
+     "timeframe": "past multi-year",
+     "timestamp": "04:40"
+    },
+    {
+     "action": "MENTION",
+     "company": "Pool Corporation",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Highlighted as another consumer discretionary housing-related casualty.",
+     "ticker": "POOL",
+     "timeframe": "past multi-year",
+     "timestamp": "04:44"
+    },
+    {
+     "action": "MENTION",
+     "company": "Fair Isaac Corporation",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Mentioned to highlight mortgage and credit-related industry downturns.",
+     "ticker": "FICO",
+     "timeframe": "past multi-year",
+     "timestamp": "04:48"
+    },
+    {
+     "action": "MENTION",
+     "company": "Toll Brothers Inc",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Compared to other housing stocks to show how high-end clientele resilience buffers luxury builders.",
+     "ticker": "TOL",
+     "timeframe": "past multi-year",
+     "timestamp": "09:34"
+    },
+    {
+     "action": "MENTION",
+     "company": "NVIDIA Corporation",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Discussed as a dominant AI chip leader experiencing high market expectations and volatility.",
+     "ticker": "NVDA",
+     "timeframe": "this video",
+     "timestamp": "12:35"
+    },
+    {
+     "action": "HOLD",
+     "company": "Celsius Holdings Inc",
+     "is_own_position": true,
+     "position_note": "Identified as his absolute top stock pick for 2027.",
+     "price": "",
+     "rationale": "Viewed as the most well-positioned growth stock with bottomed out pricing and strong operational recovery expected in the second half of next year.",
+     "ticker": "CELH",
+     "timeframe": "this video",
+     "timestamp": "37:00"
+    }
+   ],
+   "summary": "Jeremy Lefebvre discusses the recent market recovery, analyzing housing market cyclicality, AI spending cycles, and macro commentary from experts like Mike Wilson and Julian Emanuel. He evaluates various housing stocks, AI sector valuations, and market sentiment going into 2027. Ultimately, he highlights Celsius Holdings as his top stock pick for long-term growth and portfolio positioning.",
+   "topics": [
+    "AI stocks",
+    "Housing market",
+    "Market cycles",
+    "Macro commentary",
+    "Stock analysis"
+   ]
+  },
+  "analysis_version": 1,
+  "attempts": 1,
+  "channel_id": "UC12lnsYNt8_VthTNOuOGTmQ",
+  "channel_title": "Jeremy Lefebvre Makes Money",
+  "duration_sec": 2286,
+  "id": "EDKHFut8smc",
+  "live_status": "none",
+  "method": "video",
+  "model": "gemini-flash-lite-latest",
+  "processed_at": "2026-12-09T11:44:33Z",
+  "published_at": "2026-12-08T23:50:39Z",
+  "status": "ok",
+  "thumbnail": "https://i.ytimg.com/vi/EDKHFut8smc/mqdefault.jpg",
+  "title": "The 1 stock will change lives in 2027‼️",
+  "tokens": 197672,
+  "url": "https://www.youtube.com/watch?v=EDKHFut8smc"
+ },
  "EHbqQ8VANC8": {
   "analysis": {
    "category": "Portfolio Update",
@@ -11838,6 +12076,45 @@
   "title": "2 HYPER GROWTH STOCKS I just bought‼️",
   "tokens": 246203,
   "url": "https://www.youtube.com/watch?v=dwY2kV7fIyc"
+ },
+ "dybt6E2-gZE": {
+  "analysis": {
+   "category": "Education",
+   "key_points": [
+    "Your net worth and portfolio value explode significantly between years 15 and 25 of investing.",
+    "Starting with $10,000 and contributing $1,000 a month at a 15% return yields $690,000 by year 15, but over $3 million by year 25.",
+    "Starting your investing journey as early as possible is critical for capturing long-term compounding benefits.",
+    "Investors must avoid high-risk speculation and margin to protect their portfolios from catastrophic losses."
+   ],
+   "market_view": "The creator maintains an optimistic view on long-term market investing, stressing that consistent contributions and staying disciplined over 15 to 25 years will yield massive financial rewards.",
+   "portfolio_snapshot": [],
+   "sentiment": "bullish",
+   "stock_moves": [],
+   "summary": "Jeremy Lefebvre explains the compounding math of investing over time, demonstrating how a modest initial investment and monthly contribution can grow exponentially between years 15 and 25. He emphasizes the importance of starting early in your investment journey and maintaining long-term focus to achieve substantial wealth. The creator also promotes his previous videos covering similar investment opportunities.",
+   "topics": [
+    "Compounding Interest",
+    "Long-Term Investing",
+    "Net Worth Growth",
+    "Personal Finance",
+    "Investing Strategy"
+   ]
+  },
+  "analysis_version": 1,
+  "attempts": 1,
+  "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
+  "channel_title": "Financial Education",
+  "duration_sec": 180,
+  "id": "dybt6E2-gZE",
+  "live_status": "none",
+  "method": "video",
+  "model": "gemini-flash-lite-latest",
+  "processed_at": "2026-12-09T11:44:46Z",
+  "published_at": "2026-12-08T20:45:33Z",
+  "status": "ok",
+  "thumbnail": "https://i.ytimg.com/vi/dybt6E2-gZE/mqdefault.jpg",
+  "title": "Why your net worth explodes between year 15 and year 25 investing‼️",
+  "tokens": 17992,
+  "url": "https://www.youtube.com/watch?v=dybt6E2-gZE"
  },
  "eugYDXXxerU": {
   "attempts": 0,
