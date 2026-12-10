@@ -2479,6 +2479,134 @@
   "tokens": 190559,
   "url": "https://www.youtube.com/watch?v=7inC0Ui_NXY"
  },
+ "8K7Bq9MejhM": {
+  "analysis": {
+   "category": "Portfolio Update",
+   "key_points": [
+    "Jeremy deployed $100,000 into stocks during the market correction, noting that tax-loss harvesting and fear in the market create great long-term buying opportunities.",
+    "He discusses CNBC coverage of Nscale pausing construction on an Anthropic data center due to financing pressures and Nvidia's backstopping uncertainties.",
+    "He analyzes Mohamed El-Erian's commentary on the Fed, rate hikes, and the potential 'fat-tail' risks of a tech or cyber accident.",
+    "He shares his recent portfolio transactions in his public account, including buys in SoFi, RH, American Express, and Wynn Resorts."
+   ],
+   "market_view": "The market is experiencing a notable correction with the S&P down about 10% and Nasdaq down over 15%, which Jeremy views as a healthy opportunity to deploy capital into quality stocks rather than a sign of a severe structural crash.",
+   "portfolio_snapshot": [],
+   "sentiment": "bullish",
+   "stock_moves": [
+    {
+     "action": "BUY",
+     "company": "Celsius Holdings",
+     "is_own_position": true,
+     "position_note": "450 shares, ~$15,419",
+     "price": "$34.26",
+     "rationale": "Bought 450 shares during the market sell-off as part of deploying $100k of capital.",
+     "ticker": "CELH",
+     "timeframe": "this video",
+     "timestamp": "49:09"
+    },
+    {
+     "action": "BUY",
+     "company": "1-800-Flowers.com",
+     "is_own_position": true,
+     "position_note": "250 shares, ~$3,279",
+     "price": "$13.11",
+     "rationale": "Added 250 shares of the stock during the recent market pullback.",
+     "ticker": "FLWS",
+     "timeframe": "this video",
+     "timestamp": "49:12"
+    },
+    {
+     "action": "BUY",
+     "company": "American Express",
+     "is_own_position": true,
+     "position_note": "40 shares, ~$12,173",
+     "price": "$304.34",
+     "rationale": "Purchased 40 shares in the public account during the dip.",
+     "ticker": "AXP",
+     "timeframe": "this video",
+     "timestamp": "49:15"
+    },
+    {
+     "action": "BUY",
+     "company": "RH",
+     "is_own_position": true,
+     "position_note": "165 shares, ~$13,842",
+     "price": "$83.89",
+     "rationale": "Bought 165 shares as part of his strategy to buy heavily discounted equities.",
+     "ticker": "RH",
+     "timeframe": "this video",
+     "timestamp": "49:17"
+    },
+    {
+     "action": "BUY",
+     "company": "SoFi Technologies",
+     "is_own_position": true,
+     "position_note": "1,111 shares, ~$14,183",
+     "price": "$12.76",
+     "rationale": "Bought 1,111 shares of SoFi as part of his $100k deployment into cheap stocks.",
+     "ticker": "SOFI",
+     "timeframe": "this video",
+     "timestamp": "49:20"
+    },
+    {
+     "action": "MENTION",
+     "company": "NVIDIA",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Discussed in the context of AI data center financing challenges and backstopping uncertainties with Nscale.",
+     "ticker": "NVDA",
+     "timeframe": "",
+     "timestamp": "17:35"
+    },
+    {
+     "action": "MENTION",
+     "company": "Advanced Micro Devices",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Mentioned as an AI-related semiconductor stock experiencing significant pullback.",
+     "ticker": "AMD",
+     "timeframe": "",
+     "timestamp": "08:31"
+    },
+    {
+     "action": "MENTION",
+     "company": "Caterpillar",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Discussed regarding its long-term earnings and valuation multiples during market volatility.",
+     "ticker": "CAT",
+     "timeframe": "",
+     "timestamp": "15:33"
+    }
+   ],
+   "summary": "Jeremy Lefebvre reacts to a massive market drop where the S&P 500 is down about 10% and the Nasdaq is down 15.5% from recent highs. He explains why he deployed $100,000 into various stocks during the correction and discusses market commentary from CNBC guests like Mohamed El-Erian regarding Fed policy, inflation, and rate-hike expectations.",
+   "topics": [
+    "Market Correction",
+    "Tax-Loss Harvesting",
+    "Interest Rates",
+    "AI Stocks",
+    "Federal Reserve"
+   ]
+  },
+  "analysis_version": 1,
+  "attempts": 1,
+  "channel_id": "UC12lnsYNt8_VthTNOuOGTmQ",
+  "channel_title": "Jeremy Lefebvre Makes Money",
+  "duration_sec": 3000,
+  "id": "8K7Bq9MejhM",
+  "live_status": "none",
+  "method": "video",
+  "model": "gemini-flash-lite-latest",
+  "processed_at": "2026-12-10T23:13:59Z",
+  "published_at": "2026-12-10T22:37:42Z",
+  "status": "ok",
+  "thumbnail": "https://i.ytimg.com/vi/8K7Bq9MejhM/mqdefault.jpg",
+  "title": "1 in 27 year Market Move😳‼️",
+  "tokens": 257455,
+  "url": "https://www.youtube.com/watch?v=8K7Bq9MejhM"
+ },
  "97X9ww_4lUk": {
   "analysis": {
    "category": "Portfolio Update",
@@ -3024,110 +3152,120 @@
  },
  "BV_sNGqveGI": {
   "analysis": {
-   "category": "Portfolio Update",
+   "category": "Buy/Sell Decision",
    "key_points": [
-    "Public account value reached $5.14 million, up significantly over the past three years from around $1 million.",
-    "Discusses NVIDIA's massive $235 billion share buyback program and questions whether its current net margins near 60% are sustainable over the long term.",
-    "Covers AMD's $8.2 billion acquisition of World Labs to bolster its AI capabilities against NVIDIA.",
-    "Analyzes WTI Crude as the 'boss' of the market, noting how higher oil prices push bond yields and mortgage rates higher, which negatively impacts stocks.",
-    "Bought four stocks in his public portfolio: RH, Netflix, American Express, and Celsius Holdings."
+    "Public portfolio sits at $5,140,134 despite a $61,000+ daily decline led by pullbacks in AMD and Meta.",
+    "Jeremy strongly criticizes Nvidia's $235 billion share buyback program, arguing they should hoard cash ahead of an expected chip demand slowdown in 2028 rather than buy at peak valuation.",
+    "Praises AMD's $8.2 billion all-stock acquisition of World Labs to bolster spatial intelligence AI capabilities.",
+    "Notes that rising oil prices and surging Treasury yields are putting short-term pressure on stocks and pushing mortgage rates toward 8%.",
+    "Reveals four purchases made today: RH (100 shares), Netflix (200 shares), American Express (30 shares), and Celsius Holdings (25 shares)."
    ],
-   "market_view": "The public account is at $5.14 million. The market is mixed with oil and bond yields acting as a headwind for equities, though attractive cyclical buying opportunities exist for disciplined investors.",
+   "market_view": "Jeremy believes oil prices are currently controlling the market: higher oil pushes Treasury yields higher, which in turn pressures equity valuations. While the Nasdaq has been largely range-bound since May, he sees massive individual opportunities in unloved and cyclical stocks at multi-year lows.",
    "portfolio_snapshot": [],
    "sentiment": "mixed",
    "stock_moves": [
     {
      "action": "ADD",
-     "company": "Restoration Hardware",
+     "company": "RH",
      "is_own_position": true,
-     "position_note": "Bought 100 shares for $12,253.50.",
-     "price": "$122.54",
-     "rationale": "Considered a risky cyclical stock due to the housing market slowdown, but represents a phenomenal buying opportunity if the housing market recovers in the next few years.",
+     "position_note": "Bought 100 shares for $12,253.50",
+     "price": "122.54",
+     "rationale": "Believes the stock has potential to triple over the next 12 to 24 months if the housing market recovers, despite near-term risks from elevated mortgage rates.",
      "ticker": "RH",
      "timeframe": "this video",
      "timestamp": "28:27"
     },
     {
      "action": "BUY",
-     "company": "Netflix",
+     "company": "Netflix Inc",
      "is_own_position": true,
-     "position_note": "Bought 200 shares for $13,840.00.",
-     "price": "$69.20",
-     "rationale": "Bought under $70 with minimal perceived downside and high probability of 2x to 3x upside over the next 3 to 5 years.",
+     "position_note": "Bought 200 shares for $13,840.00",
+     "price": "69.20",
+     "rationale": "Views Netflix as having minimal downside risk with a high probability of doubling or tripling over a 3 to 5 year horizon at attractive forward multiples.",
      "ticker": "NFLX",
      "timeframe": "this video",
      "timestamp": "31:01"
     },
     {
      "action": "ADD",
-     "company": "American Express",
+     "company": "American Express Company",
      "is_own_position": true,
-     "position_note": "Bought 30 shares for $9,206.70.",
-     "price": "$306.89",
-     "rationale": "A top-tier business with a recurring revenue membership model, loyal customer base, and a favorite of Warren Buffett.",
+     "position_note": "Bought 30 shares for $9,206.70",
+     "price": "306.89",
+     "rationale": "Considers it a top-tier business trading at roughly 17x forward earnings with strong recurring membership revenue and high customer loyalty.",
      "ticker": "AXP",
      "timeframe": "this video",
-     "timestamp": "32:02"
+     "timestamp": "20:02"
     },
     {
      "action": "ADD",
-     "company": "Celsius Holdings",
+     "company": "Celsius Holdings Inc",
      "is_own_position": true,
-     "position_note": "Bought 25 shares for $710.93.",
-     "price": "$28.44",
-     "rationale": "Accumulating shares while the stock trades in the $27 to $32 range during a cyclical pullback.",
+     "position_note": "Bought 25 shares for $710.93",
+     "price": "28.44",
+     "rationale": "Continues accumulating shares while the stock trades range-bound between $27 and $32.",
      "ticker": "CELH",
      "timeframe": "this video",
-     "timestamp": "32:45"
+     "timestamp": "24:45"
     },
     {
      "action": "MENTION",
-     "company": "NVIDIA",
+     "company": "NVIDIA Corporation",
      "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "Announced the largest share buyback program in US history, bringing total buyback authorization to $235 billion.",
+     "rationale": "Criticizes their $235 billion share buyback authorization, predicting margins and growth will peak before a semiconductor demand slowdown in 2028.",
      "ticker": "NVDA",
-     "timeframe": "",
+     "timeframe": "this video",
      "timestamp": "04:20"
     },
     {
-     "action": "MENTION",
-     "company": "Advanced Micro Devices",
-     "is_own_position": false,
-     "position_note": "",
+     "action": "HOLD",
+     "company": "Advanced Micro Devices Inc",
+     "is_own_position": true,
+     "position_note": "Down $60,000+ in portfolio today",
      "price": "",
-     "rationale": "Announced an $8.2 billion deal to acquire AI company World Labs to compete with NVIDIA.",
+     "rationale": "Endorses CEO Lisa Su's decision to use stock to acquire World Labs for $8.2 billion to advance AMD's AI spatial intelligence footprint.",
      "ticker": "AMD",
-     "timeframe": "",
-     "timestamp": "16:03"
+     "timeframe": "this video",
+     "timestamp": "16:05"
+    },
+    {
+     "action": "HOLD",
+     "company": "The Cheesecake Factory Inc",
+     "is_own_position": true,
+     "position_note": "Portfolio position up over $4,200 today",
+     "price": "",
+     "rationale": "Highlights CAKE as one of his best-performing holdings currently holding up the portfolio.",
+     "ticker": "CAKE",
+     "timeframe": "this video",
+     "timestamp": "01:20"
     }
    ],
-   "summary": "Jeremy Lefebvre discusses his recent stock purchases, including RH, Netflix, American Express, and Celsius Holdings, highlighting why he views them as attractive long-term opportunities during market volatility. He also covers major macro themes like NVIDIA and AMD's massive AI strategies, oil price trends, and rising Treasury yields and mortgage rates. His public account value stands at $5.14 million.",
+   "summary": "Jeremy reviews his public portfolio performance as account value sits at $5.14 million following a down day driven by drops in AMD and Meta. He analyzes Nvidia's massive $235 billion buyback program authorization, criticizing it as poor capital allocation at the peak of a semiconductor cycle, while contrasting it positively with AMD's $8.2 billion stock acquisition of AI startup World Labs. He also shares his macro thesis that oil prices and Treasury yields are currently dictating market direction. Finally, Jeremy details four stock purchases he made today: RH, Netflix, American Express, and Celsius Holdings.",
    "topics": [
     "Portfolio Update",
-    "Stock Buy/Sell",
-    "NVIDIA Buyback",
-    "AMD AI Acquisition",
-    "Oil and Bond Yields",
-    "Market Commentary"
+    "Stock Purchases",
+    "Semiconductors",
+    "Share Buybacks",
+    "Treasury Yields"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
   "channel_title": "Financial Education",
   "duration_sec": 2032,
   "id": "BV_sNGqveGI",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-07T06:25:11Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-10T23:14:52Z",
   "published_at": "2026-09-28T23:16:16Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/BV_sNGqveGI/mqdefault.jpg",
   "title": "We have to make a BIG move NOW‼️",
-  "tokens": 175099,
+  "tokens": 176217,
   "url": "https://www.youtube.com/watch?v=BV_sNGqveGI"
  },
  "C-NCMpaGAaM": {
@@ -5630,77 +5768,83 @@
  },
  "JjllTy0wfhA": {
   "analysis": {
-   "category": "Stock Deep Dive",
+   "category": "Market Commentary",
    "key_points": [
-    "Consumer sentiment remains at historic lows compared to the optimism of the 2010s, driven by inflation and surging energy and gas prices.",
-    "Macroeconomic pressures, including high interest rates and the 10-year Treasury yield hitting multi-year highs, are weighing heavily on consumers and the housing market.",
-    "Legendary stocks like McDonald's, Nike, UPS, and Target have experienced significant pullbacks and multi-year underperformance, presenting potential buying opportunities.",
-    "Jeremy emphasizes that consumer and investor pessimism creates a challenging environment, but long-term investors should focus on building quality portfolios rather than worrying about short-term market noise."
+    "Jeremy's public portfolio was down roughly 0.7% on the day, outperforming the Nasdaq's 1.13% decline.",
+    "Consumer sentiment remains near historic lows due to cumulative inflation in essentials like gas, diesel, and food.",
+    "The 2010s economy allowed broad upward mobility across income classes, whereas the 2020s economy heavily favors top-tier earners while the middle class feels pinched.",
+    "Multiple legendary legacy brands (NKE, UPS, TGT, F, VZ, SBUX) have posted negative returns over the past 5 years.",
+    "McDonald's (MCD) has plunged over 30% since March, trading at an 18.5 forward P/E and a 3.24% dividend yield, but margin compression poses short-term risk."
    ],
-   "market_view": "The market environment is challenging with low consumer sentiment and sticky inflation, but long-term investors should focus on finding great opportunities in beaten-down legendary stocks.",
-   "portfolio_snapshot": [
-    {
-     "ticker": "PLTR",
-     "weight_pct": 0.0
-    },
-    {
-     "ticker": "CRM",
-     "weight_pct": 0.0
-    },
-    {
-     "ticker": "CAKE",
-     "weight_pct": 0.0
-    },
-    {
-     "ticker": "META",
-     "weight_pct": 0.0
-    }
-   ],
+   "market_view": "Jeremy is cautiously constructive near term depending on oil prices; lower crude could ease treasury yields and Fed rate hike fears. Longer term, he expects market volatility around major 2027 CapEx forecasts from hyperscalers.",
+   "portfolio_snapshot": [],
    "sentiment": "mixed",
    "stock_moves": [
     {
      "action": "HOLD",
      "company": "Palantir Technologies",
      "is_own_position": true,
-     "position_note": "",
+     "position_note": "Up $6,800 on the day",
      "price": "",
-     "rationale": "Palantir is part of Jeremy's existing portfolio, contributing positively to his daily gains during market volatility.",
+     "rationale": "Helped protect his portfolio on a down market day.",
      "ticker": "PLTR",
-     "timeframe": "",
+     "timeframe": "this video",
      "timestamp": "00:27"
+    },
+    {
+     "action": "HOLD",
+     "company": "ServiceNow",
+     "is_own_position": true,
+     "position_note": "Up $4,600 on the day",
+     "price": "",
+     "rationale": "One of the green performers buffering his portfolio.",
+     "ticker": "NOW",
+     "timeframe": "this video",
+     "timestamp": "00:32"
     },
     {
      "action": "HOLD",
      "company": "Salesforce",
      "is_own_position": true,
-     "position_note": "",
+     "position_note": "Up ~$4,600 on the day",
      "price": "",
-     "rationale": "Salesforce is held in Jeremy's portfolio and continues to roll positively despite broader market challenges.",
+     "rationale": "Continues to roll and perform well in the portfolio.",
      "ticker": "CRM",
-     "timeframe": "",
-     "timestamp": "00:37"
+     "timeframe": "this video",
+     "timestamp": "00:38"
     },
     {
      "action": "HOLD",
      "company": "The Cheesecake Factory",
      "is_own_position": true,
-     "position_note": "",
+     "position_note": "Up $4,400 on the day",
      "price": "",
-     "rationale": "The Cheesecake Factory is maintained in Jeremy's portfolio as a solid performer contributing to his overall gains.",
+     "rationale": "Strong performer supporting the portfolio during market downturn.",
      "ticker": "CAKE",
-     "timeframe": "",
+     "timeframe": "this video",
      "timestamp": "00:43"
     },
     {
      "action": "HOLD",
      "company": "Meta Platforms",
      "is_own_position": true,
-     "position_note": "",
+     "position_note": "Up $7,500 on the day",
      "price": "",
-     "rationale": "Meta remains a core holding in Jeremy's portfolio, showing strong short-term gains.",
+     "rationale": "Holding up well and hot in the short term.",
      "ticker": "META",
-     "timeframe": "",
-     "timestamp": "00:46"
+     "timeframe": "this video",
+     "timestamp": "00:47"
+    },
+    {
+     "action": "WATCH",
+     "company": "McDonald's Corporation",
+     "is_own_position": false,
+     "position_note": "Down 30%+ since March",
+     "price": "",
+     "rationale": "Down over 30% with an attractive 3.24% dividend yield and ~18.5 forward P/E, but margin pressures and declining low-income consumer traffic require more research before buying.",
+     "ticker": "MCD",
+     "timeframe": "this video",
+     "timestamp": "35:53"
     },
     {
      "action": "MENTION",
@@ -5708,10 +5852,10 @@
      "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "Nike is discussed as a legendary company that has experienced significant declines over the past five years.",
+     "rationale": "Highlighted as a legendary brand down 75% over 5 years due to discretionary consumer pullbacks.",
      "ticker": "NKE",
-     "timeframe": "",
-     "timestamp": "36:57"
+     "timeframe": "this video",
+     "timestamp": "36:56"
     },
     {
      "action": "MENTION",
@@ -5719,20 +5863,20 @@
      "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "UPS is highlighted as a legendary logistics company down significantly from its highs over the past five years.",
+     "rationale": "Mentioned as a legendary company down 49% over 5 years reflecting real-world economic sluggishness.",
      "ticker": "UPS",
-     "timeframe": "",
-     "timestamp": "37:19"
+     "timeframe": "this video",
+     "timestamp": "37:20"
     },
     {
      "action": "MENTION",
-     "company": "Target",
+     "company": "Target Corporation",
      "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "Target is mentioned as another classic retail stock that has dropped substantially over a five-year period.",
+     "rationale": "Highlighted as a legacy retailer down 35% over the past 5 years.",
      "ticker": "TGT",
-     "timeframe": "",
+     "timeframe": "this video",
      "timestamp": "37:34"
     },
     {
@@ -5741,10 +5885,10 @@
      "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "Ford is discussed as an iconic American brand experiencing modest declines over the past five years.",
+     "rationale": "Referenced as an American legacy automaker down 9% over a 5-year period.",
      "ticker": "F",
-     "timeframe": "",
-     "timestamp": "37:44"
+     "timeframe": "this video",
+     "timestamp": "37:43"
     },
     {
      "action": "MENTION",
@@ -5752,58 +5896,47 @@
      "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "Verizon is noted as a telecom giant that has faced downward pressure over the last five years.",
+     "rationale": "Noted as a major telecom giant down 15% over the past 5 years.",
      "ticker": "VZ",
-     "timeframe": "",
+     "timeframe": "this video",
      "timestamp": "37:53"
     },
     {
      "action": "MENTION",
-     "company": "Starbucks",
+     "company": "Starbucks Corporation",
      "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "Starbucks is mentioned as a legendary consumer brand down over the past five years.",
+     "rationale": "Cited as an iconic brand down 17% over a 5-year span.",
      "ticker": "SBUX",
-     "timeframe": "",
+     "timeframe": "this video",
      "timestamp": "38:01"
-    },
-    {
-     "action": "WATCH",
-     "company": "McDonald's",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "McDonald's has crashed over 30% since March and offers an attractive dividend yield, capturing Jeremy's attention for potential future research and buying opportunities.",
-     "ticker": "MCD",
-     "timeframe": "",
-     "timestamp": "35:53"
     }
    ],
-   "summary": "Jeremy shares his thoughts on the current state of consumer sentiment, macroeconomic pressures, and the stock market, comparing today's economic climate to previous decades. He highlights how low consumer sentiment and surging costs are impacting everyday life and discusses the steep crash in legendary stocks like McDonald's, Nike, and UPS. He also explains why he remains optimistic about long-term investing despite the challenging macroeconomic environment.",
+   "summary": "Jeremy reviews his public portfolio performance following a down day in the market, where his account beat the Nasdaq. He conducts an in-depth analysis of historic consumer sentiment, showing how inflation and high living costs have created a divided economy compared to the 2010s. Finally, he examines why legendary consumer staples and blue-chip stocks have underperformed over the last five years, focusing on McDonald's recent 30%+ selloff and evaluating whether it presents a buy opportunity.",
    "topics": [
     "Consumer Sentiment",
+    "Inflation",
     "Macroeconomics",
-    "Interest Rates",
-    "Stock Analysis",
-    "Inflation"
+    "Dividend Stocks",
+    "Portfolio Update"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
   "channel_title": "Financial Education",
   "duration_sec": 2882,
   "id": "JjllTy0wfhA",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-07T06:27:51Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-10T23:18:19Z",
   "published_at": "2026-09-24T02:41:35Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/JjllTy0wfhA/mqdefault.jpg",
   "title": "Legendary Stock Just entered BUY territory‼️",
-  "tokens": 247546,
+  "tokens": 247916,
   "url": "https://www.youtube.com/watch?v=JjllTy0wfhA"
  },
  "JmPBceO_UH4": {
@@ -6080,22 +6213,23 @@
  },
  "K81VYWuW0DA": {
   "analysis": {
-   "category": "Stock Deep Dive",
+   "category": "Portfolio Update",
    "key_points": [
-    "Public account value reached an all-time high of $5.25 million, driven by gains in AMD, CAKE, CELH, EL, and ELF.",
-    "Reacted to CNBC discussion on whether the market is set for a strong September rally ('face ripper rally').",
-    "Analyzed the debate on the Magnificent Seven, AI stocks, and whether big tech leadership can sustain market momentum.",
-    "Provided a detailed comparison of six key stocks in his portfolio, ultimately selecting ELF and CELH as top long-term plays."
+    "Jeremy's public account hit a new all-time high of $5,256,087, up over $41,000 on the day.",
+    "If forced to go all-in on one stock for the next six years, Jeremy selects e.l.f. Beauty (ELF) due to its risk-reward profile, strong multi-brand portfolio, and shelf-space expansion.",
+    "Celsius (CELH) is viewed as having the greatest long-term upside over six years, though Jeremy notes it carries higher risk than ELF.",
+    "For a short six-month window, Jeremy would pick AMD, but cautions that a cyclical semiconductor downcycle could hit the industry around 2028-2030.",
+    "Jeremy considers persistent bearish sentiment across retail and Wall Street as contrarian fuel driving the ongoing bull market."
    ],
-   "market_view": "The overall market continues to show strong upside and resilience despite lingering bearish sentiment among some investors, with major tech and AI leadership driving indices higher.",
+   "market_view": "Jeremy believes pervasive bearish sentiment has caused many investors to miss out on an extraordinary multi-year bull run. He remains constructive on equities, emphasizing picking winning individual stocks rather than relying solely on the broader indices.",
    "portfolio_snapshot": [
     {
      "ticker": "AMD",
-     "weight_pct": 30.2
+     "weight_pct": 30.32
     },
     {
      "ticker": "CAKE",
-     "weight_pct": 6.3
+     "weight_pct": 6.37
     },
     {
      "ticker": "CELH",
@@ -6103,80 +6237,69 @@
     },
     {
      "ticker": "EL",
-     "weight_pct": 3.4
+     "weight_pct": 3.43
     },
     {
      "ticker": "ELF",
-     "weight_pct": 3.1
+     "weight_pct": 3.11
     }
    ],
    "sentiment": "bullish",
    "stock_moves": [
     {
      "action": "HOLD",
-     "company": "Advanced Micro Devices, Inc.",
+     "company": "e.l.f. Beauty, Inc.",
      "is_own_position": true,
-     "position_note": "Position value over $1.59 million, average cost $111.61",
+     "position_note": "1,600 shares valued at $163,392 in public account; also owns $300k-$400k in private accounts",
      "price": "",
-     "rationale": "Holding a large position that continues to perform well, though he notes potential semiconductor cycle slowdown risks further out.",
-     "ticker": "AMD",
+     "rationale": "Selected as the single stock he would go all-in on for the next six years due to an attractive risk-reward profile, strong multi-brand portfolio (e.l.f., Naturium, Rhode), and retail shelf-space expansion.",
+     "ticker": "ELF",
      "timeframe": "",
-     "timestamp": "00:20"
-    },
-    {
-     "action": "HOLD",
-     "company": "The Cheesecake Factory Incorporated",
-     "is_own_position": true,
-     "position_note": "Position value over $334,000, average cost $40.75",
-     "price": "",
-     "rationale": "A solid steady position in his public account, up over 150%, though he sees more relative upside in other growth names.",
-     "ticker": "CAKE",
-     "timeframe": "",
-     "timestamp": "00:33"
+     "timestamp": "30:18"
     },
     {
      "action": "HOLD",
      "company": "Celsius Holdings, Inc.",
      "is_own_position": true,
-     "position_note": "Position value over $194,000, average cost $26.34",
+     "position_note": "6,615 shares valued at $194,381.77",
      "price": "",
-     "rationale": "Strong performance with significant upside potential based on brand expansion, though carrying higher risk.",
+     "rationale": "Jeremy believes Celsius has the highest total upside potential among his holdings over a six-year timeframe, though it carries higher single-category risk than ELF.",
      "ticker": "CELH",
      "timeframe": "",
-     "timestamp": "00:45"
+     "timestamp": "29:42"
+    },
+    {
+     "action": "HOLD",
+     "company": "Advanced Micro Devices, Inc.",
+     "is_own_position": true,
+     "position_note": "2,555 shares valued at $1,593,732.35",
+     "price": "",
+     "rationale": "AMD remains his top short-term pick for the next six months, but he prefers other holdings for a six-year timeframe due to anticipated semiconductor industry downcycles by 2028-2030.",
+     "ticker": "AMD",
+     "timeframe": "",
+     "timestamp": "29:05"
+    },
+    {
+     "action": "HOLD",
+     "company": "The Cheesecake Factory Incorporated",
+     "is_own_position": true,
+     "position_note": "3,250 shares valued at $334,880.00",
+     "price": "",
+     "rationale": "Position is up over $200k in the account; solid long-term holding but has already pulled forward significant gains above $100 per share.",
+     "ticker": "CAKE",
+     "timeframe": "",
+     "timestamp": "31:55"
     },
     {
      "action": "HOLD",
      "company": "The Estée Lauder Companies Inc.",
      "is_own_position": true,
-     "position_note": "Position value over $180,000, average cost $69.34",
+     "position_note": "1,800 shares valued at $180,522.00",
      "price": "",
-     "rationale": "Viewed as a solid dividend and value stock getting back on track.",
+     "rationale": "Views it as a solid dividend and turnaround value play that is getting back on the right track.",
      "ticker": "EL",
      "timeframe": "",
-     "timestamp": "00:54"
-    },
-    {
-     "action": "HOLD",
-     "company": "e.l.f. Beauty, Inc.",
-     "is_own_position": true,
-     "position_note": "Position value over $163,000, average cost $30.52",
-     "price": "",
-     "rationale": "Picked as his top choice if he had to go all-in on one of the six stocks for the next six years due to strong risk-reward and brand strength.",
-     "ticker": "ELF",
-     "timeframe": "",
-     "timestamp": "01:03"
-    },
-    {
-     "action": "HOLD",
-     "company": "The Honest Company, Inc.",
-     "is_own_position": true,
-     "position_note": "Small-cap position in the portfolio",
-     "price": "",
-     "rationale": "Maintained as part of his focused stock selection strategy.",
-     "ticker": "HNST",
-     "timeframe": "",
-     "timestamp": "02:00"
+     "timestamp": "32:09"
     },
     {
      "action": "MENTION",
@@ -6184,32 +6307,10 @@
      "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "Discussed in the context of semiconductor momentum and market concentration.",
+     "rationale": "Views Nvidia as somewhat capped over multi-year horizons due to cyclical semi risk, question marks around peak margins, and potential downcycles starting around 2028.",
      "ticker": "NVDA",
      "timeframe": "",
-     "timestamp": "06:28"
-    },
-    {
-     "action": "MENTION",
-     "company": "Microsoft Corporation",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Mentioned as part of the Magnificent Seven group and recent relative stagnation.",
-     "ticker": "MSFT",
-     "timeframe": "",
-     "timestamp": "19:15"
-    },
-    {
-     "action": "MENTION",
-     "company": "Alphabet Inc.",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Discussed regarding its valuation and role within large-cap tech leadership.",
-     "ticker": "GOOGL",
-     "timeframe": "",
-     "timestamp": "19:23"
+     "timestamp": "23:44"
     },
     {
      "action": "MENTION",
@@ -6217,36 +6318,47 @@
      "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "Discussed regarding the iPhone launch cycle and valuation compared to other tech giants.",
+     "rationale": "Attributes Apple's recent momentum to strong consumer buzz and higher ASPs around hardware launches rather than its AI features.",
      "ticker": "AAPL",
      "timeframe": "",
-     "timestamp": "14:28"
+     "timestamp": "27:00"
+    },
+    {
+     "action": "MENTION",
+     "company": "Meta Platforms, Inc.",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Believes Meta is range-bound below all-time highs and dismisses early AI app buzz as negligible given Meta's massive billion-user scale.",
+     "ticker": "META",
+     "timeframe": "",
+     "timestamp": "25:12"
     }
    ],
-   "summary": "Jeremy Lefebvre celebrates his public account hitting an all-time high of $5.25 million, then reacts to a CNBC segment featuring Tom Lee, Jay Woods, and Josh Brown discussing market sentiment, the Magnificent Seven, and tech vs. energy stocks. He provides a breakdown of his top six long-term stock picks and shares his reasoning for why CELSIUS and ELF represent strong long-term opportunities.",
+   "summary": "Jeremy Lefebvre celebrates his public portfolio reaching a fresh all-time high of over $5.25 million, driven by strong performance in positions like AMD, Cheesecake Factory, and Celsius. He reacts to CNBC segments featuring Fundstrat's Tom Lee and the Halftime Report panel debating whether the market is primed for a 'face ripper' rally led by the Magnificent Seven and semiconductor stocks. Jeremy also addresses a prompt from his X account on which stock he would pick if forced to go all-in for six years, naming e.l.f. Beauty (ELF) as his top choice based on risk-reward, while citing Celsius (CELH) as having the highest theoretical upside.",
    "topics": [
     "Portfolio Update",
+    "Tech stocks",
+    "Semiconductors",
     "Magnificent Seven",
-    "AI Stocks",
-    "Market Sentiment",
-    "Tech Stocks"
+    "Stock Picks"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UC12lnsYNt8_VthTNOuOGTmQ",
   "channel_title": "Jeremy Lefebvre Makes Money",
   "duration_sec": 2075,
   "id": "K81VYWuW0DA",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-07T06:28:20Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-10T23:22:11Z",
   "published_at": "2026-09-22T23:12:49Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/K81VYWuW0DA/mqdefault.jpg",
   "title": "I WOULD go ALL IN this 1 Stock‼️",
-  "tokens": 178955,
+  "tokens": 180890,
   "url": "https://www.youtube.com/watch?v=K81VYWuW0DA"
  },
  "KdV5roq3aFE": {
@@ -7210,173 +7322,164 @@
  },
  "NnHk7xjejmA": {
   "analysis": {
-   "category": "Stock Deep Dive",
+   "category": "Watchlist",
    "key_points": [
-    "Portfolio hit a new all-time high of $5,288,962, gaining over $67,000 in a day.",
-    "Broke down a 7-stock portfolio of crashed stocks with high multi-year upside potential.",
-    "Reacted to a CNBC Squawk Box segment about Meta's hardware and AI integration.",
-    "Argued against Tom Lee's view that flash memory prices don't significantly impact consumer inflation or AI costs.",
-    "Advised investors to stay diversified and ignore short-term macroeconomic noise around inflation and interest rates."
+    "Public portfolio reached a new all-time high of $5,288,962, led by multi-hundred thousand dollar gains in AMD and Meta.",
+    "Presented a list of 7 beaten-down/crashed stocks with strong multi-year rebound potential: WYNN, NFLX, SOFI, RH, MCD, CELH, and NKE or HD.",
+    "Highlighted Celsius (CELH) as having the single best risk/reward opportunity in the entire stock market right now.",
+    "Reacted to CNBC coverage of Meta's AI hardware events, noting Meta poses a serious emerging threat to Apple in hardware over the next 5-10 years.",
+    "Pushed back on Tom Lee's inflation commentary, arguing that semiconductor memory and tech input costs are deeply woven into everyday consumer goods."
    ],
-   "market_view": "The overall market is experiencing short-term macroeconomic uncertainty with rising yields and inflation fears, but long-term investors should focus on building diversified portfolios of great companies rather than trying to time market crashes.",
-   "portfolio_snapshot": [
-    {
-     "ticker": "AMD",
-     "weight_pct": 0.0
-    },
-    {
-     "ticker": "META",
-     "weight_pct": 0.0
-    }
-   ],
+   "market_view": "While enjoying current all-time highs and market gains, investors should prepare for inevitable 6 to 18 month bear markets and focus on accumulating beaten-down quality stocks rather than making emotional macro-driven moves.",
+   "portfolio_snapshot": [],
    "sentiment": "bullish",
    "stock_moves": [
     {
      "action": "HOLD",
-     "company": "Advanced Micro Devices",
+     "company": "Advanced Micro Devices, Inc.",
      "is_own_position": true,
-     "position_note": "Public account position worth $1.6M, up over $1.3M (+463%), with daily gain of $37,430. Acquired via various tranches between 2023 and 2025.",
-     "price": "629",
-     "rationale": "Jeremy holds a massive winning position in AMD that continues to drive his portfolio gains, experiencing daily increases despite modest percentage moves.",
+     "position_note": "Position valued at over $1.6M with over $1.32M in total gains",
+     "price": "",
+     "rationale": "The position continues to expand dramatically with substantial momentum, and Jeremy remains extremely happy holding the position.",
      "ticker": "AMD",
-     "timeframe": "past crumbs",
-     "timestamp": "00:51"
+     "timeframe": "",
+     "timestamp": "00:52"
     },
     {
      "action": "HOLD",
-     "company": "Meta Platforms",
+     "company": "Meta Platforms, Inc.",
      "is_own_position": true,
-     "position_note": "Public account position worth $777,590, up over $479,000 (+992%), with daily gain of $33,479. Includes a legendary 2022 Halloween batch up $444k on a $60k buy.",
-     "price": "777.77",
-     "rationale": "Meta represents one of Jeremy's best-performing positions, boosted by strong momentum, AI products, and hardware integration.",
-     "ticker": "META",
-     "timeframe": "past crumbs",
-     "timestamp": "01:36"
-    },
-    {
-     "action": "WATCH",
-     "company": "Wynn Resorts",
-     "is_own_position": false,
-     "position_note": "Down 38% over the past year.",
-     "price": "80.19",
-     "rationale": "Wynn is the first of seven crashed stocks highlighted as a great buying opportunity due to strong premier resort properties and high adjusted EBITDA in Las Vegas.",
-     "ticker": "WYNN",
-     "timeframe": "next few months",
-     "timestamp": "04:12"
-    },
-    {
-     "action": "WATCH",
-     "company": "Netflix",
-     "is_own_position": false,
-     "position_note": "Down 41% over the past year.",
-     "price": "71.72",
-     "rationale": "Netflix is the second crashed stock, noted for its recurring subscription model, strong pricing power, and growing advertising business at a cheap forward P/E.",
-     "ticker": "NFLX",
-     "timeframe": "next few months",
-     "timestamp": "10:15"
-    },
-    {
-     "action": "WATCH",
-     "company": "SoFi Technologies",
-     "is_own_position": false,
-     "position_note": "Down 42% over the past year.",
-     "price": "16.80",
-     "rationale": "SoFi is the third crashed stock, identified as a leader in digital banking and fintech with strong member growth and low asset leverage.",
-     "ticker": "SOFI",
-     "timeframe": "next few months",
-     "timestamp": "11:29"
-    },
-    {
-     "action": "WATCH",
-     "company": "Restoration Hardware",
-     "is_own_position": false,
-     "position_note": "Down 45% over the past year.",
-     "price": "121.19",
-     "rationale": "RH is the fourth crashed stock, a high-end luxury furniture retailer with limited competition and high customer lifetime value, though impacted by high interest rates.",
-     "ticker": "RH",
-     "timeframe": "next few months",
-     "timestamp": "12:40"
-    },
-    {
-     "action": "WATCH",
-     "company": "McDonald's",
-     "is_own_position": false,
-     "position_note": "Down over 30% from highs.",
+     "position_note": "Position valued at over $777K, showing massive gains from 2022 purchase batches",
      "price": "",
-     "rationale": "McDonald's is the fifth crashed stock, praised as a stable dividend-paying business with decades of history weathering various economic cycles.",
+     "rationale": "Holding long-term; believes Meta is executing well on AI and consumer hardware integration, posing a viable long-term competitive threat to Apple.",
+     "ticker": "META",
+     "timeframe": "",
+     "timestamp": "01:42"
+    },
+    {
+     "action": "WATCH",
+     "company": "Wynn Resorts, Limited",
+     "is_own_position": false,
+     "position_note": "Down ~38% past year, trading around $80.19",
+     "price": "",
+     "rationale": "Properties generate substantial adjusted EBITDA and the upcoming UAE resort represents a potentially massive catalyst akin to Marina Bay Sands.",
+     "ticker": "WYNN",
+     "timeframe": "",
+     "timestamp": "04:18"
+    },
+    {
+     "action": "WATCH",
+     "company": "Netflix, Inc.",
+     "is_own_position": false,
+     "position_note": "Down ~41% past year, trading around $71.72",
+     "price": "",
+     "rationale": "Sticky subscription business model with strong recurring revenue, expansion into advertising, and long runway for global pricing power.",
+     "ticker": "NFLX",
+     "timeframe": "",
+     "timestamp": "10:28"
+    },
+    {
+     "action": "WATCH",
+     "company": "SoFi Technologies, Inc.",
+     "is_own_position": false,
+     "position_note": "Down ~42% past year, trading around $16.80",
+     "price": "",
+     "rationale": "Asset-light digital banking model attracting younger customers whose net worth and cross-selling potential will grow significantly over time.",
+     "ticker": "SOFI",
+     "timeframe": "",
+     "timestamp": "11:30"
+    },
+    {
+     "action": "WATCH",
+     "company": "RH",
+     "is_own_position": false,
+     "position_note": "Down ~45% past year, trading around $121.19",
+     "price": "",
+     "rationale": "Unrivaled luxury brand moat catering to wealthy clientele with multiple homes, creating high revenue per customer despite interest rate headwinds.",
+     "ticker": "RH",
+     "timeframe": "",
+     "timestamp": "12:41"
+    },
+    {
+     "action": "WATCH",
+     "company": "McDonald's Corporation",
+     "is_own_position": false,
+     "position_note": "Down over 30% from highs",
+     "price": "",
+     "rationale": "Consistent multi-decade performer and dividend payer experiencing short-term macroeconomic and inflation challenges that will eventually pass.",
      "ticker": "MCD",
-     "timeframe": "next few months",
+     "timeframe": "",
      "timestamp": "14:51"
     },
     {
      "action": "WATCH",
-     "company": "Celsius Holdings",
+     "company": "Celsius Holdings, Inc.",
      "is_own_position": false,
-     "position_note": "Down 47% over the past year; noted as Jeremy's favorite stock right now from a risk-reward standpoint.",
-     "price": "28.43",
-     "rationale": "Celsius is the sixth crashed stock, highlighted as offering one of the most attractive risk-reward profiles in the entire stock market.",
+     "position_note": "Down ~47% past year, trading around $28.43",
+     "price": "",
+     "rationale": "Considers it the single best risk/reward opportunity in the entire stock market right now following a major sell-off.",
      "ticker": "CELH",
-     "timeframe": "next few months",
+     "timeframe": "",
      "timestamp": "15:25"
     },
     {
      "action": "WATCH",
-     "company": "Nike",
+     "company": "NIKE, Inc.",
      "is_own_position": false,
-     "position_note": "Down 49% over the past year.",
-     "price": "35.99",
-     "rationale": "Nike is presented as one of two options for the seventh crashed stock, having lost nearly half its value over the past year.",
+     "position_note": "Down ~49% past year, trading around $35.99",
+     "price": "",
+     "rationale": "Iconic global brand trading down nearly half its value over the past year.",
      "ticker": "NKE",
-     "timeframe": "next few months",
-     "timestamp": "16:20"
+     "timeframe": "",
+     "timestamp": "16:25"
     },
     {
      "action": "WATCH",
-     "company": "Home Depot",
+     "company": "The Home Depot, Inc.",
      "is_own_position": false,
-     "position_note": "Down about 29-30% over the past year.",
-     "price": "290.18",
-     "rationale": "Home Depot is offered alongside Nike as the second option for the seventh crashed stock, impacted by high interest rates and a slow housing market.",
+     "position_note": "Down ~29% past year",
+     "price": "",
+     "rationale": "High quality housing market retailer beaten down purely due to high interest rates, offering strong multi-year recovery potential.",
      "ticker": "HD",
-     "timeframe": "next few months",
-     "timestamp": "16:34"
+     "timeframe": "",
+     "timestamp": "16:38"
     },
     {
      "action": "MENTION",
-     "company": "Apple",
+     "company": "Apple Inc.",
      "is_own_position": false,
-     "position_note": "Discussed in relation to Meta's hardware competition.",
+     "position_note": "",
      "price": "",
-     "rationale": "Apple is discussed as Meta's main competitor in hardware and AI ecosystem integration over the coming decade.",
+     "rationale": "Discussed in relation to Meta's hardware ambitions and whether Siri/Apple ecosystem can maintain its edge against Meta's consumer AI push.",
      "ticker": "AAPL",
-     "timeframe": "next decade",
-     "timestamp": "21:10"
+     "timeframe": "",
+     "timestamp": "20:51"
     }
    ],
-   "summary": "Jeremy Lefebvre celebrates his portfolio reaching a new all-time high of $5.28M, then builds a hypothetical 7-stock portfolio of heavily crashed stocks with strong multi-year upside. He also reacts to a CNBC clip featuring Ray Wang discussing Meta's AI and hardware integration, and a discussion on inflation and interest rates with Tom Lee. Throughout the video, he emphasizes focusing on long-term portfolio building rather than worrying about short-term macroeconomic fears.",
+   "summary": "Jeremy Lefebvre celebrates hitting a new all-time high of $5.28M in his public portfolio and highlights massive gains in AMD and Meta. He shares a 7-stock watchlist of 'crashed' stocks down 29% to 49% over the past year that offer attractive upside, including Wynn Resorts, Netflix, SoFi, RH, McDonald's, Celsius, and Nike/Home Depot. Finally, he reacts to CNBC clips discussing Meta's new AI hardware and Tom Lee's macro outlook, arguing Meta is directly challenging Apple while disagreeing with Tom Lee on inflation risks.",
    "topics": [
-    "crashed stocks",
-    "all-time high",
-    "AI hardware",
-    "inflation",
-    "portfolio strategy"
+    "Portfolio Update",
+    "Watchlist",
+    "Crashed Stocks",
+    "Meta AI",
+    "Inflation"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UC12lnsYNt8_VthTNOuOGTmQ",
   "channel_title": "Jeremy Lefebvre Makes Money",
   "duration_sec": 1995,
   "id": "NnHk7xjejmA",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-07T06:26:51Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-10T23:16:46Z",
   "published_at": "2026-09-25T01:09:27Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/NnHk7xjejmA/mqdefault.jpg",
   "title": "7 CRASHED Stocks to BUY for EPIC UPSIDE‼️",
-  "tokens": 172654,
+  "tokens": 172476,
   "url": "https://www.youtube.com/watch?v=NnHk7xjejmA"
  },
  "O9f6uUIIL5M": {
