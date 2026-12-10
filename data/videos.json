@@ -3829,240 +3829,65 @@
  },
  "EDKHFut8smc": {
   "analysis": {
-   "category": "Stock Deep Dive",
+   "category": "Market Commentary",
    "key_points": [
-    "Analyzes multi-year bear and bull cycles in housing versus AI sectors.",
-    "Reviews CNBC commentary from Mike Wilson (Morgan Stanley) and Julian Emanuel (Evercore ISI) regarding market valuations and Fed policy.",
-    "Discusses the implications of AI spending, massive IPO valuations, and capital reallocation.",
-    "Names Celsius Holdings as his top confidence stock for outperformance heading toward 2027."
+    "Jeremy refutes comparisons between the AI trade and the multi-year housing bust, emphasizing that AI hyperscalers have fortress balance sheets and are not consumer-interest-rate driven.",
+    "Semiconductor stocks like AMD are experiencing temporary year-end weakness primarily due to tax-loss harvesting before Christmas.",
+    "Anticipated IPOs such as Anthropic and OpenAI will create liquidity events that recycle capital back into smaller AI startups and major cloud providers.",
+    "Jeremy warns that mega-cap tech earnings in early 2027 could bring short-term volatility if capital expenditure forecasts spook the market, potentially rotating funds back into beaten-down chipmakers.",
+    "Celsius Holdings (CELH) is Jeremy's number one stock holding that he is most confident will outperform heading into 2027 following its bottom in the low $20s."
    ],
-   "market_view": "The market is moving past peak fears of Fed tightening and macroeconomic shocks, entering a healthier cyclical expansion phase heading toward 2027.",
+   "market_view": "Jeremy remains long-term bullish on equities, particularly AI leaders and turnaround growth names, arguing that market fear is overblown and that current weakness sets up strong upside into 2027.",
    "portfolio_snapshot": [],
    "sentiment": "bullish",
    "stock_moves": [
     {
      "action": "HOLD",
-     "company": "Meta Platforms Inc",
+     "company": "Celsius Holdings, Inc.",
      "is_own_position": true,
-     "position_note": "Mentioned as part of the public account holdings.",
+     "position_note": "Named his #1 most confident stock holding for 2027",
      "price": "",
-     "rationale": "Held in the public portfolio as a strong AI leader, though subject to potential short-term valuation scrutiny.",
-     "ticker": "META",
-     "timeframe": "this video",
-     "timestamp": "00:15"
-    },
-    {
-     "action": "HOLD",
-     "company": "Palantir Technologies Inc",
-     "is_own_position": true,
-     "position_note": "Mentioned as part of the public account holdings.",
-     "price": "",
-     "rationale": "Part of the public portfolio benefiting from secular AI tailwinds.",
-     "ticker": "PLTR",
-     "timeframe": "this video",
-     "timestamp": "00:15"
-    },
-    {
-     "action": "HOLD",
-     "company": "Amazon.com Inc",
-     "is_own_position": true,
-     "position_note": "Mentioned as part of the public account holdings.",
-     "price": "",
-     "rationale": "Held as a core cloud and e-commerce infrastructure provider.",
-     "ticker": "AMZN",
-     "timeframe": "this video",
-     "timestamp": "00:15"
-    },
-    {
-     "action": "HOLD",
-     "company": "SoFi Technologies Inc",
-     "is_own_position": true,
-     "position_note": "Mentioned as part of the public account holdings.",
-     "price": "",
-     "rationale": "Maintained in the public account during market rotations.",
-     "ticker": "SOFI",
-     "timeframe": "this video",
-     "timestamp": "00:15"
-    },
-    {
-     "action": "HOLD",
-     "company": "Salesforce Inc",
-     "is_own_position": true,
-     "position_note": "Mentioned as part of the public account holdings.",
-     "price": "",
-     "rationale": "Held as a legacy tech enterprise software player.",
-     "ticker": "CRM",
-     "timeframe": "this video",
-     "timestamp": "00:15"
-    },
-    {
-     "action": "HOLD",
-     "company": "Estee Lauder Companies Inc",
-     "is_own_position": true,
-     "position_note": "Mentioned as part of the public account holdings.",
-     "price": "",
-     "rationale": "Maintained in the public portfolio.",
-     "ticker": "ESTE",
-     "timeframe": "this video",
-     "timestamp": "00:15"
-    },
-    {
-     "action": "HOLD",
-     "company": "Netflix Inc",
-     "is_own_position": true,
-     "position_note": "Mentioned as part of the public account holdings.",
-     "price": "",
-     "rationale": "Held in the public account.",
-     "ticker": "NFLX",
-     "timeframe": "this video",
-     "timestamp": "00:15"
-    },
-    {
-     "action": "HOLD",
-     "company": "Advanced Micro Devices Inc",
-     "is_own_position": true,
-     "position_note": "Discussed as his top conviction AI stock.",
-     "price": "",
-     "rationale": "Viewed as the top semiconductor play with a proven management team and massive multi-year roadmaps.",
-     "ticker": "AMD",
-     "timeframe": "this video",
-     "timestamp": "02:00"
-    },
-    {
-     "action": "MENTION",
-     "company": "RH",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Discussed as an example of a severe housing-related cyclical downturn.",
-     "ticker": "RH",
-     "timeframe": "past multi-year",
-     "timestamp": "04:13"
-    },
-    {
-     "action": "MENTION",
-     "company": "Whirlpool Corporation",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Mentioned to illustrate the brutal impact of the housing bust cycle.",
-     "ticker": "WHR",
-     "timeframe": "past multi-year",
-     "timestamp": "04:17"
-    },
-    {
-     "action": "MENTION",
-     "company": "Lennar Corporation",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Cited to show how homebuilder stocks have experienced steep multi-year drawdowns.",
-     "ticker": "LEN",
-     "timeframe": "past multi-year",
-     "timestamp": "04:22"
-    },
-    {
-     "action": "MENTION",
-     "company": "Enphase Energy Inc",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Used as an example of an over-hyped green energy stock suffering massive declines.",
-     "ticker": "ENPH",
-     "timeframe": "past multi-year",
-     "timestamp": "04:25"
-    },
-    {
-     "action": "MENTION",
-     "company": "KB Home",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Mentioned as part of the broader housing sector decline.",
-     "ticker": "KBH",
-     "timeframe": "past multi-year",
-     "timestamp": "04:40"
-    },
-    {
-     "action": "MENTION",
-     "company": "Pool Corporation",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Highlighted as another consumer discretionary housing-related casualty.",
-     "ticker": "POOL",
-     "timeframe": "past multi-year",
-     "timestamp": "04:44"
-    },
-    {
-     "action": "MENTION",
-     "company": "Fair Isaac Corporation",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Mentioned to highlight mortgage and credit-related industry downturns.",
-     "ticker": "FICO",
-     "timeframe": "past multi-year",
-     "timestamp": "04:48"
-    },
-    {
-     "action": "MENTION",
-     "company": "Toll Brothers Inc",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Compared to other housing stocks to show how high-end clientele resilience buffers luxury builders.",
-     "ticker": "TOL",
-     "timeframe": "past multi-year",
-     "timestamp": "09:34"
-    },
-    {
-     "action": "MENTION",
-     "company": "NVIDIA Corporation",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Discussed as a dominant AI chip leader experiencing high market expectations and volatility.",
-     "ticker": "NVDA",
-     "timeframe": "this video",
-     "timestamp": "12:35"
-    },
-    {
-     "action": "HOLD",
-     "company": "Celsius Holdings Inc",
-     "is_own_position": true,
-     "position_note": "Identified as his absolute top stock pick for 2027.",
-     "price": "",
-     "rationale": "Viewed as the most well-positioned growth stock with bottomed out pricing and strong operational recovery expected in the second half of next year.",
+     "rationale": "Jeremy believes the stock bottomed out in August in the low $20s and is poised for an exceptional recovery heading into 2027 driven by brand turnaround, international expansion, and growth from Alani Nu.",
      "ticker": "CELH",
-     "timeframe": "this video",
+     "timeframe": "2027 outlook",
      "timestamp": "37:00"
+    },
+    {
+     "action": "HOLD",
+     "company": "Advanced Micro Devices, Inc.",
+     "is_own_position": true,
+     "position_note": "Over $1M position shown on screen",
+     "price": "",
+     "rationale": "Despite current pressure from tax-loss harvesting, Jeremy sees AMD as the premier management team and most direct beneficiary of AI datacenter buildouts, CPU market share expansion, and long-term physical AI development.",
+     "ticker": "AMD",
+     "timeframe": "long-term",
+     "timestamp": "12:15"
     }
    ],
-   "summary": "Jeremy Lefebvre discusses the recent market recovery, analyzing housing market cyclicality, AI spending cycles, and macro commentary from experts like Mike Wilson and Julian Emanuel. He evaluates various housing stocks, AI sector valuations, and market sentiment going into 2027. Ultimately, he highlights Celsius Holdings as his top stock pick for long-term growth and portfolio positioning.",
+   "summary": "Jeremy reviews his public portfolio performance, which stands above $4.8 million, and addresses the ongoing weakness in semiconductor and AI stocks due to year-end tax-loss harvesting. He pushes back against fears that the AI boom will suffer a multi-year bust like the housing sector, noting that hyperscalers like Microsoft, Meta, Amazon, and Alphabet possess massive balance sheets to sustain capital expenditures. Jeremy reacts to market commentary from Morgan Stanley's Mike Wilson, Evercore's Julian Emanuel, and Fundstrat's Tom Lee regarding the outlook for 2027. Finally, Jeremy names Celsius Holdings (CELH) as his highest-conviction holding heading into 2027, alongside AMD as his top direct AI play.",
    "topics": [
     "AI stocks",
-    "Housing market",
-    "Market cycles",
-    "Macro commentary",
-    "Stock analysis"
+    "Semiconductors",
+    "Market Outlook 2027",
+    "Celsius Holdings",
+    "Tax-loss harvesting"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UC12lnsYNt8_VthTNOuOGTmQ",
   "channel_title": "Jeremy Lefebvre Makes Money",
   "duration_sec": 2286,
   "id": "EDKHFut8smc",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-12-09T11:44:33Z",
+  "model": "gemini-flash-latest",
+  "processed_at": "2026-12-10T03:27:02Z",
   "published_at": "2026-12-08T23:50:39Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/EDKHFut8smc/mqdefault.jpg",
   "title": "The 1 stock will change lives in 2027‼️",
-  "tokens": 197672,
+  "tokens": 197374,
   "url": "https://www.youtube.com/watch?v=EDKHFut8smc"
  },
  "EHbqQ8VANC8": {
@@ -6559,28 +6384,29 @@
   "analysis": {
    "category": "Portfolio Update",
    "key_points": [
-    "Revealed his private $5.4M stock portfolio and weekly deposit strategy for the first time.",
-    "Analyzed Micron's phenomenal earnings report, noting massive revenue and gross margin growth.",
-    "Discussed the semiconductor market dynamics and why AMD may be better positioned than NVIDIA for physical AI and robotics.",
-    "Shared his top five stocks under $100 to buy now, including Netflix, Nike, SoFi, ELF Beauty, and Celsius Holdings."
+    "Treasury bond yields show the short end dropping while the long end rises, indicating market expectations of persistent long-term inflation.",
+    "Micron reported astonishing earnings and raised guidance, but Jeremy cautions that memory remains highly cyclical and CEO insider selling ($130M) suggests a potential multi-year peak.",
+    "Jeremy believes AMD is superiorly positioned versus Nvidia for the 2027–2030 physical AI and robotics cycle due to its Xilinx FPGA assets, leading him to reconsider trimming his AMD stake.",
+    "Ranks top 5 stocks under $100: #5 Netflix (NFLX), #4 Nike (NKE), #3 SoFi (SOFI), #2 e.l.f. Beauty (ELF), and #1 Celsius (CELH).",
+    "Reveals his Patreon portfolio started in 2023 with modest weekly deposits ($150–$250/week), now valued at $83,736.65 and outperforming the broader market."
    ],
-   "market_view": "The overall market continues to see long-term Treasury yields rise while short-term yields drop, creating an inflation-focused bond market environment. Jeremy's private portfolio has reached an account value of $5,144,661.80, heavily outperforming the S&P 500 over the past three years.",
+   "market_view": "Jeremy notes that long-term Treasury yields rising alongside short yields dropping signals persistent inflation risk over the next 5 to 10 years. His revealed Patreon portfolio sits at $83,736.65, while his main public portfolio is over $5.14M.",
    "portfolio_snapshot": [
     {
      "ticker": "AMD",
-     "weight_pct": 29.0
+     "weight_pct": 29.2
     },
     {
      "ticker": "CAKE",
-     "weight_pct": 10.0
+     "weight_pct": 11.5
     },
     {
      "ticker": "AMZN",
-     "weight_pct": 9.0
+     "weight_pct": 9.4
     },
     {
      "ticker": "ELF",
-     "weight_pct": 8.0
+     "weight_pct": 8.1
     },
     {
      "ticker": "PLTR",
@@ -6588,18 +6414,18 @@
     },
     {
      "ticker": "SHOP",
-     "weight_pct": 6.0
+     "weight_pct": 6.3
     },
     {
      "ticker": "CELH",
-     "weight_pct": 6.0
+     "weight_pct": 6.1
     },
     {
      "ticker": "META",
      "weight_pct": 5.0
     },
     {
-     "ticker": "WYN",
+     "ticker": "WYNN",
      "weight_pct": 4.0
     },
     {
@@ -6608,18 +6434,18 @@
     },
     {
      "ticker": "NKE",
-     "weight_pct": 3.0
+     "weight_pct": 3.3
     },
     {
      "ticker": "NOW",
-     "weight_pct": 3.0
+     "weight_pct": 2.9
     },
     {
      "ticker": "SOFI",
-     "weight_pct": 2.5
+     "weight_pct": 2.6
     },
     {
-     "ticker": "RBLX",
+     "ticker": "RVLV",
      "weight_pct": 1.5
     },
     {
@@ -6630,169 +6456,15 @@
    "sentiment": "bullish",
    "stock_moves": [
     {
-     "action": "HOLD",
-     "company": "Advanced Micro Devices",
-     "is_own_position": true,
-     "position_note": "29% weighting in portfolio",
+     "action": "MENTION",
+     "company": "Micron Technology",
+     "is_own_position": false,
+     "position_note": "",
      "price": "",
-     "rationale": "Jeremy owns a large position in AMD, considering it the ultimate stock with huge growth opportunities in 2027 and 2028.",
-     "ticker": "AMD",
-     "timeframe": "historical",
-     "timestamp": "36:34"
-    },
-    {
-     "action": "HOLD",
-     "company": "The Cheesecake Factory",
-     "is_own_position": true,
-     "position_note": "161% total gain",
-     "price": "",
-     "rationale": "Held in his private portfolio, delivering strong gains.",
-     "ticker": "CAKE",
-     "timeframe": "historical",
-     "timestamp": "36:42"
-    },
-    {
-     "action": "HOLD",
-     "company": "Amazon.com",
-     "is_own_position": true,
-     "position_note": "9% weighting in portfolio",
-     "price": "",
-     "rationale": "Maintains a core position as his third biggest holding.",
-     "ticker": "AMZN",
-     "timeframe": "historical",
-     "timestamp": "36:51"
-    },
-    {
-     "action": "HOLD",
-     "company": "e.l.f. Beauty",
-     "is_own_position": true,
-     "position_note": "8% weighting in portfolio",
-     "price": "",
-     "rationale": "Held in his private portfolio, showing strong growth.",
-     "ticker": "ELF",
-     "timeframe": "historical",
-     "timestamp": "37:00"
-    },
-    {
-     "action": "HOLD",
-     "company": "Palantir Technologies",
-     "is_own_position": true,
-     "position_note": "6.7% weighting in portfolio, up 2,273%",
-     "price": "",
-     "rationale": "A massive winning position in his portfolio.",
-     "ticker": "PLTR",
-     "timeframe": "historical",
-     "timestamp": "37:07"
-    },
-    {
-     "action": "HOLD",
-     "company": "Shopify",
-     "is_own_position": true,
-     "position_note": "6% weighting in portfolio",
-     "price": "",
-     "rationale": "Held in the portfolio with solid overall gains.",
-     "ticker": "SHOP",
-     "timeframe": "historical",
-     "timestamp": "37:28"
-    },
-    {
-     "action": "HOLD",
-     "company": "Celsius Holdings",
-     "is_own_position": true,
-     "position_note": "6% weighting in portfolio",
-     "price": "",
-     "rationale": "Although down recently, Jeremy remains a long-term believer.",
-     "ticker": "CELH",
-     "timeframe": "historical",
-     "timestamp": "37:33"
-    },
-    {
-     "action": "HOLD",
-     "company": "Meta Platforms",
-     "is_own_position": true,
-     "position_note": "5% weighting in portfolio",
-     "price": "",
-     "rationale": "Held as part of his diversified mega-cap tech holdings.",
-     "ticker": "META",
-     "timeframe": "historical",
-     "timestamp": "37:45"
-    },
-    {
-     "action": "HOLD",
-     "company": "Wyndham Hotels & Resorts",
-     "is_own_position": true,
-     "position_note": "4% weighting in portfolio",
-     "price": "",
-     "rationale": "Held in the portfolio despite a minor recent dip.",
-     "ticker": "WYN",
-     "timeframe": "historical",
-     "timestamp": "37:51"
-    },
-    {
-     "action": "HOLD",
-     "company": "Alphabet",
-     "is_own_position": true,
-     "position_note": "3.6% weighting in portfolio",
-     "price": "",
-     "rationale": "Held in the portfolio with strong overall gains.",
-     "ticker": "GOOGL",
-     "timeframe": "historical",
-     "timestamp": "38:00"
-    },
-    {
-     "action": "HOLD",
-     "company": "Nike",
-     "is_own_position": true,
-     "position_note": "The biggest loser in the portfolio, down 53%",
-     "price": "",
-     "rationale": "Despite poor performance and a massive loss, Jeremy keeps faith in the stock for the long term.",
-     "ticker": "NKE",
-     "timeframe": "historical",
-     "timestamp": "38:05"
-    },
-    {
-     "action": "HOLD",
-     "company": "ServiceNow",
-     "is_own_position": true,
-     "position_note": "Under 3% weighting in portfolio",
-     "price": "",
-     "rationale": "A relatively new position that has worked out exceptionally well.",
-     "ticker": "NOW",
-     "timeframe": "historical",
-     "timestamp": "38:23"
-    },
-    {
-     "action": "HOLD",
-     "company": "SoFi Technologies",
-     "is_own_position": true,
-     "position_note": "2.5% weighting in portfolio",
-     "price": "",
-     "rationale": "Up about 31% so far, Jeremy is a strong believer in SoFi long-term.",
-     "ticker": "SOFI",
-     "timeframe": "historical",
-     "timestamp": "38:32"
-    },
-    {
-     "action": "HOLD",
-     "company": "Roblox",
-     "is_own_position": true,
-     "position_note": "1.5% weighting in portfolio",
-     "price": "",
-     "rationale": "Held as a smaller position in the portfolio.",
-     "ticker": "RBLX",
-     "timeframe": "historical",
-     "timestamp": "38:42"
-    },
-    {
-     "action": "HOLD",
-     "company": "FuboTV",
-     "is_own_position": true,
-     "position_note": "Less than 1% weighting in portfolio",
-     "price": "",
-     "rationale": "Held as a small speculative position.",
-     "ticker": "FUBO",
-     "timeframe": "historical",
-     "timestamp": "38:46"
+     "rationale": "Reported incredible earnings growth and raised revenue guidance to $62B, but Jeremy cautions that memory margins and earnings are near a cyclical peak, reinforced by heavy insider selling.",
+     "ticker": "MU",
+     "timeframe": "",
+     "timestamp": "05:08"
     },
     {
      "action": "MENTION",
@@ -6800,69 +6472,124 @@
      "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "Discussed regarding its market cap, CEO stock sales, and how it compares to AMD in physical AI.",
+     "rationale": "Dominates current LLM data center training, but growth rates may decelerate sharply by 2028 as big tech clients exhaust free cash flow and take on heavy debt.",
      "ticker": "NVDA",
      "timeframe": "",
-     "timestamp": "15:24"
+     "timestamp": "15:28"
     },
     {
-     "action": "MENTION",
-     "company": "Micron Technology",
-     "is_own_position": false,
-     "position_note": "",
+     "action": "HOLD",
+     "company": "Advanced Micro Devices",
+     "is_own_position": true,
+     "position_note": "Largest holding in Patreon portfolio (~29.2% weight)",
      "price": "",
-     "rationale": "Reviewed Micron's historic earnings beat and guidance.",
-     "ticker": "MU",
+     "rationale": "Positioned exceptionally well for the next wave of physical AI and robotics via Xilinx; Jeremy is rethinking his previous plan to trim down his position.",
+     "ticker": "AMD",
      "timeframe": "",
-     "timestamp": "05:08"
-    },
-    {
-     "action": "MENTION",
-     "company": "Taiwan Semiconductor Manufacturing",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Mentioned as a key semiconductor manufacturer.",
-     "ticker": "TSMC",
-     "timeframe": "",
-     "timestamp": "04:47"
+     "timestamp": "21:15"
     },
     {
      "action": "WATCH",
      "company": "Netflix",
      "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Highlighted as his #5 top stock under $100 to buy right now.",
+     "position_note": "Ranked #5 stock under $100",
+     "price": "$69",
+     "rationale": "Trades at a forward P/E well under 20 with flat 5-year performance despite strong growth levers in international expansion and advertising.",
      "ticker": "NFLX",
      "timeframe": "",
      "timestamp": "26:20"
+    },
+    {
+     "action": "HOLD",
+     "company": "Nike",
+     "is_own_position": true,
+     "position_note": "Ranked #4 stock under $100; down ~53% in Patreon portfolio",
+     "price": "$35",
+     "rationale": "Beaten down to a forward P/E under 20, but Jeremy believes gross and net margins will significantly recover over the next 2-3 years to double EPS.",
+     "ticker": "NKE",
+     "timeframe": "",
+     "timestamp": "27:28"
+    },
+    {
+     "action": "HOLD",
+     "company": "SoFi Technologies",
+     "is_own_position": true,
+     "position_note": "Ranked #3 stock under $100; ~2.6% weight in Patreon portfolio",
+     "price": "$15",
+     "rationale": "Continues to attract high-quality young members whose earnings and credit profiles will improve over time, providing strong secular growth.",
+     "ticker": "SOFI",
+     "timeframe": "",
+     "timestamp": "28:38"
+    },
+    {
+     "action": "HOLD",
+     "company": "e.l.f. Beauty",
+     "is_own_position": true,
+     "position_note": "Ranked #2 stock under $100; ~8.1% weight in Patreon portfolio",
+     "price": "$100",
+     "rationale": "Strong multi-year brand momentum with retail shelf space expansion, international whitespace, and the scaling of the Rhode Beauty opportunity.",
+     "ticker": "ELF",
+     "timeframe": "",
+     "timestamp": "29:55"
+    },
+    {
+     "action": "HOLD",
+     "company": "Celsius Holdings",
+     "is_own_position": true,
+     "position_note": "Ranked #1 stock under $100; ~6.1% weight in Patreon portfolio",
+     "price": "$27",
+     "rationale": "Viewed as the absolute best buy in the market today due to a severely discounted valuation relative to its long-term brand power and margin profile.",
+     "ticker": "CELH",
+     "timeframe": "",
+     "timestamp": "30:52"
+    },
+    {
+     "action": "HOLD",
+     "company": "Palantir Technologies",
+     "is_own_position": true,
+     "position_note": "6.7% weight in Patreon portfolio, up 2273%",
+     "price": "",
+     "rationale": "Massive gainer in the Patreon portfolio; Jeremy continues to hold his stake.",
+     "ticker": "PLTR",
+     "timeframe": "",
+     "timestamp": "37:07"
+    },
+    {
+     "action": "HOLD",
+     "company": "The Cheesecake Factory",
+     "is_own_position": true,
+     "position_note": "11.5% weight in Patreon portfolio, up 161%",
+     "price": "",
+     "rationale": "Second largest position in the Patreon portfolio with strong capital appreciation and dividend generation.",
+     "ticker": "CAKE",
+     "timeframe": "",
+     "timestamp": "36:41"
     }
    ],
-   "summary": "Jeremy Lefebvre reveals his private $5.4M stock portfolio for the first time, showing his current holdings, weighting percentages, and performance. He breaks down recent developments in semiconductor stocks like AMD, NVIDIA, and Micron, discussing their massive guidance beats and market dynamics. Additionally, he highlights his top five stocks under $100 to buy right now, featuring Netflix, Nike, Sofi, and others.",
+   "summary": "Jeremy Lefebvre analyzes the current macroeconomic backdrop and the semiconductor boom cycle following Micron's massive earnings beat, warning that cyclical peaks and insider selling pose long-term risks for memory and Nvidia. He argues that AMD is structurally better positioned to lead the upcoming 'physical AI' and robotics wave in 2027–2030, causing him to rethink his prior plan to trim his AMD position. Jeremy also ranks his top five stocks to buy under $100 (Netflix, Nike, SoFi, e.l.f. Beauty, and Celsius) and reveals his secret Patreon portfolio for the first time, which has grown to over $83,000.",
    "topics": [
-    "Portfolio Update",
     "Semiconductors",
-    "AI Stocks",
-    "Micron Earnings",
-    "Top Stocks Under $100"
+    "Physical AI",
+    "Portfolio Reveal",
+    "Stocks Under $100",
+    "Inflation"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
   "channel_title": "Financial Education",
   "duration_sec": 2359,
   "id": "LGUewAMj5H8",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-07T06:23:48Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-10T03:39:07Z",
   "published_at": "2026-10-01T00:20:44Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/LGUewAMj5H8/mqdefault.jpg",
   "title": "My Top Secret Stock Portfolio Revealed‼️(NEVER shown before)",
-  "tokens": 204307,
+  "tokens": 205186,
   "url": "https://www.youtube.com/watch?v=LGUewAMj5H8"
  },
  "M5jPiJhJoEM": {
@@ -7102,160 +6829,191 @@
  },
  "NDNR40EKUAE": {
   "analysis": {
-   "category": "Portfolio Update",
+   "category": "Watchlist",
    "key_points": [
-    "Reveals public account value of $5,229,592.15 with 14 green positions and 5 red ones.",
-    "Presents 7 long-term multi-year buying opportunities for October 2026.",
-    "Focuses on strong financial fundamentals, revenue growth, and attractive valuations during high interest rate environments.",
-    "Highlights SoFi, Wynn Resorts, Netflix, American Express, RH, e.l.f. Beauty, and Nike as top picks."
+    "Jeremy's public stock portfolio is valued at $5,229,592.15 with 14 green positions and 5 red positions.",
+    "RH (Restoration Hardware) is highlighted as an extreme turnaround opportunity trading around a $2.2B market cap; Jeremy is actively accumulating shares as cash builds and European expansion unfolds.",
+    "SoFi has expanded to nearly 16M members with rising products-per-member; Jeremy targets $50–$100 long term while managing risk against bank overleveraging.",
+    "Wynn Resorts is framed as a long-term $200+ stock, driven by its upcoming Middle East property opening in 2027.",
+    "Netflix is seen as an attractive buy in the mid-to-high $60s (split-adjusted), supported by free cash flow growth, ad-tier scaling, and buybacks.",
+    "American Express is praised as a lower-risk compounding machine catering to high-credit consumers and serving as Berkshire Hathaway's second-largest holding.",
+    "e.l.f. Beauty and Nike are presented as deeply discounted consumer plays poised for multi-year earnings upcycles."
    ],
-   "market_view": "Public account value stands at $5,229,592.15 with 14 winning positions, indicating a strong portfolio performance despite market volatility.",
+   "market_view": "Jeremy notes that high interest rates have unfairly hammered capital-intensive and consumer-cyclical stocks like Wynn Resorts and RH, creating exceptional multi-year discount buying opportunities before rate conditions normalize and earnings inflect.",
    "portfolio_snapshot": [
     {
-     "ticker": "AAPL",
-     "weight_pct": 27.6
+     "ticker": "AMD",
+     "weight_pct": 27.28
     },
     {
-     "ticker": "AXP",
-     "weight_pct": 11.2
+     "ticker": "META",
+     "weight_pct": 14.22
     },
     {
-     "ticker": "BK",
-     "weight_pct": 9.4
+     "ticker": "AMZN",
+     "weight_pct": 7.48
     },
     {
-     "ticker": "KO",
-     "weight_pct": 7.4
+     "ticker": "CAKE",
+     "weight_pct": 6.78
     },
     {
-     "ticker": "BAC",
-     "weight_pct": 5.9
+     "ticker": "PLTR",
+     "weight_pct": 3.62
     },
     {
-     "ticker": "CVX",
-     "weight_pct": 5.1
+     "ticker": "TSLA",
+     "weight_pct": 3.48
     },
     {
-     "ticker": "OXY",
-     "weight_pct": 4.5
+     "ticker": "HIMS",
+     "weight_pct": 3.17
     },
     {
-     "ticker": "MCO",
-     "weight_pct": 3.4
+     "ticker": "NKE",
+     "weight_pct": 2.76
     },
     {
-     "ticker": "KHC",
-     "weight_pct": 3.2
+     "ticker": "CRM",
+     "weight_pct": 2.14
+    },
+    {
+     "ticker": "SOFI",
+     "weight_pct": 1.69
+    },
+    {
+     "ticker": "UBER",
+     "weight_pct": 1.68
+    },
+    {
+     "ticker": "SQ",
+     "weight_pct": 1.67
+    },
+    {
+     "ticker": "NOW",
+     "weight_pct": 1.65
+    },
+    {
+     "ticker": "SPOT",
+     "weight_pct": 1.63
+    },
+    {
+     "ticker": "RDDT",
+     "weight_pct": 1.61
     },
     {
      "ticker": "GOOG",
-     "weight_pct": 3.0
+     "weight_pct": 1.42
+    },
+    {
+     "ticker": "FUBO",
+     "weight_pct": 0.82
     }
    ],
    "sentiment": "bullish",
    "stock_moves": [
     {
-     "action": "ACCUMULATE",
+     "action": "HOLD",
      "company": "SoFi Technologies",
      "is_own_position": true,
-     "position_note": "Up 72% on position",
+     "position_note": "11,200 shares worth $88,435.60; up 72% in public account",
      "price": "",
-     "rationale": "SoFi continues to grow its member base and financial products per member, positioning itself for long-term growth in fintech and banking.",
+     "rationale": "Member count is rapidly approaching 17M and products per member are growing, positioning it for massive future profits, though Jeremy is keeping position sizing measured to manage credit risk.",
      "ticker": "SOFI",
-     "timeframe": "March 2024 - Oct 2024",
-     "timestamp": "03:20"
+     "timeframe": "this video",
+     "timestamp": "03:21"
     },
     {
      "action": "WATCH",
      "company": "Wynn Resorts",
      "is_own_position": false,
-     "position_note": "",
-     "price": "77.17",
-     "rationale": "Wynn Resorts trades at a significant discount due to high interest rate pressures on resort debt, but its premier properties in Las Vegas and Macau make it a strong multi-year opportunity.",
+     "position_note": "$200+ long-term price target",
+     "price": "",
+     "rationale": "High interest rates have depressed the share price to under $80, but its luxury assets and the upcoming UAE resort opening in 2027 should catapult free cash flow, EPS, and dividends.",
      "ticker": "WYNN",
-     "timeframe": "Long-term",
+     "timeframe": "this video",
      "timestamp": "07:57"
     },
     {
      "action": "WATCH",
      "company": "Netflix",
      "is_own_position": false,
-     "position_note": "",
-     "price": "67.50",
-     "rationale": "Netflix offers a compelling buying opportunity down 42% over the past year, driven by expanding revenue, strong margins, and growth in its advertising business.",
+     "position_note": "$200+ long-term price target",
+     "price": "",
+     "rationale": "Trading at a historically discounted multiple despite soaring free cash flow, expanding operating margins, share repurchases, and high-margin advertising growth.",
      "ticker": "NFLX",
-     "timeframe": "Long-term",
+     "timeframe": "this video",
      "timestamp": "12:24"
     },
     {
-     "action": "WATCH",
-     "company": "American Express",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "304.02",
-     "rationale": "American Express focuses on higher credit scores and higher-income customers, representing one of the best and safest financial stocks in the market.",
+     "action": "HOLD",
+     "company": "American Express Company",
+     "is_own_position": true,
+     "position_note": "$575+ long-term price target",
+     "price": "",
+     "rationale": "American Express has an exceptionally resilient affluent customer base, steady fee revenue, reliable share buybacks, and strong endorsement as Warren Buffett's second-biggest position.",
      "ticker": "AXP",
-     "timeframe": "Long-term",
+     "timeframe": "this video",
      "timestamp": "16:05"
     },
     {
-     "action": "WATCH",
+     "action": "ACCUMULATE",
      "company": "RH",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "117.45",
-     "rationale": "RH has been hammered by the housing market slowdown, but its expansion into European design galleries and RH Estates makes it a visionary long-term play.",
+     "is_own_position": true,
+     "position_note": "Recently started buying; targeting $400+ base case and $1,000+ bull case",
+     "price": "",
+     "rationale": "The valuation has been crushed to roughly $2.2B during a historic housing downturn, but margins and revenue are beginning to inflect upward, cash reserves are recovering, and European gallery expansion plus the new RH Compound model offer massive operating leverage.",
      "ticker": "RH",
-     "timeframe": "Long-term",
-     "timestamp": "20:22"
+     "timeframe": "this video",
+     "timestamp": "20:21"
     },
     {
-     "action": "WATCH",
+     "action": "HOLD",
      "company": "e.l.f. Beauty",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "103.75",
-     "rationale": "e.l.f. Beauty has experienced tariff drama and cost pressures, but its exceptional revenue growth, strong margins, and international expansion make it a top cosmetics stock.",
+     "is_own_position": true,
+     "position_note": "$400+ long-term price target",
+     "price": "",
+     "rationale": "After weathering tariff and acquisition integration headwinds, the company is re-entering a major multi-year EPS upcycle driven by international growth and brand strength.",
      "ticker": "ELF",
-     "timeframe": "Long-term",
+     "timeframe": "this video",
      "timestamp": "29:52"
     },
     {
-     "action": "WATCH",
-     "company": "Nike",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "33.96",
-     "rationale": "Nike is down significantly over the past year, offering an attractive long-term buying opportunity despite short-term headwinds.",
+     "action": "HOLD",
+     "company": "NIKE, Inc.",
+     "is_own_position": true,
+     "position_note": "Down $145k in public account; $100+ long-term target",
+     "price": "",
+     "rationale": "Despite being heavily beaten down, Jeremy maintains strong long-term conviction that the iconic brand will recover and trade above $100 per share.",
      "ticker": "NKE",
-     "timeframe": "Long-term",
+     "timeframe": "this video",
      "timestamp": "32:34"
     }
    ],
-   "summary": "Jeremy Lefebvre shares seven multi-year stock buying opportunities for October 2026, featuring SoFi, Wynn Resorts, Netflix, American Express, RH, e.l.f. Beauty, and Nike. He reviews the financial fundamentals, growth drivers, and market sentiments for each company. He also reveals his public account value of over $5.2 million with 14 winning positions.",
+   "summary": "Jeremy reviews his public portfolio, which currently sits at $5.23M with 14 winning positions led by AMD, Meta, and The Cheesecake Factory, alongside a few underperforming holdings like Nike and Fubo. He presents his top seven long-term buying opportunities for October: SoFi, Wynn Resorts, Netflix, American Express, RH, e.l.f. Beauty, and Nike. For each pick, he details the multi-year investment thesis, financial growth trends, margin expansion potential, and long-term price targets.",
    "topics": [
-    "long-term investing",
-    "stock picks",
-    "portfolio update",
-    "growth stocks",
-    "valuation"
+    "Top Stocks to Buy",
+    "Portfolio Update",
+    "Long-Term Investing",
+    "Turnarounds",
+    "Earnings Growth"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
   "channel_title": "Financial Education",
   "duration_sec": 2003,
   "id": "NDNR40EKUAE",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-07T06:22:12Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-10T03:34:44Z",
   "published_at": "2026-10-06T01:20:54Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/NDNR40EKUAE/mqdefault.jpg",
   "title": "7 Stocks to Buy BEFORE October 31, 2026‼️",
-  "tokens": 173025,
+  "tokens": 175072,
   "url": "https://www.youtube.com/watch?v=NDNR40EKUAE"
  },
  "NWR1BRFnsrY": {
@@ -10365,37 +10123,48 @@
   "analysis": {
    "category": "Portfolio Update",
    "key_points": [
-    "Public portfolio performance is up 31% year-to-date, outperforming the S&P 500.",
-    "Critiques a viral tweet suggesting retirement on a 5.6% 30-year Treasury yield, arguing that inflation erodes purchasing power and $42,000/year is insufficient for a comfortable lifestyle.",
-    "Analyzes Nike's earnings, noting declining revenues in China and Converse offset by positive North America growth, and grades the report a C- minus.",
-    "Reacts to Micron's CEO interview on CNBC regarding record margins, strong memory demand, and AI tailwinds.",
-    "Executes trades in his private portfolio, including selling Nike shares to buy Jan 2029 $35 call options, and buying shares in CELH, RH, and WYNN."
+    "Public portfolio sits at roughly $5.16 million, up 31% year-to-date compared to 13% for the S&P 500.",
+    "Argues against the idea of retiring on 30-year Treasury yields, noting severe purchasing power erosion from inflation over 30 years compared to equities compounding.",
+    "Sold ~$27,000 worth of Nike common stock to buy long-dated January 2029 $35 strike call options at ~$9.50 premium.",
+    "Executed new purchases in a private portfolio: AXP (40 shares at $300.46), WYNN (400 shares at $77.02), RH (100 shares at $120.38), and CELH (30 shares at $27.52).",
+    "Applauds Micron CEO Sanjay Mehrotra for rewarding employees with incentive compensation despite short-term margin pressure, highlighting strong visibility into 2031."
    ],
-   "market_view": "The market remains strong with AI tailwinds and robust corporate earnings, though rising Treasury yields present ongoing volatility for valuations.",
+   "market_view": "Equities remain superior to bonds over long horizons despite short-term interest rate headwinds, though a spike in 10-year Treasury yields to 7-8% could trigger a severe stock market crash.",
    "portfolio_snapshot": [],
    "sentiment": "bullish",
    "stock_moves": [
     {
      "action": "SELL",
-     "company": "Nike, Inc.",
+     "company": "Nike",
      "is_own_position": true,
-     "position_note": "Sold $27,000 worth of shares, then bought Jan 2029 $35 call options.",
+     "position_note": "Sold ~$27,000 in common shares to fund call option purchase",
      "price": "",
-     "rationale": "Sold underlying shares to build a leveraged options position expiring in 2029, expressing long-term confidence in Nike despite weak short-term numbers in China.",
+     "rationale": "Sold common equity to restructure the position into January 2029 $35 strike call options for higher leverage, believing China and Converse headwinds will turn around in the next year or two.",
      "ticker": "NKE",
      "timeframe": "this video",
-     "timestamp": "17:11"
+     "timestamp": "17:00"
     },
     {
      "action": "ADD",
-     "company": "Celsius Holdings Inc.",
+     "company": "American Express",
      "is_own_position": true,
-     "position_note": "Bought 30 shares",
-     "price": "27.52",
-     "rationale": "Added to his position following recent market dips.",
-     "ticker": "CELH",
+     "position_note": "Bought 40 shares",
+     "price": "300.46",
+     "rationale": "Added to his position in a private portfolio at $300.46 per share.",
+     "ticker": "AXP",
      "timeframe": "this video",
-     "timestamp": "19:48"
+     "timestamp": "19:53"
+    },
+    {
+     "action": "ADD",
+     "company": "Wynn Resorts",
+     "is_own_position": true,
+     "position_note": "Bought 400 shares",
+     "price": "77.02",
+     "rationale": "Purchased 400 shares at $77.02, calling it one of the most well-run resort companies globally and noting the stock is heavily discounted.",
+     "ticker": "WYNN",
+     "timeframe": "this video",
+     "timestamp": "20:05"
     },
     {
      "action": "ADD",
@@ -10403,69 +10172,58 @@
      "is_own_position": true,
      "position_note": "Bought 100 shares",
      "price": "120.38",
-     "rationale": "Accumulating more shares of the high-end home furnishings retailer.",
+     "rationale": "Added 100 shares in his private portfolio at $120.38.",
      "ticker": "RH",
      "timeframe": "this video",
-     "timestamp": "19:48"
+     "timestamp": "20:22"
     },
     {
      "action": "ADD",
-     "company": "Wynn Resorts, Ltd.",
+     "company": "Celsius Holdings",
      "is_own_position": true,
-     "position_note": "Bought 400 shares",
-     "price": "77.02",
-     "rationale": "Taking advantage of a lower share price in a well-run resort company.",
-     "ticker": "WYNN",
+     "position_note": "Bought 30 shares",
+     "price": "27.52",
+     "rationale": "Added 30 shares at $27.52.",
+     "ticker": "CELH",
      "timeframe": "this video",
-     "timestamp": "19:48"
-    },
-    {
-     "action": "ADD",
-     "company": "American Express Company",
-     "is_own_position": true,
-     "position_note": "Bought 40 shares",
-     "price": "300.46",
-     "rationale": "Added to his financial sector exposure.",
-     "ticker": "AXP",
-     "timeframe": "this video",
-     "timestamp": "19:48"
+     "timestamp": "20:27"
     },
     {
      "action": "MENTION",
-     "company": "Micron Technology, Inc.",
+     "company": "Micron Technology",
      "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "Discussed Micron's exceptional earnings report, record gross margins, and critical role in the AI memory boom.",
+     "rationale": "Reacted to CEO Sanjay Mehrotra's CNBC interview; praised the company's decision to share profits with workers and highlighted strong demand visibility through 2031.",
      "ticker": "MU",
-     "timeframe": "this video",
-     "timestamp": "01:56"
+     "timeframe": "",
+     "timestamp": "27:52"
     }
    ],
-   "summary": "Jeremy Lefebvre reviews his public account performance, reacts to a tweet comparing Treasury bonds to equity investing, discusses his views on inflation and retirement math, and breaks down recent earnings reports for Nike and Micron. He also shares a personal portfolio move in Nike, where he sold shares and opened long-dated call options, along with purchases in Celsius, RH, and Wynn Resorts.",
+   "summary": "Jeremy Lefebvre provides a portfolio update showing his public account reaching over $5.16 million and outperforming the S&P 500 year-to-date. He breaks down recent transactions, including selling his common shares in Nike to replace them with long-dated call options, and adding to positions in American Express, Wynn Resorts, RH, and Celsius. In the latter half, he reacts to a post about retiring on Treasury bonds, along with CNBC interviews featuring Professor Jeremy Siegel on interest rates and Micron CEO Sanjay Mehrotra discussing long-term semiconductor demand.",
    "topics": [
     "Portfolio Update",
-    "Earnings Reaction",
-    "Interest Rates",
     "Options Trading",
-    "Stock Analysis"
+    "Treasury Yields",
+    "Earnings Reaction",
+    "Interest Rates"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UC12lnsYNt8_VthTNOuOGTmQ",
   "channel_title": "Jeremy Lefebvre Makes Money",
   "duration_sec": 2017,
   "id": "_2kSZRoEVgg",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-07T06:22:54Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-10T03:37:02Z",
   "published_at": "2026-10-02T00:35:47Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/_2kSZRoEVgg/mqdefault.jpg",
   "title": "sold",
-  "tokens": 173703,
+  "tokens": 173730,
   "url": "https://www.youtube.com/watch?v=_2kSZRoEVgg"
  },
  "__X-_KndeQQ": {
@@ -12081,39 +11839,39 @@
   "analysis": {
    "category": "Education",
    "key_points": [
-    "Your net worth and portfolio value explode significantly between years 15 and 25 of investing.",
-    "Starting with $10,000 and contributing $1,000 a month at a 15% return yields $690,000 by year 15, but over $3 million by year 25.",
-    "Starting your investing journey as early as possible is critical for capturing long-term compounding benefits.",
-    "Investors must avoid high-risk speculation and margin to protect their portfolios from catastrophic losses."
+    "Compounding growth accelerates exponentially in years 15 through 25 of disciplined investing.",
+    "A $10,000 starting portfolio with $1,000 monthly contributions at 15% annual return reaches ~$690,000 by year 15.",
+    "Over the next 10 years (year 15 to 25), that same investment schedule expands from $690,000 to over $3,000,000.",
+    "Starting as early as possible and passing financial literacy to future generations is essential.",
+    "Investors should avoid catastrophic portfolio risks like heavy margin borrowing or speculative call options."
    ],
-   "market_view": "The creator maintains an optimistic view on long-term market investing, stressing that consistent contributions and staying disciplined over 15 to 25 years will yield massive financial rewards.",
+   "market_view": "Consistent compounding and disciplined investing can yield life-changing returns over a 15- to 25-year horizon, provided investors avoid reckless leverage and speculative blowups.",
    "portfolio_snapshot": [],
    "sentiment": "bullish",
    "stock_moves": [],
-   "summary": "Jeremy Lefebvre explains the compounding math of investing over time, demonstrating how a modest initial investment and monthly contribution can grow exponentially between years 15 and 25. He emphasizes the importance of starting early in your investment journey and maintaining long-term focus to achieve substantial wealth. The creator also promotes his previous videos covering similar investment opportunities.",
+   "summary": "Jeremy explains the mathematical power of compound interest and why an investor's net worth experiences exponential acceleration between year 15 and year 25. Using an example of a $10,000 starting balance and $1,000 monthly contributions at a 15% annualized return, a portfolio grows to approximately $690,000 by year 15 before surging to over $3,000,000 by year 25. He stresses the critical importance of starting to invest as early as possible and avoiding destructive risks such as excessive leverage or reckless options trading. Ultimately, he encourages investors to remain patient and disciplined to allow the later stages of compounding to take effect.",
    "topics": [
-    "Compounding Interest",
-    "Long-Term Investing",
-    "Net Worth Growth",
-    "Personal Finance",
-    "Investing Strategy"
+    "compound interest",
+    "long term investing",
+    "wealth building",
+    "personal finance"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
   "channel_title": "Financial Education",
   "duration_sec": 180,
   "id": "dybt6E2-gZE",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-12-09T11:44:46Z",
+  "model": "gemini-flash-latest",
+  "processed_at": "2026-12-10T03:29:11Z",
   "published_at": "2026-12-08T20:45:33Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/dybt6E2-gZE/mqdefault.jpg",
   "title": "Why your net worth explodes between year 15 and year 25 investing‼️",
-  "tokens": 17992,
+  "tokens": 18594,
   "url": "https://www.youtube.com/watch?v=dybt6E2-gZE"
  },
  "eugYDXXxerU": {
@@ -12352,106 +12110,116 @@
   "analysis": {
    "category": "Buy/Sell Decision",
    "key_points": [
-    "Spent $63,000 across six different stock purchases in a single day.",
-    "Notes that while sectors like semiconductors are booming, many great companies are hitting multi-year lows.",
-    "Purchased over $7,000 of Celsius Holdings, calling it one of the most attractive risk-reward plays.",
-    "Bought over $6,000 of American Express and over $13,000 of Netflix.",
-    "Made a large purchase of nearly $16,000 in Sofi, over $12,000 in RH, and over $9,000 in Wynn Resorts."
+    "Invested a total of $63,000 across six individual stocks today.",
+    "Observes market divergence where semiconductors rally while many quality stocks are hitting 52-week or multi-year lows.",
+    "His largest buy of the day was nearly $16,000 into SoFi Technologies around $15 per share.",
+    "Added to positions in Celsius Holdings, American Express, Netflix, RH, and Wynn Resorts."
    ],
-   "market_view": "The market presents a mixed picture with semiconductors and select tech stocks performing strongly, while numerous quality companies trade at deeply depressed 52-week, 3-year, and 5-year lows.",
+   "market_view": "The market appears bullish on the surface due to semiconductor strength, but underneath many great companies are trading at 52-week to multi-year lows, acting more like a bearish market.",
    "portfolio_snapshot": [],
    "sentiment": "mixed",
    "stock_moves": [
     {
-     "action": "BUY",
-     "company": "Celsius Holdings",
+     "action": "MENTION",
+     "company": "Advanced Micro Devices, Inc.",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Highlighted as one of the hottest stocks in the entire market along with other semiconductor names.",
+     "ticker": "AMD",
+     "timeframe": "",
+     "timestamp": "00:16"
+    },
+    {
+     "action": "ADD",
+     "company": "Celsius Holdings, Inc.",
      "is_own_position": true,
-     "position_note": "Spent over $7,000",
-     "price": "$26",
-     "rationale": "Purchased because it offers the most attractive risk-reward profile in the stock market for the next three years.",
+     "position_note": "Bought over $7,000 worth",
+     "price": "~$26",
+     "rationale": "Believes Celsius offers the most attractive risk-reward profile in the stock market over the next three years.",
      "ticker": "CELH",
-     "timeframe": "today",
+     "timeframe": "this video",
      "timestamp": "01:13"
     },
     {
-     "action": "BUY",
-     "company": "American Express",
+     "action": "ADD",
+     "company": "American Express Company",
      "is_own_position": true,
-     "position_note": "Spent a little over $6,000",
-     "price": "$300",
-     "rationale": "Added shares in a great long-term company at a reasonable price.",
+     "position_note": "Bought a little over $6,000 worth",
+     "price": "Just barely over $300",
+     "rationale": "Considers it a great long-term company and wants to pick up as many shares as possible.",
      "ticker": "AXP",
-     "timeframe": "today",
+     "timeframe": "this video",
      "timestamp": "01:31"
     },
     {
-     "action": "BUY",
-     "company": "Netflix",
+     "action": "ADD",
+     "company": "Netflix, Inc.",
      "is_own_position": true,
-     "position_note": "Spent over $13,000",
-     "price": "$67",
-     "rationale": "Made a sizable investment in Netflix at current trading levels.",
+     "position_note": "Bought $13,000+ worth",
+     "price": "~$67",
+     "rationale": "Purchased a substantial block as shares traded around $67.",
      "ticker": "NFLX",
-     "timeframe": "today",
+     "timeframe": "this video",
      "timestamp": "01:46"
     },
     {
-     "action": "BUY",
-     "company": "SoFi Technologies",
+     "action": "ADD",
+     "company": "SoFi Technologies, Inc.",
      "is_own_position": true,
-     "position_note": "Spent nearly $16,000",
-     "price": "$15",
-     "rationale": "Executed a large position increase ('big boy buy') following recent trading stability around $15.",
+     "position_note": "Bought nearly $16,000 worth (largest buy of the day)",
+     "price": "~$15",
+     "rationale": "Felt it was time to make a major buy after the stock consolidated around $15 recently.",
      "ticker": "SOFI",
-     "timeframe": "today",
-     "timestamp": "02:04"
+     "timeframe": "this video",
+     "timestamp": "02:05"
     },
     {
-     "action": "BUY",
+     "action": "ADD",
      "company": "RH",
      "is_own_position": true,
-     "position_note": "Spent over $12,000",
-     "price": "$120",
-     "rationale": "Added more shares of the high-end home furnishings retailer.",
+     "position_note": "Bought over $12,000 worth",
+     "price": "~$120",
+     "rationale": "Remains very bullish on the company's prospects over the next few years.",
      "ticker": "RH",
-     "timeframe": "today",
+     "timeframe": "this video",
      "timestamp": "02:25"
     },
     {
-     "action": "BUY",
-     "company": "Wynn Resorts",
+     "action": "ADD",
+     "company": "Wynn Resorts, Limited",
      "is_own_position": true,
-     "position_note": "Spent over $9,000",
+     "position_note": "Bought over $9,000 worth",
      "price": "",
-     "rationale": "Invested in the resort and casino operator anticipating massive future upside, particularly in Middle East property expansion.",
+     "rationale": "Sees massive upside potential over the coming years, particularly driven by their upcoming Middle East property.",
      "ticker": "WYNN",
-     "timeframe": "today",
-     "timestamp": "02:40"
+     "timeframe": "this video",
+     "timestamp": "02:37"
     }
    ],
-   "summary": "The creator shares that he recently spent $63,000 on six specific stocks for his portfolio. He highlights a mixed market environment where semiconductor and certain tech stocks are performing well, while many other great companies are trading at multi-year lows. He breaks down his six latest purchases: Celsius Holdings, American Express, Netflix, Sofi, RH (Restoration Hardware), and Wynn Resorts.",
+   "summary": "Jeremy Lefebvre reveals that he invested $63,000 across six different stocks today. While semiconductor names like AMD continue to rally, he notes that many quality companies across the broader market are trading near multi-year lows, presenting attractive buying opportunities. He breaks down the dollar amounts, share prices, and rationales for each of the six purchases: Celsius Holdings, American Express, Netflix, SoFi Technologies, RH, and Wynn Resorts.",
    "topics": [
     "Stock Purchases",
     "Portfolio Update",
-    "Market Outlook",
-    "Value Investing"
+    "Value Investing",
+    "Market Breadth"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
   "channel_title": "Financial Education",
   "duration_sec": 180,
   "id": "hGruKBJfqIM",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-07T06:22:26Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-10T03:35:38Z",
   "published_at": "2026-10-02T20:44:20Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/hGruKBJfqIM/mqdefault.jpg",
   "title": "I spent $63,000 on these 6 stocks today‼️",
-  "tokens": 18631,
+  "tokens": 18734,
   "url": "https://www.youtube.com/watch?v=hGruKBJfqIM"
  },
  "hJ4jacgJdYU": {
@@ -15806,6 +15574,162 @@
   "tokens": 302015,
   "url": "https://www.youtube.com/watch?v=qXM5TnZ6IKM"
  },
+ "rJ3jb_sdcow": {
+  "analysis": {
+   "category": "Market Commentary",
+   "key_points": [
+    "Investors must learn to embrace volatility and avoid blowing up accounts with short-term options or margin.",
+    "Nvidia experienced a massive algorithmic flash crash after Bloomberg published a misread headline regarding CEO Jensen Huang.",
+    "Micron's two-year buyback restriction expired, allowing aggressive share repurchases, though Jeremy prefers cash preservation.",
+    "Celsius Holdings appointed Tanya Berman to lead Alani Nu and was added to Goldman Sachs' conviction list with a $45 price target.",
+    "AMD is positioning itself to win physical AI robotics over Nvidia through leadership changes and the acquisition of Robotec.ai.",
+    "Jeremy predicts the 10-year Treasury yield will drop significantly over the next 6 to 12 months, benefiting housing and consumer discretionary plays.",
+    "Jeremy plans to continue accumulating RH shares through February, hoping earnings volatility creates buying opportunities."
+   ],
+   "market_view": "Jeremy's public portfolio sits at roughly $4.86M. He expects continued macro and stock-level volatility but anticipates the 10-year Treasury yield will decline sharply over the next 6-12 months, advising investors to dollar-cost average steadily instead of gambling.",
+   "portfolio_snapshot": [
+    {
+     "ticker": "AMD",
+     "weight_pct": 23.0
+    },
+    {
+     "ticker": "CELH",
+     "weight_pct": 6.66
+    },
+    {
+     "ticker": "RKLB",
+     "weight_pct": 6.47
+    },
+    {
+     "ticker": "SOFI",
+     "weight_pct": 2.74
+    },
+    {
+     "ticker": "TSLA",
+     "weight_pct": 2.7
+    },
+    {
+     "ticker": "NKE",
+     "weight_pct": 3.08
+    }
+   ],
+   "sentiment": "bullish",
+   "stock_moves": [
+    {
+     "action": "HOLD",
+     "company": "Advanced Micro Devices, Inc.",
+     "is_own_position": true,
+     "position_note": "Position valued at over $1.11M in public account",
+     "price": "",
+     "rationale": "Jeremy is holding long term with a $1,000+ price target, confident that Lisa Su's leadership and the acquisition of Robotec.ai position AMD to dominate physical AI and robotics.",
+     "ticker": "AMD",
+     "timeframe": "long term",
+     "timestamp": "25:34"
+    },
+    {
+     "action": "HOLD",
+     "company": "Celsius Holdings, Inc.",
+     "is_own_position": true,
+     "position_note": "Position valued at ~$324k, up over $81k",
+     "price": "",
+     "rationale": "Jeremy expects CELH to reach $50+ by the end of 2027 and $100+ by 2030, supported by new Alani Nu leadership, buyback expansion, and international growth.",
+     "ticker": "CELH",
+     "timeframe": "long term",
+     "timestamp": "14:45"
+    },
+    {
+     "action": "ACCUMULATE",
+     "company": "RH",
+     "is_own_position": true,
+     "position_note": "Newest position; keeping position size controlled due to high risk",
+     "price": "",
+     "rationale": "Jeremy is accumulating shares ahead of earnings, hoping the stock trades flat or down so he can continue buying through February to capture high upside from luxury housing clientele.",
+     "ticker": "RH",
+     "timeframe": "through February",
+     "timestamp": "44:36"
+    },
+    {
+     "action": "MENTION",
+     "company": "NVIDIA Corporation",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Believes the stock remains rangebound between $125 and $200+ and faces continued tax-loss harvesting and headline noise into year-end.",
+     "ticker": "NVDA",
+     "timeframe": "",
+     "timestamp": "05:34"
+    },
+    {
+     "action": "MENTION",
+     "company": "Micron Technology, Inc.",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Discussed the expiration of buyback restrictions under the CHIPS Act; Jeremy argues the company should hoard cash rather than execute buybacks at current levels.",
+     "ticker": "MU",
+     "timeframe": "",
+     "timestamp": "11:58"
+    },
+    {
+     "action": "WATCH",
+     "company": "iShares 20+ Year Treasury Bond ETF",
+     "is_own_position": false,
+     "position_note": "Not buying personally due to higher upside in individual equities",
+     "price": "",
+     "rationale": "Anticipates TLT could rise to $100+ as 10-year Treasury yields drop over the next 6 to 12 months.",
+     "ticker": "TLT",
+     "timeframe": "next 6-12 months",
+     "timestamp": "35:24"
+    },
+    {
+     "action": "WATCH",
+     "company": "Zillow Group, Inc.",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Notes that lower mortgage rates and an unfreezing housing market could drive Zillow shares higher.",
+     "ticker": "Z",
+     "timeframe": "2027",
+     "timestamp": "36:27"
+    },
+    {
+     "action": "WATCH",
+     "company": "Rocket Companies, Inc.",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Identified as a major beneficiary of refinancing and mortgage activity if interest rates drop.",
+     "ticker": "RKT",
+     "timeframe": "2027",
+     "timestamp": "37:51"
+    }
+   ],
+   "summary": "Jeremy discusses recent market volatility and emphasizes why long-term investors should embrace price swings rather than fear them. He covers Nvidia's delayed 10-Q filing and an algorithm-driven flash crash caused by a misreported headline, alongside Micron's lifted buyback restrictions. He reviews executive leadership changes and expansion at Celsius Holdings, as well as AMD's strategic acquisition of Robotec.ai for physical AI. Lastly, he analyzes Kevin Warsh's hawkish economic comments, predicts falling 10-year Treasury yields, and highlights his strategy for accumulating RH ahead of earnings.",
+   "topics": [
+    "Market Volatility",
+    "Semiconductors",
+    "Treasury Yields",
+    "Earnings",
+    "Physical AI"
+   ]
+  },
+  "analysis_version": 1,
+  "attempts": 1,
+  "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
+  "channel_title": "Financial Education",
+  "duration_sec": 2949,
+  "id": "rJ3jb_sdcow",
+  "live_status": "none",
+  "method": "video",
+  "model": "gemini-flash-latest",
+  "processed_at": "2026-12-10T03:24:59Z",
+  "published_at": "2026-12-10T01:16:40Z",
+  "status": "ok",
+  "thumbnail": "https://i.ytimg.com/vi/rJ3jb_sdcow/mqdefault.jpg",
+  "title": "Everything just changed for Stocks‼️",
+  "tokens": 254930,
+  "url": "https://www.youtube.com/watch?v=rJ3jb_sdcow"
+ },
  "rWGCYCtZMKM": {
   "analysis": {
    "category": "Buy/Sell Decision",
@@ -16566,50 +16490,63 @@
   "analysis": {
    "category": "Market Commentary",
    "key_points": [
-    "October is historically a volatile month for the Nasdaq, offering strategic buying opportunities.",
-    "Bond yields and oil prices remain central drivers of inflation fears and market sentiment.",
-    "AMD's acquisition of World Labs highlights the ongoing convergence of AI software and hardware.",
-    "Jeremy's public account value increased by $15,000, bringing it to over $5.15 million."
+    "Jeremy's public portfolio gained $15,385 (+0.30%) on the day, bringing the total value to approximately $5.15 million (+176.85% over three years).",
+    "Historically, October brings huge percentage swings in the Nasdaq, which Jeremy believes will present prime buying opportunities, especially in beaten-down small- and mid-cap stocks ($3B-$20B market cap).",
+    "Jeremy argues that bond yields are primarily dictated by oil and gas prices; if energy costs ease, yields and inflation fears should decline.",
+    "Anthropic and AI leaders are using fear tactics and existential threat narratives to build extreme hype and secure multi-trillion-dollar valuations ahead of going public.",
+    "AMD's $8.2B all-stock acquisition of World Labs excites Jeremy because it aligns world-class spatial AI talent with AMD stock performance and positions AMD well for 2030 and beyond."
    ],
-   "market_view": "October brings historical volatility to the Nasdaq, presenting great buying opportunities for discounted small-cap and tech stocks.",
+   "market_view": "October historical volatility creates strong multi-year buying opportunities, especially in beaten-down $3B to $20B market cap companies trading at multi-year lows.",
    "portfolio_snapshot": [],
    "sentiment": "bullish",
    "stock_moves": [
     {
-     "action": "MENTION",
+     "action": "HOLD",
      "company": "Advanced Micro Devices",
+     "is_own_position": true,
+     "position_note": "Considers holding a larger portion for the super long-term (2030+) rather than cashing out as much as previously planned",
+     "price": "",
+     "rationale": "Jeremy is enthusiastic about AMD acquiring Fei-Fei Li's World Labs in an all-stock deal, viewing spatial and physical AI as a massive post-2027 growth driver that aligns top talent with AMD's equity.",
+     "ticker": "AMD",
+     "timeframe": "this video",
+     "timestamp": "21:42"
+    },
+    {
+     "action": "MENTION",
+     "company": "NVIDIA",
      "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "Discussed in the context of their recent acquisition of World Labs and AI roadmap expansion.",
-     "ticker": "AMD",
+     "rationale": "Mentioned as the primary winner of the current AI chip generation and LLM hype cycle, though AMD is attempting to catch up in future AI architectures.",
+     "ticker": "NVDA",
      "timeframe": "",
-     "timestamp": "00:51"
+     "timestamp": "12:05"
     }
    ],
-   "summary": "Jeremy Lefebvre reacts to various financial news reports regarding bond yields, tech stock evaluations, and AMD's acquisition of Fei-Fei Li's World Labs. He notes that October is historically a volatile month for the Nasdaq, presenting unique buying opportunities in smaller-cap and tech stocks. Lefebvre also shares that his public portfolio recently gained $15,000 and discusses the broader market and AI landscape.",
+   "summary": "Jeremy reviews his public portfolio's daily performance, which gained over $15,000 to sit above $5.15 million, and shares historical data showing October is typically a volatile and high-opportunity month for stocks. He reacts to market commentary from Ed Yardeni on rising bond yields and oil prices, as well as Dan Ives discussing Anthropic's potential IPO and AI safety hype. Finally, Jeremy analyzes AMD's $8.2 billion all-stock acquisition of Fei-Fei Li's World Labs, concluding that the deal positions AMD strongly for physical AI and makes him want to hold onto more of his AMD shares long-term.",
    "topics": [
-    "Market Commentary",
-    "AI stocks",
-    "Interest rates",
-    "Tech acquisitions"
+    "Market Volatility",
+    "October Seasonality",
+    "Bond Yields",
+    "AI Hype",
+    "AMD Acquisition"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UC12lnsYNt8_VthTNOuOGTmQ",
   "channel_title": "Jeremy Lefebvre Makes Money",
   "duration_sec": 2244,
   "id": "t4BJTz6YniU",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-07T06:24:15Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-10T03:41:30Z",
   "published_at": "2026-09-29T23:29:44Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/t4BJTz6YniU/mqdefault.jpg",
   "title": "The Market is about to GO INSANE‼️",
-  "tokens": 192315,
+  "tokens": 193486,
   "url": "https://www.youtube.com/watch?v=t4BJTz6YniU"
  },
  "tUDXGrN1eMk": {
