@@ -1742,125 +1742,120 @@
  },
  "4TDE3Qu1oUs": {
   "analysis": {
-   "category": "Earnings Reaction",
+   "category": "Market Commentary",
    "key_points": [
-    "Salesforce stock surged almost 23% following positive earnings and the announcement of the 'Claudeforce' AI partnership with Anthropic.",
-    "Dan Niles shares a cautious view that AI is in a bubble, though he does not expect it to pop immediately.",
-    "Jeremy emphasizes the importance of avoiding complacency and maintaining rigorous fundamental analysis as a long-term investor.",
-    "Discussion covers the strong market position of software-as-a-service (SaaS) and AI application layers compared to hardware reliance.",
-    "Jeremy reviews multiple watchlist stocks including Celsius, Snowflake, and Nike, highlighting their long-term growth opportunities and short-term challenges."
+    "Salesforce (CRM) surged roughly 23%, generating a nearly $50,000 single-day gain in Jeremy's public portfolio.",
+    "Jeremy believes money is beginning to rotate from hardware and semiconductor chip stocks into software and SaaS application plays.",
+    "Reacting to Dan Niles, Jeremy agrees that AI spending could eventually experience a bust cycle around 2027 or 2028 when heavy capex impacts free cash flow and depreciation rises.",
+    "Salesforce and Anthropic's 'Claudeforce' integration demonstrates strong enterprise moats and defensibility against perceived SaaS disruption.",
+    "Jeremy continues to monitor consumer and growth plays including Celsius Holdings, e.l.f. Beauty, Nike, and RH."
    ],
-   "market_view": "Jeremy remains strongly bullish on high-quality tech and SaaS stocks, emphasizing that long-term disciplined investing and careful stock selection yield life-changing wealth over time.",
-   "portfolio_snapshot": [
-    {
-     "ticker": "CRM",
-     "weight_pct": 0.0
-    }
-   ],
+   "market_view": "Expects AI-related momentum to transition into the software and application layer over the next several years, with any eventual capex hangover or bust cycle more likely delayed until 2027 or 2028.",
+   "portfolio_snapshot": [],
    "sentiment": "bullish",
    "stock_moves": [
     {
      "action": "HOLD",
-     "company": "Salesforce, Inc.",
+     "company": "Salesforce Inc.",
      "is_own_position": true,
-     "position_note": "Public account value saw a $49,497 gain in a single day, up 22.58%.",
+     "position_note": "Position valued around $268,000; up nearly $50k in one day",
      "price": "",
-     "rationale": "Jeremy owns Salesforce and highlights its massive nearly 23% daily gain driven by earnings beats and the new Claudeforce partnership.",
+     "rationale": "Salesforce demonstrated strong enterprise moats, expanding customer retention, and new AI integration through its Claudeforce partnership with Anthropic.",
      "ticker": "CRM",
      "timeframe": "this video",
      "timestamp": "00:20"
     },
     {
-     "action": "HOLD",
-     "company": "Palantir Technologies Inc.",
-     "is_own_position": true,
-     "position_note": "Moved big during the recent rally.",
-     "price": "",
-     "rationale": "Jeremy notes Palantir is a key position that has experienced significant percentage gains alongside other SaaS stocks.",
-     "ticker": "PLTR",
-     "timeframe": "this video",
-     "timestamp": "00:32"
-    },
-    {
      "action": "WATCH",
      "company": "Celsius Holdings, Inc.",
      "is_own_position": false,
-     "position_note": "Considered a big opportunity on any downward move.",
+     "position_note": "On his 'Stocks to Buy' watchlist",
      "price": "",
-     "rationale": "Jeremy views Celsius as a great long-term opportunity, preferring the stock to trade in the 20s and 30s rather than higher valuation levels.",
+     "rationale": "Views recent dips as long-term buying opportunities while the stock trades in the $20s to $30s range.",
      "ticker": "CELH",
      "timeframe": "this video",
      "timestamp": "08:38"
     },
     {
      "action": "WATCH",
-     "company": "Netflix, Inc.",
+     "company": "RH",
      "is_own_position": false,
-     "position_note": "Attractive risk-reward profile in big tech.",
+     "position_note": "Watching closely; has not started a position yet",
      "price": "",
-     "rationale": "Jeremy notes Netflix has significant long-term upside and one of the most attractive risk-reward profiles in big tech.",
-     "ticker": "NFLX",
+     "rationale": "Monitoring for an attractive long-term entry point.",
+     "ticker": "RH",
      "timeframe": "this video",
-     "timestamp": "09:21"
+     "timestamp": "09:15"
     },
     {
      "action": "WATCH",
-     "company": "e.f.i.n. beauty (e.l.f. Beauty, Inc.)",
+     "company": "Netflix, Inc.",
      "is_own_position": false,
-     "position_note": "Stock has doubled from its previous lows.",
+     "position_note": "On 'Stocks to Buy' watchlist",
      "price": "",
-     "rationale": "Jeremy views e.l.f. as a strong long-term buy despite its steep run-up, emphasizing that robust fundamental projections make it worth monitoring.",
+     "rationale": "Believes Netflix offers one of the most attractive long-term risk/reward profiles in Big Tech despite recent upside moves.",
+     "ticker": "NFLX",
+     "timeframe": "this video",
+     "timestamp": "09:22"
+    },
+    {
+     "action": "HOLD",
+     "company": "e.l.f. Beauty, Inc.",
+     "is_own_position": true,
+     "position_note": "Held in portfolio and featured on watchlists",
+     "price": "",
+     "rationale": "Views the company as possessing solid multi-year growth potential even after shares doubled over recent months.",
      "ticker": "ELF",
      "timeframe": "this video",
      "timestamp": "09:52"
     },
     {
-     "action": "WATCH",
-     "company": "NIKE, Inc.",
-     "is_own_position": false,
-     "position_note": "Currently facing near-term headwinds.",
+     "action": "HOLD",
+     "company": "Nike, Inc.",
+     "is_own_position": true,
+     "position_note": "Held in core portfolio",
      "price": "",
-     "rationale": "Jeremy maintains his long-term belief in Nike despite current struggles with disappointing numbers and a difficult short-term environment.",
+     "rationale": "Conviction remains intact despite short-term retail sector headwinds stemming from weak competitor earnings reports.",
      "ticker": "NKE",
      "timeframe": "this video",
-     "timestamp": "13:13"
+     "timestamp": "13:14"
     },
     {
-     "action": "MENTION",
+     "action": "HOLD",
      "company": "NVIDIA Corporation",
-     "is_own_position": false,
-     "position_note": "",
+     "is_own_position": true,
+     "position_note": "Held in core portfolio",
      "price": "",
-     "rationale": "Discussed in the context of Dan Niles' CNBC clip debating whether AI chip demand represents a temporary bubble.",
+     "rationale": "Acknowledges huge demand and strong guidance while reacting to Dan Niles' commentary regarding potential cyclical bottlenecks.",
      "ticker": "NVDA",
      "timeframe": "this video",
-     "timestamp": "00:58"
+     "timestamp": "14:26"
     }
    ],
-   "summary": "Jeremy Lefebvre reacts to various financial news clips, including Dan Niles discussing AI bubble concerns and Salesforce CEO Marc Benioff talking about the 'Claudeforce' AI partnership with Anthropic. Jeremy highlights Salesforce stock surging on the news and reflects on portfolio discipline, long-term wealth building, and the importance of having conviction during market cycles. He also reviews other major stocks including Snowflake, Celsius, and Nike.",
+   "summary": "Jeremy discusses the massive rally in SaaS stocks, highlighting his Salesforce (CRM) position gaining nearly $50,000 in a single day following earnings and strategic updates. He reacts to CNBC clips featuring Dan Niles discussing whether AI is in a bubble, as well as an interview with Salesforce CEO Marc Benioff and Anthropic CEO Dario Amodei regarding their new Claudeforce partnership. Jeremy shares his perspective on the shift from AI hardware and semiconductor spending toward enterprise software application layers. Additionally, he reviews several opportunities on his watchlist including Celsius, e.l.f. Beauty, RH, and Nike.",
    "topics": [
+    "SaaS stocks",
     "Salesforce",
-    "AI Stocks",
-    "Cloud Computing",
-    "Portfolio Management",
-    "Earnings Reaction"
+    "AI bubble",
+    "Claudeforce",
+    "Portfolio Update"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UC12lnsYNt8_VthTNOuOGTmQ",
   "channel_title": "Jeremy Lefebvre Makes Money",
   "duration_sec": 2856,
   "id": "4TDE3Qu1oUs",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-09T07:02:50Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-13T04:47:29Z",
   "published_at": "2026-08-28T00:30:38Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/4TDE3Qu1oUs/mqdefault.jpg",
   "title": "These 2 Stocks will beast next‼️",
-  "tokens": 245157,
+  "tokens": 246246,
   "url": "https://www.youtube.com/watch?v=4TDE3Qu1oUs"
  },
  "4jHsv4_P_D4": {
@@ -8574,16 +8569,17 @@
  },
  "Q6G8pXFkKLk": {
   "analysis": {
-   "category": "Stock Deep Dive",
+   "category": "Watchlist",
    "key_points": [
-    "Public account value reached $4.8M, up around $400k in August 2026.",
-    "Advocates for long-term investing, consistency, and disciplined savings over short-term economic complaining.",
-    "Stock #1: Celsius (CELH) - Views it as a massive growth story trading at a discounted forward PE with a strong Pepsi partnership.",
-    "Stock #2: SoFi (SOFI) - Multi-year buy under $20, highlighting its fintech and banking dominance among younger generations.",
-    "Stock #3: Netflix (NFLX) - Aggressively adding shares, pointing to strong operating cash flow and high growth potential.",
-    "Stock #4: Wynn Resorts (WYNN) - Views it as a deeply misunderstood luxury asset play trading below fair intrinsic property value."
+    "Jeremy's public stock portfolio increased by roughly $400,000 in August 2026, reaching an all-time high balance of $4,800,120.",
+    "Major recent portfolio winners rebounding sharply over the past three months include e.l.f. Beauty (ELF), ServiceNow (NOW), and Salesforce (CRM).",
+    "Encourages investors to adopt a 15-year wealth-building mindset by investing at least $1,000 monthly, side-hustling to earn more, and ignoring macro or political distractions.",
+    "Celsius Holdings (CELH) is a top buy target in the $28–$33 range due to massive room for margin expansion and distribution synergy with Pepsi.",
+    "SoFi Technologies (SOFI) is viewed as a generational winner taking banking and fintech market share from legacy financial institutions, with a long-term target of $50–$100.",
+    "Netflix (NFLX) is being aggressively accumulated due to strong pricing power, burgeoning ad revenue, surging free cash flow, and aggressive share buybacks.",
+    "Wynn Resorts (WYNN) is considered a deep value play under $100 with world-class assets and significant upside potential from its upcoming Middle East resort project."
    ],
-   "market_view": "Public account value stands at $4,800,120.92, showing strong positive performance.",
+   "market_view": "Jeremy remains highly optimistic about individual high-growth, high-quality businesses despite broader macro and inflationary noise, with his public portfolio hitting $4.8 million.",
    "portfolio_snapshot": [],
    "sentiment": "bullish",
    "stock_moves": [
@@ -8591,72 +8587,104 @@
      "action": "ACCUMULATE",
      "company": "Celsius Holdings, Inc.",
      "is_own_position": true,
-     "position_note": "Target range $28-$33",
-     "price": "31.45",
-     "rationale": "Strong growth in market share, amazing balance sheet, and a powerful strategic partnership with Pepsi.",
+     "position_note": "Loading up in the $28 to $33 price range; long-term target over $100",
+     "price": "$31.45",
+     "rationale": "Celsius holds approximately 20% market share in US energy drinks, benefits from Pepsi distribution and the fast-growing Alani Nu brand, and has substantial upside potential as gross and operating margins expand toward industry benchmarks.",
      "ticker": "CELH",
      "timeframe": "September 2026",
-     "timestamp": "09:00"
+     "timestamp": "09:01"
     },
     {
      "action": "ACCUMULATE",
      "company": "SoFi Technologies, Inc.",
      "is_own_position": true,
-     "position_note": "Up 93% on multi-year buy, buying under $20",
-     "price": "17.88",
-     "rationale": "Multi-product fintech and banking model capturing next-gen banking customers at scale.",
+     "position_note": "Multi-year position up 93%; considers anything under $20 a 'grab and stash'",
+     "price": "$17.88",
+     "rationale": "SoFi is successfully capturing younger demographics (Millennials, Gen Z, and Gen Alpha) with its asset-light digital banking and fintech suite, positioning it to become a $50–$100 stock over the next 5–10 years.",
      "ticker": "SOFI",
-     "timeframe": "Multi-year buy",
+     "timeframe": "September 2026",
      "timestamp": "18:50"
     },
     {
-     "action": "ADD",
+     "action": "ACCUMULATE",
      "company": "Netflix, Inc.",
      "is_own_position": true,
-     "position_note": "Added aggressively, up over $15,000 on recent tranches",
-     "price": "81.05",
-     "rationale": "Growing operating cash flow, expanding margins, and declining share count make it a low-risk big tech winner.",
+     "position_note": "Currently adding aggressively; shares held across multiple lots from $68.89 to $81",
+     "price": "$81.05",
+     "rationale": "Netflix generates rapidly expanding free cash flow per share while consistently reducing share count through buybacks, with additional long-term growth runways from ad-supported tiers and international markets.",
      "ticker": "NFLX",
-     "timeframe": "June-July 2026",
-     "timestamp": "25:00"
+     "timeframe": "September 2026",
+     "timestamp": "25:01"
     },
     {
-     "action": "WATCH",
+     "action": "ACCUMULATE",
      "company": "Wynn Resorts, Limited",
-     "is_own_position": false,
-     "position_note": "Considered a buy under $100",
-     "price": "91.28",
-     "rationale": "Massive property assets trading at a low market cap due to temporary past pandemic closures.",
+     "is_own_position": true,
+     "position_note": "Considers any price under $100 a clear buy",
+     "price": "$91.28",
+     "rationale": "At a valuation under $10 billion market cap, Wynn trades at a massive discount relative to the replacement value of its premier luxury properties in Vegas, Macau, Boston, and its upcoming monopoly resort in the Middle East.",
      "ticker": "WYNN",
-     "timeframe": "Current",
+     "timeframe": "September 2026",
      "timestamp": "30:38"
+    },
+    {
+     "action": "HOLD",
+     "company": "e.l.f. Beauty, Inc.",
+     "is_own_position": true,
+     "position_note": "Up over $125,000 total gain in public account",
+     "price": "$109.00",
+     "rationale": "Recapped the stock's massive recovery from $49 less than three months prior to $109.",
+     "ticker": "ELF",
+     "timeframe": "recent",
+     "timestamp": "00:23"
+    },
+    {
+     "action": "HOLD",
+     "company": "ServiceNow, Inc.",
+     "is_own_position": true,
+     "position_note": "Up over $58,000 in public account",
+     "price": "$147.91",
+     "rationale": "Noted the rapid turnaround from being down on the position a few months ago to up almost 50%.",
+     "ticker": "NOW",
+     "timeframe": "recent",
+     "timestamp": "00:41"
+    },
+    {
+     "action": "HOLD",
+     "company": "Salesforce, Inc.",
+     "is_own_position": true,
+     "position_note": "Sitting on approximately $65,000 profit",
+     "price": "$257.56",
+     "rationale": "Highlighted the huge bounce back over the past three months from significant unrealized losses.",
+     "ticker": "CRM",
+     "timeframe": "recent",
+     "timestamp": "00:50"
     }
    ],
-   "summary": "In this video, Jeremy Lefebvre reviews his September 2026 portfolio gains, discusses personal finance mindset for long-term wealth, and highlights four stocks he is heavily buying: Celsius Holdings (CELH), SoFi Technologies (SOFI), Netflix (NFLX), and Wynn Resorts (WYNN). He details why each company offers strong underlying business fundamentals and attractive long-term growth potential. He also plugs his private discord community.",
+   "summary": "Jeremy recaps a tremendous month of August 2026 for his public portfolio, which gained approximately $400,000 to reach $4.8 million. He shares practical advice and mindset principles on building substantial wealth over a 15-year horizon through consistent monthly contributions and disciplined valuation. Finally, he outlines four specific stocks he plans to load up on aggressively in September 2026: Celsius Holdings, SoFi Technologies, Netflix, and Wynn Resorts.",
    "topics": [
-    "Celsius Holdings",
-    "SoFi Technologies",
-    "Netflix",
-    "Wynn Resorts",
-    "Portfolio Growth",
-    "Long-term Investing"
+    "Portfolio Update",
+    "Stock Picks",
+    "Fintech",
+    "Consumer Discretionary",
+    "Streaming"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
   "channel_title": "Financial Education",
   "duration_sec": 2315,
   "id": "Q6G8pXFkKLk",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-09T07:01:35Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-13T04:46:21Z",
   "published_at": "2026-09-01T01:35:13Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/Q6G8pXFkKLk/mqdefault.jpg",
   "title": "4 Stocks to Go ALL IN September 2026‼️",
-  "tokens": 198989,
+  "tokens": 200379,
   "url": "https://www.youtube.com/watch?v=Q6G8pXFkKLk"
  },
  "QF_I_5X5VaM": {
@@ -12622,92 +12650,100 @@
  },
  "icM65FPixWU": {
   "analysis": {
-   "category": "Stock Deep Dive",
+   "category": "Earnings Reaction",
    "key_points": [
-    "Public portfolio reached a new all-time high of nearly $4.8 million.",
-    "Palantir has surged 65% in two months, but its massive market cap raises questions about future returns relative to its growth.",
-    "Salesforce reported earnings with solid subscription revenue growth and announced a major partnership with Anthropic (Claude), driving after-hours gains.",
-    "Nvidia posted incredible Q2 earnings with 106% revenue growth and A++ financials, though sustainability of chip spending and margins remains a long-term question."
+    "Public portfolio reached a new all-time high of $4,797,067.77.",
+    "Palantir's Project Maven contract could reach $1B ARR, but at a >100 forward PE and $426B market cap, risk/reward is unfavorable.",
+    "Salesforce reported mixed Q2 earnings with rising costs, but announced a landmark 'Cloudforce' partnership with Anthropic's Claude.",
+    "Jeremy projects Salesforce stock will exit 2026 between $245–$275 and surpass $400 by 2029–2030, confirming he is holding his 1,065 shares.",
+    "ServiceNow and Salesforce are not rendered obsolete by AI; instead, they are integrating AI agents into core workflows.",
+    "Nvidia posted blowout Q2 results (revenue up 106%), but cost of revenues accelerated 87% year-over-year, indicating eventual margin compression.",
+    "Jeremy predicts Nvidia's revenue growth will decelerate significantly by 2027, making AMD the prime semiconductor growth play as it gains market share."
    ],
-   "market_view": "The public portfolio hit a new all-time high of $4,797,067. The creator maintains a long-term bullish view on the market while urging investors to focus on long-term wealth building in great companies rather than short-term noise.",
-   "portfolio_snapshot": [
-    {
-     "ticker": "NVDA",
-     "weight_pct": 7.5
-    }
-   ],
+   "market_view": "Jeremy remains long-term bullish on equities, emphasizing that strong underlying enterprise AI spending continues to propel key winners even as certain high-flyers face valuation and margin cycles. His public account sits at an all-time high of $4,797,067.77.",
+   "portfolio_snapshot": [],
    "sentiment": "bullish",
    "stock_moves": [
     {
      "action": "HOLD",
-     "company": "Palantir Technologies Inc",
+     "company": "Palantir Technologies",
      "is_own_position": true,
-     "position_note": "Bought heavily at $7 a few years ago.",
+     "position_note": "Owned position; showed substantial gains.",
      "price": "",
-     "rationale": "Palantir has seen massive gains from the June lows, driven by its Maven platform and government contracts, though its $426 billion market cap makes future multiples tougher.",
+     "rationale": "While Project Maven AI contracts are surging with the Pentagon, the stock's $426B valuation and 100+ forward PE price in perfection. Jeremy's models suggest flat to negative returns in a base case through 2030.",
      "ticker": "PLTR",
-     "timeframe": "held from prior years",
-     "timestamp": "03:16"
-    },
-    {
-     "action": "ACCUMULATE",
-     "company": "Salesforce, Inc.",
-     "is_own_position": true,
-     "position_note": "Added shares aggressively over the last 6-9 months; up over $32k in gains plus after-hours jump.",
-     "price": "",
-     "rationale": "Salesforce is one of the creator's top holdings, bolstered by solid earnings and the newly announced 'Cloudforce' partnership with Anthropic.",
-     "ticker": "CRM",
-     "timeframe": "past 6-9 months",
-     "timestamp": "01:31"
+     "timeframe": "this video",
+     "timestamp": "03:22"
     },
     {
      "action": "HOLD",
-     "company": "Nvidia Corporation",
+     "company": "Salesforce",
      "is_own_position": true,
+     "position_note": "Owns 1,065 shares; up ~$27,000 in after-hours trading.",
+     "price": "",
+     "rationale": "The income statement graded a C due to higher operating and revenue costs, but guidance was raised and the newly announced Claude/Anthropic partnership ('Cloudforce') dramatically expands their enterprise AI TAM. He targets $245–$275 by 2026 and $400+ by 2029–2030.",
+     "ticker": "CRM",
+     "timeframe": "this video",
+     "timestamp": "14:14"
+    },
+    {
+     "action": "HOLD",
+     "company": "ServiceNow",
+     "is_own_position": true,
+     "position_note": "Up ~$32,000 in public portfolio.",
+     "price": "",
+     "rationale": "Fears of AI killing ServiceNow are greatly exaggerated as the platform serves critical IT infrastructure and workflow plumbing that will partner with AI providers rather than be replaced.",
+     "ticker": "NOW",
+     "timeframe": "this video",
+     "timestamp": "23:18"
+    },
+    {
+     "action": "MENTION",
+     "company": "Nvidia",
+     "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "Nvidia delivered phenomenal Q2 earnings with 106% revenue growth and A++ financials, though margin sustainability remains a long-term watch item.",
+     "rationale": "Earned an A++ on Q2 earnings with 106% revenue growth, but Jeremy warns cost of revenues surged 87% year-over-year. He sees circular hyperscaler financing and inevitable margin compression slowing growth to 15-20% by 2027.",
      "ticker": "NVDA",
-     "timeframe": "long-term",
+     "timeframe": "this video",
      "timestamp": "25:39"
     },
     {
      "action": "HOLD",
-     "company": "Advanced Micro Devices, Inc.",
+     "company": "Advanced Micro Devices",
      "is_own_position": true,
-     "position_note": "",
+     "position_note": "Held in public portfolio.",
      "price": "",
-     "rationale": "AMD remains well-positioned in semiconductors, particularly as a competitor to Nvidia heading into 2027.",
+     "rationale": "Nvidia's earnings show ongoing high chip demand, but as Nvidia's growth slows in 2027, Jeremy expects AMD to steal market share and become the premier semiconductor growth story.",
      "ticker": "AMD",
-     "timeframe": "long-term",
+     "timeframe": "this video",
      "timestamp": "30:40"
     }
    ],
-   "summary": "The creator celebrates his public account hitting a new all-time high of nearly $4.8 million, then dives into stock deep-dives for Palantir, Salesforce, and Nvidia. He analyzes Palantir's massive growth and valuation issues, reviews Salesforce's earnings and its new partnership with Anthropic, and examines Nvidia's exceptional numbers while discussing market-wide semiconductor cyclicality.",
+   "summary": "Jeremy announces his public portfolio hitting a new all-time high near $4.8 million before diving into major updates on Palantir, Salesforce, and Nvidia. He cautions Palantir investors that despite strong government contract news, its massive valuation and slowing growth rate leave little upside potential through 2030. He reviews Salesforce's earnings, giving the income statement a C grade due to expense growth, but remains very bullish on its game-changing Anthropic Claude partnership with a $400+ long-term price target. Finally, Jeremy analyzes Nvidia's A++ earnings report, warning that rising cost of revenue and circular financing will eventually compress margins, creating an opportunity for AMD to take semiconductor market share.",
    "topics": [
+    "Earnings",
+    "AI stocks",
     "Portfolio Update",
-    "Earnings Reaction",
-    "Palantir",
-    "Salesforce",
-    "Nvidia",
-    "AI Stocks"
+    "Valuation",
+    "Cloud Software"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
   "channel_title": "Financial Education",
   "duration_sec": 2042,
   "id": "icM65FPixWU",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-09T07:03:17Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-13T04:48:29Z",
   "published_at": "2026-08-26T23:00:37Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/icM65FPixWU/mqdefault.jpg",
   "title": "This 1 Stock will SOAR now‼️",
-  "tokens": 175694,
+  "tokens": 177356,
   "url": "https://www.youtube.com/watch?v=icM65FPixWU"
  },
  "j9Z3xpiE0R4": {
@@ -17750,48 +17786,49 @@
   "analysis": {
    "category": "Market Commentary",
    "key_points": [
-    "The stock market has been stuck and trading sideways since May, heavily reliant on mega-cap tech stocks.",
-    "September historically yields negative returns for the Nasdaq, but provides prime dip-buying opportunities.",
-    "Tom Lee on CNBC discusses the potential for a market rally if the Fed holds rates steady in September.",
-    "Cryptocurrency fundamentals are strengthening with institutional adoption and potential fourth-quarter catalysts.",
-    "Salesforce recently reported strong earnings and investment gains, showing robust organic growth."
+    "September is seasonally the weakest month for the Nasdaq, with 6 of the last 10 years negative, creating potential dip-buying opportunities.",
+    "Mega-cap tech leaders (NVDA, MSFT, META, GOOGL, AMZN) are pressured by sky-high AI capex spending, peaking margins, and depreciation risks.",
+    "Jeremy favors a stock picker's market over index investing right now, seeking deeply discounted companies with multi-bagger potential.",
+    "Celsius (CELH) is viewed as one of the best bargains in the market, with Jeremy targeting heavy accumulation in the $28 to $33 range.",
+    "Whirlpool (WHR) is on close watch around $37 while waiting for confirmation of a housing market recovery.",
+    "Salesforce (CRM) has surged over $100 off its summer lows, driven by enterprise AI adoption and its Anthropic partnership, pointing to a potential $1 trillion market cap over the long term."
    ],
-   "market_view": "The overall market is stuck and trading sideways as high valuations and spending concerns weigh on mega-cap tech, but September often presents strong buying opportunities for long-term investors.",
+   "market_view": "Expects potential market chop or downside during September due to historical seasonality and mega-cap tech margin saturation, but views any pullbacks as prime dip-buying opportunities for select individual stocks.",
    "portfolio_snapshot": [],
-   "sentiment": "bullish",
+   "sentiment": "mixed",
    "stock_moves": [
     {
      "action": "ACCUMULATE",
      "company": "Celsius Holdings, Inc.",
      "is_own_position": true,
-     "position_note": "Accumulating as many shares as possible in the $28-$33 range.",
-     "price": "$28 to $33",
-     "rationale": "Considered one of the best value-creation buying opportunities in the entire stock market.",
+     "position_note": "Target accumulation zone $28-$33",
+     "price": "",
+     "rationale": "Views Celsius as one of the best risk/reward buying opportunities in the entire market and aims to accumulate as many shares as possible between $28 and $33.",
      "ticker": "CELH",
-     "timeframe": "September 2026",
-     "timestamp": "10:10"
+     "timeframe": "this video",
+     "timestamp": "10:09"
     },
     {
-     "action": "HOLD",
-     "company": "Palantir Technologies Inc.",
-     "is_own_position": true,
-     "position_note": "Loaded up in 2022 at $7-$10; expects multi-year trading range between $125 and $200.",
+     "action": "WATCH",
+     "company": "Whirlpool Corporation",
+     "is_own_position": false,
+     "position_note": "Trading around $37",
      "price": "",
-     "rationale": "Remains a core long-term stock position despite multi-year consolidation between $125 and $200.",
-     "ticker": "PLTR",
-     "timeframe": "Multi-year",
-     "timestamp": "08:42"
+     "rationale": "Keeping a close eye on the stock around $37, waiting for clearer signs and confidence that the real estate market is beginning to turn around before initiating a position.",
+     "ticker": "WHR",
+     "timeframe": "this video",
+     "timestamp": "09:29"
     },
     {
-     "action": "HOLD",
+     "action": "MENTION",
      "company": "Salesforce, Inc.",
-     "is_own_position": true,
-     "position_note": "Bought shares around $147 in June; stock has since jumped past $250.",
+     "is_own_position": false,
+     "position_note": "",
      "price": "",
-     "rationale": "Purchased near previous lows following massive multiple contraction, benefiting from strong organic growth and partnerships.",
+     "rationale": "Believes sentiment fundamentally shifted with their Anthropic partnership and strong execution, establishing a viable runway toward becoming a $1 trillion company over 5 to 10 years.",
      "ticker": "CRM",
-     "timeframe": "June to September",
-     "timestamp": "27:10"
+     "timeframe": "this video",
+     "timestamp": "28:44"
     },
     {
      "action": "MENTION",
@@ -17799,36 +17836,47 @@
      "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "Discussed during a CNBC segment regarding AI trade sustainability, margins, and data center backlash.",
+     "rationale": "Considers the stock stuck because profit margins have peaked and customer hyperscaler capex cannot sustain current exponential growth rates indefinitely into 2028-2029.",
      "ticker": "NVDA",
-     "timeframe": "",
-     "timestamp": "31:28"
+     "timeframe": "this video",
+     "timestamp": "03:30"
+    },
+    {
+     "action": "WATCH",
+     "company": "Advanced Micro Devices, Inc.",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Believes the market is overly pessimistic about cyclical memory and semiconductor plays, predicting AMD has another major rally ahead before year-end.",
+     "ticker": "AMD",
+     "timeframe": "this video",
+     "timestamp": "11:14"
     }
    ],
-   "summary": "Jeremy Lefebvre analyzes why the stock market is stuck in September and discusses macroeconomic headwinds, market seasonality, and potential buying opportunities. He reacts to CNBC clips featuring Tom Lee and Sarah Sethi, offering his own views on artificial intelligence stocks, cryptocurrency, and valuation multiples. He also highlights a limited-time Patreon sale and reminds viewers that September historically presents great buying opportunities for disciplined investors.",
+   "summary": "Jeremy Lefebvre examines why the major market indices have been range-bound since May and discusses historical seasonal weakness in September for the Nasdaq and QQQ. He argues that mega-cap tech stocks are weighed down by massive AI capital expenditures and margin pressure, creating a choppy environment for index funds but incredible setups for individual stock pickers. Jeremy shares the stocks on his radar, highlighting attractive valuations in names like Celsius and Whirlpool, and reacts to CNBC segments featuring Fundstrat's Tom Lee and other analysts discussing AI data center challenges, interest rates, and software plays like Salesforce.",
    "topics": [
-    "Stock Market Outlook",
     "September Seasonality",
-    "Artificial Intelligence",
-    "Cryptocurrency",
-    "Interest Rates"
+    "Tech Capex",
+    "AI Trade",
+    "Stock Picking",
+    "Semiconductors"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UC12lnsYNt8_VthTNOuOGTmQ",
   "channel_title": "Jeremy Lefebvre Makes Money",
   "duration_sec": 2278,
   "id": "xjVfKyMrx5E",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-08T06:28:48Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-13T04:45:08Z",
   "published_at": "2026-09-01T23:47:11Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/xjVfKyMrx5E/mqdefault.jpg",
   "title": "Insane Stock Price Deals are Coming‼️",
-  "tokens": 195635,
+  "tokens": 196910,
   "url": "https://www.youtube.com/watch?v=xjVfKyMrx5E"
  },
  "xpMrS1V6-Rw": {
