@@ -5536,6 +5536,156 @@
   "tokens": 204934,
   "url": "https://www.youtube.com/watch?v=IKAbT988Gko"
  },
+ "IiVWrpdPwoI": {
+  "analysis": {
+   "category": "Portfolio Update",
+   "key_points": [
+    "Jeremy deployed an additional $50,000 into stocks today, bringing his recent buying total to $150,000 ahead of his upcoming vacation.",
+    "He believes the market will likely bottom out within the next 10 trading days, dismissing severe crash scenarios as unrealistic.",
+    "Reacting to CNBC clips, he pushes back against Tom Lee's bullish targets and Jonathan Krinsky's short-term bearish indicators, arguing that long-term investors should ignore short-term noise.",
+    "He evaluates various watchlist stocks, noting that high-growth names and tech favorites are deeply discounted and offer compelling long-term upside."
+   ],
+   "market_view": "The market is experiencing a tight, tax-loss-driven pullback, but this represents an ideal long-term buying opportunity rather than the start of a prolonged financial crisis.",
+   "portfolio_snapshot": [],
+   "sentiment": "bullish",
+   "stock_moves": [
+    {
+     "action": "ADD",
+     "company": "Nike, Inc.",
+     "is_own_position": true,
+     "position_note": "Bought 100 shares for $33,435",
+     "price": "$53.43",
+     "rationale": "Added to his position as part of regular deployment of cash into discounted market leaders.",
+     "ticker": "NKE",
+     "timeframe": "this video",
+     "timestamp": "53:07"
+    },
+    {
+     "action": "ADD",
+     "company": "Netflix, Inc.",
+     "is_own_position": true,
+     "position_note": "Bought 100 shares for $58,657",
+     "price": "$58.657",
+     "rationale": "Bought more shares to capitalize on recent market weakness.",
+     "ticker": "NFLX",
+     "timeframe": "this video",
+     "timestamp": "53:11"
+    },
+    {
+     "action": "ADD",
+     "company": "American Express Company",
+     "is_own_position": true,
+     "position_note": "Bought 50 shares for $14,468",
+     "price": "$289.37",
+     "rationale": "Added to his financial sector exposure during the sell-off.",
+     "ticker": "AXP",
+     "timeframe": "this video",
+     "timestamp": "53:13"
+    },
+    {
+     "action": "ADD",
+     "company": "SoFi Technologies, Inc.",
+     "is_own_position": true,
+     "position_note": "Bought 1,000 shares for $12,895",
+     "price": "$12.895",
+     "rationale": "Accumulated a larger stake in this fintech favorite amid depressed valuations.",
+     "ticker": "SOFI",
+     "timeframe": "this video",
+     "timestamp": "53:16"
+    },
+    {
+     "action": "ADD",
+     "company": "RH",
+     "is_own_position": true,
+     "position_note": "Bought 100 shares for $5,643",
+     "price": "$56.435",
+     "rationale": "Bought more shares of this high-risk, high-reward retail play as it trades near multi-year lows.",
+     "ticker": "RH",
+     "timeframe": "this video",
+     "timestamp": "53:19"
+    },
+    {
+     "action": "ADD",
+     "company": "Wynn Resorts, Limited",
+     "is_own_position": true,
+     "position_note": "Bought 100 shares for $8,173",
+     "price": "$81.736",
+     "rationale": "Added to his leisure and resort exposure during the broad market downturn.",
+     "ticker": "WYNN",
+     "timeframe": "this video",
+     "timestamp": "53:22"
+    },
+    {
+     "action": "MENTION",
+     "company": "Amazon.com, Inc.",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Discussed by Goldman Sachs analysts as having strong two-year forward revenue guidance and confidence.",
+     "ticker": "AMZN",
+     "timeframe": "",
+     "timestamp": "49:18"
+    },
+    {
+     "action": "MENTION",
+     "company": "Alphabet Inc.",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Highlighted as a top-tier mega-cap tech stock with solid fundamental positioning.",
+     "ticker": "GOOGL",
+     "timeframe": "",
+     "timestamp": "48:36"
+    },
+    {
+     "action": "MENTION",
+     "company": "Microsoft Corporation",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Mentioned in the context of enterprise software and AI momentum.",
+     "ticker": "MSFT",
+     "timeframe": "",
+     "timestamp": "49:07"
+    },
+    {
+     "action": "MENTION",
+     "company": "NVIDIA Corporation",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Discussed regarding its hyperscaler exposure and AI infrastructure growth.",
+     "ticker": "NVDA",
+     "timeframe": "",
+     "timestamp": "48:31"
+    }
+   ],
+   "summary": "Jeremy Lefebvre analyzes the current tight market conditions and reacts to commentary from Wall Street figures like Tom Lee and Eric Sheridan. Despite a four-month downturn in the S&P 500 and widespread investor fear, Jeremy remains bullish on long-term stock accumulation and deployed another $50,000 into equities. He argues that market bottoms typically occur amid peak pessimism and views tax-loss harvesting season as a prime buying opportunity.",
+   "topics": [
+    "market bottom",
+    "tax-loss harvesting",
+    "portfolio update",
+    "stock accumulation",
+    "tech stocks"
+   ]
+  },
+  "analysis_version": 1,
+  "attempts": 1,
+  "channel_id": "UC12lnsYNt8_VthTNOuOGTmQ",
+  "channel_title": "Jeremy Lefebvre Makes Money",
+  "duration_sec": 3257,
+  "id": "IiVWrpdPwoI",
+  "live_status": "none",
+  "method": "video",
+  "model": "gemini-flash-lite-latest",
+  "processed_at": "2026-12-16T08:44:09Z",
+  "published_at": "2026-12-16T00:24:51Z",
+  "status": "ok",
+  "thumbnail": "https://i.ytimg.com/vi/IiVWrpdPwoI/mqdefault.jpg",
+  "title": "The Next 10 trading days will change lives😳‼️",
+  "tokens": 279467,
+  "url": "https://www.youtube.com/watch?v=IiVWrpdPwoI"
+ },
  "J7qgSR8vzzA": {
   "analysis": {
    "category": "Portfolio Update",
@@ -8827,7 +8977,7 @@
   "duration_sec": 2385,
   "error": "All models busy or out of quota (gemini-flash-latest:busy, gemini-flash-lite-latest:busy, gemini-3.8-flash:busy)",
   "id": "QQhay_ggfAw",
-  "last_attempt_at": "2026-12-15T14:13:37Z",
+  "last_attempt_at": "2026-12-16T08:46:10Z",
   "live_status": "none",
   "published_at": "2026-12-15T00:19:08Z",
   "status": "pending",
