@@ -3,84 +3,83 @@
   "analysis": {
    "category": "Watchlist",
    "key_points": [
-    "Stock #1 is Celsius Holdings (CELH), which the creator views as a $100+ stock long-term despite near-term volatility.",
-    "Stock #2 is Netflix (NFLX), praised for its recurring revenue model and strong growth potential in subscriptions and advertising.",
-    "Stock #3 is American Express (AXP), highlighted for its exceptional balance sheet, income statement, and high-quality customer base.",
-    "Cheesecake Factory hit another new all-time high, prompting congratulations for shareholders."
+    "Celsius Holdings (CELH) is viewed as a long-term $100+ stock over the next 3 to 7 years, supported by the Alani and Rockstar momentum.",
+    "Netflix (NFLX) offers steady recurring subscription revenue, high pricing power, and massive potential upside in its nascent advertising tier.",
+    "American Express (AXP) possesses exceptional customer demographics with top-tier credit scores, high incomes, and premium fee-based card products.",
+    "Cheesecake Factory (CAKE) recently achieved another all-time high."
    ],
-   "market_view": "The creator remains very optimistic about individual growth opportunities in the stock market over a 3 to 7-year horizon.",
+   "market_view": "",
    "portfolio_snapshot": [],
    "sentiment": "bullish",
    "stock_moves": [
     {
      "action": "MENTION",
-     "company": "The Cheesecake Factory",
+     "company": "The Cheesecake Factory Incorporated",
      "is_own_position": false,
-     "position_note": "Hit another all-time high",
+     "position_note": "",
      "price": "",
-     "rationale": "Mentioned to congratulate shareholders on hitting new all-time highs.",
+     "rationale": "Congratulated shareholders as the stock hit another all-time high.",
      "ticker": "CAKE",
-     "timeframe": "today",
-     "timestamp": "00:15"
+     "timeframe": "",
+     "timestamp": "00:13"
     },
     {
      "action": "WATCH",
-     "company": "Celsius Holdings",
+     "company": "Celsius Holdings, Inc.",
      "is_own_position": false,
-     "position_note": "Long-term price target of $100+",
-     "price": "$27 - $28",
-     "rationale": "Strong brand expansion with Alani and the Rockstar acquisition make it a compelling long-term opportunity.",
+     "position_note": "Target price: $100+",
+     "price": "27-28",
+     "rationale": "Rapid expansion across Celsius and Alani brands alongside the Rockstar deal make it an exceptional 3 to 7 year opportunity.",
      "ticker": "CELH",
-     "timeframe": "long-term",
+     "timeframe": "",
      "timestamp": "00:30"
     },
     {
      "action": "WATCH",
-     "company": "Netflix",
+     "company": "Netflix, Inc.",
      "is_own_position": false,
-     "position_note": "",
-     "price": "low 70s",
-     "rationale": "Reliable recurring revenue, steady subscriber growth, and a growing advertising business create a great business model.",
+     "position_note": "Trading in the low $700s",
+     "price": "",
+     "rationale": "Features sticky recurring revenues, predictable pricing power, and an advertising business that is still in its infancy.",
      "ticker": "NFLX",
-     "timeframe": "long-term",
+     "timeframe": "",
      "timestamp": "01:30"
     },
     {
      "action": "WATCH",
-     "company": "American Express",
+     "company": "American Express Company",
      "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "Exceptional balance sheet, credit scores, and high customer incomes make it an industry-leading financial stock.",
+     "rationale": "High-quality customer demographic with top credit scores and incomes willing to pay recurring annual fees for card perks.",
      "ticker": "AXP",
-     "timeframe": "long-term",
-     "timestamp": "02:05"
+     "timeframe": "",
+     "timestamp": "02:06"
     }
    ],
-   "summary": "The creator discusses his top three favorite stock opportunities to buy right now for the long term in mid-to-late 2026. He highlights Celsius Holdings, Netflix, and American Express, providing his price targets and investment rationale for each. He also celebrates that another one of his holdings, Cheesecake Factory, hit a new all-time high.",
+   "summary": "Jeremy shares his top three favorite stocks to buy in the market right now, focusing on multi-year growth opportunities. His selections include Celsius Holdings, Netflix, and American Express, outlining the competitive advantages and business models that make them compelling long-term plays. He also congratulates Cheesecake Factory shareholders on the stock hitting another all-time high.",
    "topics": [
-    "Top Stocks to Buy",
-    "Long-term Investing",
+    "Growth Stocks",
     "Consumer Discretionary",
-    "Financial Stocks",
-    "Portfolio Picks"
+    "Fintech",
+    "Streaming"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
   "channel_title": "Financial Education",
   "duration_sec": 180,
   "id": "-G7N_-cvEyo",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-09T07:10:06Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-16T21:27:22Z",
   "published_at": "2026-08-12T01:28:14Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/-G7N_-cvEyo/mqdefault.jpg",
   "title": "Top 3 Best stocks to Buy Now (Mid/Late 2026)",
-  "tokens": 18440,
+  "tokens": 18914,
   "url": "https://www.youtube.com/watch?v=-G7N_-cvEyo"
  },
  "-fhON4Ll9DI": {
@@ -5538,14 +5537,16 @@
  },
  "IiVWrpdPwoI": {
   "analysis": {
-   "category": "Portfolio Update",
+   "category": "Buy/Sell Decision",
    "key_points": [
-    "Jeremy deployed an additional $50,000 into stocks today, bringing his recent buying total to $150,000 ahead of his upcoming vacation.",
-    "He believes the market will likely bottom out within the next 10 trading days, dismissing severe crash scenarios as unrealistic.",
-    "Reacting to CNBC clips, he pushes back against Tom Lee's bullish targets and Jonathan Krinsky's short-term bearish indicators, arguing that long-term investors should ignore short-term noise.",
-    "He evaluates various watchlist stocks, noting that high-growth names and tech favorites are deeply discounted and offer compelling long-term upside."
+    "Believes the stock market will likely bottom within the next 10 trading days before launching a major multi-year bull run.",
+    "Attributes recent market weakness to aggressive tax-loss harvesting and institutional fund managers dumping losers before year-end.",
+    "Points out the historic valuation distortion where defensive names like Walmart and Costco trade at 40+ P/E while high-growth tech and chip stocks trade at single-to-low-double-digit forward P/E.",
+    "Deployed $50,000 at the market close across six positions: NKE, NFLX, AXP, SOFI, RH, and WYNN.",
+    "Has approximately $100,000 in cash remaining to deploy between now and year-end.",
+    "Warns that Anthropic could face post-December selling pressure as investors delay taking taxable gains until the new tax year."
    ],
-   "market_view": "The market is experiencing a tight, tax-loss-driven pullback, but this represents an ideal long-term buying opportunity rather than the start of a prolonged financial crisis.",
+   "market_view": "Anticipates the broader market to bottom out within the next 10 trading days between Christmas and New Year's as tax-loss harvesting exhausts, setting up a strong multi-year recovery.",
    "portfolio_snapshot": [],
    "sentiment": "bullish",
    "stock_moves": [
@@ -5553,20 +5554,20 @@
      "action": "ADD",
      "company": "Nike, Inc.",
      "is_own_position": true,
-     "position_note": "Bought 100 shares for $33,435",
-     "price": "$53.43",
-     "rationale": "Added to his position as part of regular deployment of cash into discounted market leaders.",
+     "position_note": "Bought 100 shares",
+     "price": "",
+     "rationale": "Nike is an enduring, multi-decade brand that Jeremy expects to thrive long term after the current cyclical downturn.",
      "ticker": "NKE",
      "timeframe": "this video",
-     "timestamp": "53:07"
+     "timestamp": "53:06"
     },
     {
      "action": "ADD",
      "company": "Netflix, Inc.",
      "is_own_position": true,
-     "position_note": "Bought 100 shares for $58,657",
-     "price": "$58.657",
-     "rationale": "Bought more shares to capitalize on recent market weakness.",
+     "position_note": "Bought 100 shares",
+     "price": "",
+     "rationale": "Added to his position into broad market weakness as part of his end-of-day buying.",
      "ticker": "NFLX",
      "timeframe": "this video",
      "timestamp": "53:11"
@@ -5575,20 +5576,20 @@
      "action": "ADD",
      "company": "American Express Company",
      "is_own_position": true,
-     "position_note": "Bought 50 shares for $14,468",
-     "price": "$289.37",
-     "rationale": "Added to his financial sector exposure during the sell-off.",
+     "position_note": "Bought 50 shares",
+     "price": "",
+     "rationale": "Views American Express as a high-quality company that will be worth $400 to $500 over the next several years.",
      "ticker": "AXP",
      "timeframe": "this video",
-     "timestamp": "53:13"
+     "timestamp": "53:14"
     },
     {
      "action": "ADD",
      "company": "SoFi Technologies, Inc.",
      "is_own_position": true,
-     "position_note": "Bought 1,000 shares for $12,895",
-     "price": "$12.895",
-     "rationale": "Accumulated a larger stake in this fintech favorite amid depressed valuations.",
+     "position_note": "Bought 1,000 shares",
+     "price": "",
+     "rationale": "SoFi remains Jeremy's favorite fintech company and he continues to accumulate heavily into dips.",
      "ticker": "SOFI",
      "timeframe": "this video",
      "timestamp": "53:16"
@@ -5597,9 +5598,9 @@
      "action": "ADD",
      "company": "RH",
      "is_own_position": true,
-     "position_note": "Bought 100 shares for $5,643",
-     "price": "$56.435",
-     "rationale": "Bought more shares of this high-risk, high-reward retail play as it trades near multi-year lows.",
+     "position_note": "Bought 100 shares",
+     "price": "",
+     "rationale": "A high-risk, high-reward play that Jeremy believes could more than double quickly once interest rates fall and housing demand rebounds.",
      "ticker": "RH",
      "timeframe": "this video",
      "timestamp": "53:19"
@@ -5608,82 +5609,71 @@
      "action": "ADD",
      "company": "Wynn Resorts, Limited",
      "is_own_position": true,
-     "position_note": "Bought 100 shares for $8,173",
-     "price": "$81.736",
-     "rationale": "Added to his leisure and resort exposure during the broad market downturn.",
+     "position_note": "Bought 100 shares",
+     "price": "",
+     "rationale": "Added shares to capitalize on beaten-down valuation during the broader market pullback.",
      "ticker": "WYNN",
      "timeframe": "this video",
      "timestamp": "53:22"
     },
     {
-     "action": "MENTION",
-     "company": "Amazon.com, Inc.",
+     "action": "WATCH",
+     "company": "Robinhood Markets, Inc.",
      "is_own_position": false,
-     "position_note": "",
+     "position_note": "Looking to buy if the stock drops into the $50s or 20%+ market drawdown occurs",
      "price": "",
-     "rationale": "Discussed by Goldman Sachs analysts as having strong two-year forward revenue guidance and confidence.",
-     "ticker": "AMZN",
-     "timeframe": "",
-     "timestamp": "49:18"
+     "rationale": "Believes Robinhood makes investors the most money when bought during a bear market, and plans to initiate a position if market selling intensifies.",
+     "ticker": "HOOD",
+     "timeframe": "this video",
+     "timestamp": "12:02"
     },
     {
-     "action": "MENTION",
-     "company": "Alphabet Inc.",
+     "action": "WATCH",
+     "company": "Bath & Body Works, Inc.",
      "is_own_position": false,
-     "position_note": "",
+     "position_note": "Trading under $15",
      "price": "",
-     "rationale": "Highlighted as a top-tier mega-cap tech stock with solid fundamental positioning.",
-     "ticker": "GOOGL",
-     "timeframe": "",
-     "timestamp": "48:36"
+     "rationale": "Finds the valuation attractive, but currently prefers allocating cash to higher-conviction opportunities.",
+     "ticker": "BBWI",
+     "timeframe": "this video",
+     "timestamp": "11:16"
     },
     {
-     "action": "MENTION",
-     "company": "Microsoft Corporation",
+     "action": "WATCH",
+     "company": "Lululemon Athletica Inc.",
      "is_own_position": false,
-     "position_note": "",
+     "position_note": "Keeping an eye on it",
      "price": "",
-     "rationale": "Mentioned in the context of enterprise software and AI momentum.",
-     "ticker": "MSFT",
-     "timeframe": "",
-     "timestamp": "49:07"
-    },
-    {
-     "action": "MENTION",
-     "company": "NVIDIA Corporation",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Discussed regarding its hyperscaler exposure and AI infrastructure growth.",
-     "ticker": "NVDA",
-     "timeframe": "",
-     "timestamp": "48:31"
+     "rationale": "Jeremy lacks conviction in Lululemon's brand durability over a 5 to 10 year horizon compared to Nike.",
+     "ticker": "LULU",
+     "timeframe": "this video",
+     "timestamp": "14:01"
     }
    ],
-   "summary": "Jeremy Lefebvre analyzes the current tight market conditions and reacts to commentary from Wall Street figures like Tom Lee and Eric Sheridan. Despite a four-month downturn in the S&P 500 and widespread investor fear, Jeremy remains bullish on long-term stock accumulation and deployed another $50,000 into equities. He argues that market bottoms typically occur amid peak pessimism and views tax-loss harvesting season as a prime buying opportunity.",
+   "summary": "Jeremy Lefebvre argues that the stock market is undergoing a severe correction akin to 2018, driven by year-end tax-loss harvesting and fund manager window dressing. He expects the market to find a durable bottom within the next 10 trading days (around late December) and advises investors that this is one of the best buying opportunities in years. While reacting to CNBC segments featuring Tom Lee, Jonathan Krinsky, and Goldman Sachs analysts, he emphasizes focusing on long-term multi-year upside over short-term volatility. To capitalize on the selloff, Jeremy deployed another $50,000 into six stocks: Nike, Netflix, American Express, SoFi, RH, and Wynn Resorts.",
    "topics": [
-    "market bottom",
-    "tax-loss harvesting",
-    "portfolio update",
-    "stock accumulation",
-    "tech stocks"
+    "Market Correction",
+    "Tax-Loss Harvesting",
+    "Tech Stocks",
+    "Stock Purchases",
+    "Valuation"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UC12lnsYNt8_VthTNOuOGTmQ",
   "channel_title": "Jeremy Lefebvre Makes Money",
   "duration_sec": 3257,
   "id": "IiVWrpdPwoI",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-12-16T08:44:09Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-16T21:23:48Z",
   "published_at": "2026-12-16T00:24:51Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/IiVWrpdPwoI/mqdefault.jpg",
   "title": "The Next 10 trading days will change lives😳‼️",
-  "tokens": 279467,
+  "tokens": 280977,
   "url": "https://www.youtube.com/watch?v=IiVWrpdPwoI"
  },
  "J7qgSR8vzzA": {
@@ -8971,18 +8961,78 @@
   "url": "https://www.youtube.com/watch?v=QJKwg0ZknMM"
  },
  "QQhay_ggfAw": {
-  "attempts": 0,
+  "analysis": {
+   "category": "Portfolio Update",
+   "key_points": [
+    "Tax-loss harvesting by institutional and retail investors is driving relentless downside pressure into late December.",
+    "Jeremy predicts the Nasdaq will bottom out between 21,500 and 22,500 (QQQ $590-$610) before institutional buyers return in early January.",
+    "He warns against using excessive leverage and margin, urging investors to do fundamental research rather than chasing momentum.",
+    "RH is framed as an asymmetric speculative bet: Jeremy sees a 40% chance of going to $0 and a 40% chance of surging to $300+ as Capex plans are reduced drastically.",
+    "Jeremy deployed capital into three stocks today: RH ($27k), American Express ($9k), and Netflix ($12k), leaving $150k in cash reserves."
+   ],
+   "market_view": "Jeremy anticipates the market will likely bottom between 21,500 and 22,500 on the Nasdaq (QQQ $590-$610) before Wall Street returns from the holidays in early January. His public portfolio value sits at approximately $4.79M.",
+   "portfolio_snapshot": [],
+   "sentiment": "bullish",
+   "stock_moves": [
+    {
+     "action": "ADD",
+     "company": "RH",
+     "is_own_position": true,
+     "position_note": "Bought 463 shares (~$27,000)",
+     "price": "$58.07",
+     "rationale": "Believes the market cap at ~$1.1B significantly undervalues the business if housing normalizes and normalized net income returns to $400M+; views it as a 40/40 binary gamble of going bust or hitting $300+.",
+     "ticker": "RH",
+     "timeframe": "this video",
+     "timestamp": "27:08"
+    },
+    {
+     "action": "ADD",
+     "company": "American Express",
+     "is_own_position": true,
+     "position_note": "Bought 30 shares (~$9,000)",
+     "price": "$302",
+     "rationale": "Views American Express as a durable, lower-risk financial compounder trading at an attractive risk-reward profile over a 5-year timeframe.",
+     "ticker": "AXP",
+     "timeframe": "this video",
+     "timestamp": "38:18"
+    },
+    {
+     "action": "ADD",
+     "company": "Netflix",
+     "is_own_position": true,
+     "position_note": "Bought 200 shares (~$12,000)",
+     "price": "$59",
+     "rationale": "Considered a lower-risk large-cap growth stock with compelling long-term return potential following recent pullbacks.",
+     "ticker": "NFLX",
+     "timeframe": "this video",
+     "timestamp": "38:23"
+    }
+   ],
+   "summary": "Jeremy reviews the sharp market drawdown driven by heavy tax-loss harvesting, drawing comparisons to the fourth quarter of 2018. He discusses why non-equity asset classes like precious metals and crypto have seen severe destruction, compounding the negative wealth effect. Jeremy explains his high-risk, high-reward investment thesis on RH, giving it a binary 40% chance of bankruptcy versus a 40% chance of reaching $300+ in the next 30 months. Finally, he shares his latest stock purchases where he deployed roughly $48,000 across RH, American Express, and Netflix.",
+   "topics": [
+    "Tax-Loss Harvesting",
+    "Market Correction",
+    "RH Stock",
+    "Dip Buying",
+    "Portfolio Allocation"
+   ]
+  },
+  "analysis_version": 1,
+  "attempts": 1,
   "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
   "channel_title": "Financial Education",
   "duration_sec": 2385,
-  "error": "All models busy or out of quota (gemini-flash-latest:busy, gemini-flash-lite-latest:busy, gemini-3.8-flash:busy)",
   "id": "QQhay_ggfAw",
   "last_attempt_at": "2026-12-16T08:46:10Z",
   "live_status": "none",
+  "method": "video",
+  "model": "gemini-flash-latest",
+  "processed_at": "2026-12-16T21:18:52Z",
   "published_at": "2026-12-15T00:19:08Z",
-  "status": "pending",
+  "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/QQhay_ggfAw/mqdefault.jpg",
   "title": "New millionaires will be minted‼️",
+  "tokens": 206223,
   "url": "https://www.youtube.com/watch?v=QQhay_ggfAw"
  },
  "S-lKHrgpKec": {
