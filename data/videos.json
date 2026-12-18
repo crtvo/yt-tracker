@@ -1110,84 +1110,108 @@
   "analysis": {
    "category": "Market Commentary",
    "key_points": [
-    "Celebrates his public account reaching over $5.08 million after a $225,000 daily gain.",
-    "Emphasizes the importance of long-term investing and avoiding the temptation to time the market or trade on leverage.",
-    "Analyzes the sharp recent gains in semiconductor stocks like AMD and Nvidia, noting how quickly they bounce from significant drawdowns.",
-    "Discusses conditions in the U.S. housing market, noting that high mortgage rates and consumer confidence have created a unique buyer's market in locations like Las Vegas."
+    "Jeremy's public portfolio gained $225,629 on the day, reaching an account value of $5,089,538.",
+    "He warns against trying to time the market or using margin, reminding investors that even top-tier companies like Nvidia can drop 50% in two months.",
+    "Dutch Bros (BROS) is down 55% from its highs, presenting what he considers a much more compelling valuation for long-term investors.",
+    "He continues aggressively accumulating RH as a multi-year turnaround bet on the housing sector.",
+    "Regarding the general market, he suspects market makers may pull the Nasdaq down ~2% around options expiration to expire calls and puts out of the money.",
+    "Housing market weakness is driven primarily by poor consumer confidence rather than just high mortgage rates, creating an aggressive buyer's market."
    ],
-   "market_view": "The market has rebounded strongly from recent lows, but short-term volatility remains common. Long-term investors should ignore short-term fluctuations and focus on holding quality companies through market cycles.",
+   "market_view": "The market has bounced strongly off recent lows but remains down roughly 12% from highs; Jeremy anticipates short-term pullbacks driven by options expiration dynamics and tax-loss harvesting before broader recovery.",
    "portfolio_snapshot": [],
-   "sentiment": "bullish",
+   "sentiment": "mixed",
    "stock_moves": [
     {
+     "action": "ACCUMULATE",
+     "company": "RH",
+     "is_own_position": true,
+     "position_note": "Building position aggressively over the past month",
+     "price": "",
+     "rationale": "Positioning for a multi-year recovery in the housing market which has been depressed since 2022.",
+     "ticker": "RH",
+     "timeframe": "past month",
+     "timestamp": "01:45"
+    },
+    {
+     "action": "WATCH",
+     "company": "Dutch Bros",
+     "is_own_position": false,
+     "position_note": "Watching after 55% drawdown from highs",
+     "price": "",
+     "rationale": "The valuation is becoming attractive after falling from $73 to the low $30s, making it an interesting multi-year growth candidate.",
+     "ticker": "BROS",
+     "timeframe": "upcoming",
+     "timestamp": "12:18"
+    },
+    {
+     "action": "WATCH",
+     "company": "Cava Group",
+     "is_own_position": false,
+     "position_note": "Monitoring valuation pullback",
+     "price": "",
+     "rationale": "Shares have dropped over 40% from highs, but still trade at a high 78 forward P/E; skeptical whether management can replicate Chipotle's flawless nationwide execution.",
+     "ticker": "CAVA",
+     "timeframe": "upcoming",
+     "timestamp": "13:38"
+    },
+    {
      "action": "MENTION",
-     "company": "Advanced Micro Devices, Inc.",
+     "company": "Advanced Micro Devices",
      "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "Discussed as a massive mover that rallied significantly over a couple of days during the broader market rebound.",
+     "rationale": "Demonstrates extreme upside velocity with a 22% surge in two trading days once risk-on sentiment returned.",
      "ticker": "AMD",
      "timeframe": "",
-     "timestamp": ""
+     "timestamp": "05:46"
     },
     {
      "action": "MENTION",
-     "company": "NVIDIA Corporation",
+     "company": "NVIDIA",
      "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "Mentioned as a top-tier company that experienced a substantial drawdown from all-time highs before rebounding.",
+     "rationale": "Used as an example of volatility, noting that even the best company in the world recently saw a 50% decline over two months.",
      "ticker": "NVDA",
      "timeframe": "",
-     "timestamp": ""
+     "timestamp": "06:46"
     },
     {
      "action": "MENTION",
-     "company": "Micron Technology, Inc.",
+     "company": "Chipotle Mexican Grill",
      "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "Discussed as part of the semiconductor sector having a strong day up nearly 5%.",
-     "ticker": "MU",
+     "rationale": "Facing negative PR regarding equipment changes and likely continued year-end tax-loss harvesting pressure.",
+     "ticker": "CMG",
      "timeframe": "",
-     "timestamp": ""
-    },
-    {
-     "action": "MENTION",
-     "company": "Direxion Daily Semiconductor Bull 3X Shares",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Mentioned as a leveraged semiconductor ETF that has experienced massive swings of up to 80% to 90%.",
-     "ticker": "SOXL",
-     "timeframe": "",
-     "timestamp": ""
+     "timestamp": "11:03"
     }
    ],
-   "summary": "Jeremy Lefebvre reacts to a public account milestone of over $5.08 million, discussing recent market moves in major tech stocks like AMD and Nvidia. He advises viewers to stay invested through short-term market volatility rather than attempting to time the market. Additionally, he analyzes the current state of the US housing market and shares his perspective on why confidence is the primary driver for both real estate and the broader economy.",
+   "summary": "Jeremy recaps a massive rally in his public portfolio, which surged over $225,000 on the day to cross $5.08 million. He reacts to market commentary and news clips covering the tech rebound and worsening housing market data. Across individual stocks, he assesses huge bounces in semiconductor names like AMD and Nvidia, while highlighting opportunities in beaten-down growth and restaurant stocks such as Dutch Bros and Cava. Throughout the video, he emphasizes the importance of avoiding margin, ignoring short-term volatility, and maintaining an abundance mindset.",
    "topics": [
-    "Stock Market Rebound",
+    "Portfolio Update",
+    "Market Rebound",
     "Housing Market",
-    "Interest Rates",
     "Semiconductors",
-    "Long-Term Investing"
+    "Consumer Confidence"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UC12lnsYNt8_VthTNOuOGTmQ",
   "channel_title": "Jeremy Lefebvre Makes Money",
   "duration_sec": 2256,
   "id": "2-HV9SgYUwM",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-12-17T22:20:26Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-18T05:45:34Z",
   "published_at": "2026-12-17T21:53:20Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/2-HV9SgYUwM/mqdefault.jpg",
   "title": "The Market is EXPLODING😳‼️",
-  "tokens": 193537,
+  "tokens": 195358,
   "url": "https://www.youtube.com/watch?v=2-HV9SgYUwM"
  },
  "2Te0UcehJMk": {
