@@ -3084,13 +3084,14 @@
   "analysis": {
    "category": "Portfolio Update",
    "key_points": [
-    "Public account value reached $4.38,454.46 with a daily gain of over $178,000 driven by AMD and tech momentum.",
-    "Investors should avoid market timing and trying to time crashes, as long-term consistent buying consistently outperforms trying to sit on the sidelines.",
-    "AMD's launch of the Ryzen AI Halo platform positions it as a major competitor in the AI chip space against Nvidia.",
-    "Long-term hype cycles built on strong fundamentals provide massive multi-bagger gains for stocks like Tesla, Palantir, and Elf.",
-    "Jeremy outlines his multi-tier profit-taking strategy for AMD and Palantir, scaling out shares at predetermined stock price milestones while holding a core long-term position."
+    "Jeremy's public account reached $4,384,544.66, gaining over $178,000 in a single day driven by AMD.",
+    "Investors should stop trying to time the market and avoid panic selling during dips or trimming solely because indexes hit all-time highs.",
+    "Jeremy has a $1,200 to $1,600 base price target on AMD (bull case $2,000+), projecting massive guidance beats ahead.",
+    "Jeremy's exit plan for AMD: sell 555 shares in the $700s, 500 shares in the $900s, 500 shares at $1,100+, and keep 1,000 shares permanently.",
+    "Identified attractive value/turnaround opportunities in Nike (NKE) and American Express (AXP), while noting Cheesecake Factory (CAKE) has become less attractive after a 39% YTD run.",
+    "Warned that heavy capex and depreciation from massive chip spending could pressure short-term earnings growth for Meta and Amazon despite strong 10-year outlooks."
    ],
-   "market_view": "Public account value stands at $4,384,544.66 with a daily gain of $178,241.97. The overall market is experiencing strong momentum, and Jeremy emphasizes focusing on individual high-quality stocks rather than attempting to time macroeconomic conditions or interest rate cycles.",
+   "market_view": "Jeremy remains strongly bullish on the long-term stock market, reiterating that trying to time crashes or market tops is foolish and that every major historical pullback has been a buying opportunity. Public account value stands at $4,384,544.66.",
    "portfolio_snapshot": [
     {
      "ticker": "AMD",
@@ -3102,11 +3103,11 @@
     },
     {
      "ticker": "AMZN",
-     "weight_pct": 8.7
+     "weight_pct": 8.8
     },
     {
      "ticker": "AXP",
-     "weight_pct": 4.2
+     "weight_pct": 4.3
     },
     {
      "ticker": "PLTR",
@@ -3114,19 +3115,23 @@
     },
     {
      "ticker": "PYPL",
-     "weight_pct": 2.9
+     "weight_pct": 3.0
     },
     {
      "ticker": "NOW",
-     "weight_pct": 2.6
+     "weight_pct": 2.0
     },
     {
      "ticker": "SOFI",
-     "weight_pct": 1.9
+     "weight_pct": 1.6
     },
     {
      "ticker": "ELF",
-     "weight_pct": 1.6
+     "weight_pct": 1.5
+    },
+    {
+     "ticker": "GOOGL",
+     "weight_pct": 1.3
     }
    ],
    "sentiment": "bullish",
@@ -3135,102 +3140,146 @@
      "action": "HOLD",
      "company": "Advanced Micro Devices, Inc.",
      "is_own_position": true,
-     "position_note": "Public account holds 2,555 shares; planning tiered profit-taking at $700, $900, $1,100, and holding 1,000 shares long-term.",
+     "position_note": "Owns 2,555 shares in public account (~$1.4M value). Plans conditional trims: 555 shares in $700s, 500 in $900s, 500 in $1,100s, holding 1,000 long-term.",
      "price": "",
-     "rationale": "Jeremy is holding a large position in AMD, planning to trim shares gradually as the stock hits price milestones while keeping a core long-term stake.",
+     "rationale": "Believes the newly announced Ryzen AI Halo architecture and upcoming shock-and-awe guidance will trigger major analyst price target upgrades toward $1,000+.",
      "ticker": "AMD",
-     "timeframe": "long-term",
-     "timestamp": ""
+     "timeframe": "this video",
+     "timestamp": "09:54"
     },
     {
      "action": "HOLD",
      "company": "Palantir Technologies Inc.",
      "is_own_position": true,
-     "position_note": "Public account holds 1,000 shares long-term after previous profit-taking.",
+     "position_note": "Holds 1,000 shares for the long term after trimming down from 5,555 shares.",
      "price": "",
-     "rationale": "Jeremy previously cached profits on Palantir and is now holding a core position for the long term.",
+     "rationale": "Notes the stock is currently undergoing a typical 1-2 year post-hype cooling cycle even though business fundamentals continue to improve.",
      "ticker": "PLTR",
-     "timeframe": "long-term",
-     "timestamp": ""
-    },
-    {
-     "action": "MENTION",
-     "company": "NIKE, Inc.",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Discussed as a turnaround play showing recent momentum and strong brand recognition.",
-     "ticker": "NKE",
-     "timeframe": "",
-     "timestamp": ""
-    },
-    {
-     "action": "MENTION",
-     "company": "Celsius Holdings, Inc.",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Reviewed based on recent Nielsen volume data showing healthy growth and average price increases.",
-     "ticker": "CELH",
-     "timeframe": "",
-     "timestamp": ""
-    },
-    {
-     "action": "MENTION",
-     "company": "The Cheesecake Factory Incorporated",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Discussed as a solid stock, though less attractive now due to a lower dividend yield following a strong stock run.",
-     "ticker": "CAKE",
-     "timeframe": "",
-     "timestamp": ""
+     "timeframe": "this video",
+     "timestamp": "29:46"
     },
     {
      "action": "WATCH",
-     "company": "ServiceNow, Inc.",
+     "company": "Nike, Inc.",
      "is_own_position": false,
-     "position_note": "",
+     "position_note": "On watchlist under 'Stocks to Buy'.",
      "price": "",
-     "rationale": "Identified as a strong long-term buy candidate that may see better momentum once the current tech chip cycle cools.",
+     "rationale": "Believes the stock bottomed at $39 and is staging a turnaround toward $70 backed by unparalleled global brand power.",
+     "ticker": "NKE",
+     "timeframe": "this video",
+     "timestamp": "38:21"
+    },
+    {
+     "action": "HOLD",
+     "company": "e.l.f. Beauty, Inc.",
+     "is_own_position": true,
+     "position_note": "Position valued at ~$65.5k.",
+     "price": "",
+     "rationale": "The stock has rebounded 30% over the past 10 days because its rally is backed by real revenue, margin, and EPS growth rather than pure speculation.",
+     "ticker": "ELF",
+     "timeframe": "this video",
+     "timestamp": "40:42"
+    },
+    {
+     "action": "HOLD",
+     "company": "Celsius Holdings, Inc.",
+     "is_own_position": true,
+     "position_note": "Owns shares in personal portfolio.",
+     "price": "",
+     "rationale": "Recent Nielsen data demonstrates solid double-digit volume growth in energy drinks, contrasting sharply with volume declines across legacy soda brands.",
+     "ticker": "CELH",
+     "timeframe": "this video",
+     "timestamp": "41:17"
+    },
+    {
+     "action": "HOLD",
+     "company": "The Cheesecake Factory Incorporated",
+     "is_own_position": true,
+     "position_note": "Holding position; notes it is less attractive now at $73+ after a 39% YTD rally.",
+     "price": "",
+     "rationale": "Valuation model still projects a 14-20% CAGR, but the compressed dividend yield of 1.63% makes it far less compelling than when it traded in the $30s.",
+     "ticker": "CAKE",
+     "timeframe": "this video",
+     "timestamp": "42:54"
+    },
+    {
+     "action": "HOLD",
+     "company": "American Express Company",
+     "is_own_position": true,
+     "position_note": "Position valued at ~$187.5k; down ~10% YTD around $335.",
+     "price": "",
+     "rationale": "Views it as an indispensable, high-retention payment brand that offers a conservative 20-25% projected CAGR through 2030.",
+     "ticker": "AXP",
+     "timeframe": "this video",
+     "timestamp": "45:15"
+    },
+    {
+     "action": "HOLD",
+     "company": "ServiceNow, Inc.",
+     "is_own_position": true,
+     "position_note": "Position valued at ~$85.7k.",
+     "price": "",
+     "rationale": "Expects enterprise software to be a massive beneficiary of the AI agentic revolution, with major stock momentum likely arriving around 2027-2028.",
      "ticker": "NOW",
-     "timeframe": "",
-     "timestamp": ""
+     "timeframe": "this video",
+     "timestamp": "44:09"
     },
     {
      "action": "WATCH",
      "company": "Salesforce, Inc.",
      "is_own_position": false,
-     "position_note": "",
+     "position_note": "On watchlist.",
      "price": "",
-     "rationale": "Highlighted as a great long-term opportunity expected to benefit from tech sector rotations.",
+     "rationale": "Like ServiceNow, expects Salesforce to benefit from capital rotating out of chip hardware into enterprise AI applications in coming years.",
      "ticker": "CRM",
-     "timeframe": "",
-     "timestamp": ""
+     "timeframe": "this video",
+     "timestamp": "44:11"
     },
     {
-     "action": "WATCH",
-     "company": "American Express Company",
+     "action": "HOLD",
+     "company": "Meta Platforms, Inc.",
+     "is_own_position": true,
+     "position_note": "Position valued at ~$596.4k.",
+     "price": "",
+     "rationale": "Remains an outstanding 10-year holding, but heavy capex spending and chip depreciation could cap short-term EPS growth over the next 12 months.",
+     "ticker": "META",
+     "timeframe": "this video",
+     "timestamp": "46:48"
+    },
+    {
+     "action": "HOLD",
+     "company": "Amazon.com, Inc.",
+     "is_own_position": true,
+     "position_note": "Position valued at ~$384.0k.",
+     "price": "",
+     "rationale": "Great long-term compounder, though aggressive capex and debt issuance could lead to flat or volatile near-term stock performance.",
+     "ticker": "AMZN",
+     "timeframe": "this video",
+     "timestamp": "46:48"
+    },
+    {
+     "action": "MENTION",
+     "company": "NVIDIA Corporation",
      "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "Highlighted as a consistent money-making financial stock trading down about 10% year-to-date, offering a solid entry opportunity.",
-     "ticker": "AXP",
-     "timeframe": "",
-     "timestamp": ""
+     "rationale": "Discussed as the benchmark for AI chips; believes Nvidia could run to a $10T valuation before the current cycle tops out.",
+     "ticker": "NVDA",
+     "timeframe": "this video",
+     "timestamp": "11:15"
     }
    ],
-   "summary": "Jeremy Lefebvre celebrates his public account hitting over $4.38 million following a strong day led by AMD, Meta, Amazon, and other top holdings. He discusses the dangers of market timing, shares his thoughts on the Nvidia versus AMD AI chip race, and outlines his long-term strategy for trimming and holding winning stocks like AMD and Palantir. He also reviews various individual stocks including Nike, Celsius, Cheesecake Factory, ServiceNow, and American Express.",
+   "summary": "Jeremy reveals his public portfolio reaching approximately $4.38 million after a massive single-day gain led by AMD. He advises investors not to get 'fooled out' of the stock market by attempting to time cycles, noting that every historical dip and high has ultimately proven to be a buying opportunity. The majority of the video focuses on AMD's new Ryzen AI Halo chip, with Jeremy outlining a detailed profit-taking plan to scale out of his 2,555 shares starting in the $700s while retaining 1,000 shares long-term. Finally, he analyzes current market opportunities and valuation setups across Nike, Celsius, Cheesecake Factory, American Express, and big tech.",
    "topics": [
     "Portfolio Update",
     "AMD",
-    "AI Chips",
-    "Stock Market Hype Cycles",
-    "Long-Term Investing"
+    "Artificial Intelligence",
+    "Market Strategy",
+    "Stock Valuation"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
   "channel_title": "Financial Education",
   "duration_sec": 2935,
@@ -3238,13 +3287,13 @@
   "last_attempt_at": "2026-11-26T22:11:20Z",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-27T08:51:02Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-19T21:33:08Z",
   "published_at": "2026-06-15T22:41:23Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/9cG_DXwC3ig/mqdefault.jpg",
   "title": "This Stock is Going to $1,000 per share‼️",
-  "tokens": 252050,
+  "tokens": 255052,
   "url": "https://www.youtube.com/watch?v=9cG_DXwC3ig"
  },
  "B47EnyWN18E": {
@@ -5492,194 +5541,171 @@
   "analysis": {
    "category": "Education",
    "key_points": [
-    "Have more income than expenses so you can invest at least twice a month.",
-    "Stay on offense rather than playing defense during market volatility.",
-    "Focus on the long term (10-20+ years) and assume a 100-year life span.",
-    "Perform SWOT analysis and read 10-Ks, 10-Qs, and earnings calls.",
-    "Focus on companies with strong revenue growth, low debt, and high cash levels.",
-    "Avoid heavily hyped stocks where risk-reward is unfavorable and valuations are stretched.",
-    "Build a balanced portfolio of growth, value, and dividend stocks.",
-    "Do not use margin or options unless you are an experienced professional."
+    "Adopt an offensive mindset by keeping living expenses below income to invest regularly at least twice per month.",
+    "Focus on 10 to 20-year compounding rather than short-term gains, assuming a multi-decade investing lifespan.",
+    "Conduct thorough SWOT analysis, paying closest attention to long-term growth opportunities and disruptive threats.",
+    "Avoid stocks with iffy revenue growth and beware of buying overhyped momentum stocks with stretched valuation multiples.",
+    "Prioritize pristine balance sheets with high cash and minimal debt, as well as companies demonstrating expanding gross and net margins.",
+    "Construct a diversified 'GVD' portfolio consisting of Growth, Value, and Dividend-paying stocks.",
+    "Sell only when risk-reward becomes unfavorable based on valuation projections, not simply because a stock has appreciated significantly."
    ],
-   "market_view": "Jeremy remains strongly bullish on the long-term potential of the stock market and showcases multiple 7-figure and multi-million dollar portfolios as proof of what is possible.",
+   "market_view": "Jeremy remains strongly bullish on long-term equity compounding, noting that over 10 to 20-year periods investors consistently underestimate their potential returns. His public brokerage portfolio alone is valued at over $4 million.",
    "portfolio_snapshot": [
     {
      "ticker": "AMD",
-     "weight_pct": 28.89
+     "weight_pct": 26.85
     },
     {
      "ticker": "META",
-     "weight_pct": 14.82
+     "weight_pct": 14.15
     },
     {
      "ticker": "AMZN",
-     "weight_pct": 10.32
+     "weight_pct": 12.33
     },
     {
      "ticker": "CAKE",
-     "weight_pct": 5.92
+     "weight_pct": 8.13
     },
     {
      "ticker": "CRM",
-     "weight_pct": 5.25
+     "weight_pct": 7.64
     },
     {
      "ticker": "NKE",
-     "weight_pct": 3.73
+     "weight_pct": 5.95
     },
     {
      "ticker": "AXP",
-     "weight_pct": 3.65
-    },
-    {
-     "ticker": "EL",
      "weight_pct": 3.42
     },
     {
-     "ticker": "HON",
-     "weight_pct": 3.14
+     "ticker": "EL",
+     "weight_pct": 3.39
+    },
+    {
+     "ticker": "HNST",
+     "weight_pct": 2.87
     },
     {
      "ticker": "CELH",
-     "weight_pct": 3.14
+     "weight_pct": 2.76
     },
     {
      "ticker": "PLTR",
-     "weight_pct": 3.09
+     "weight_pct": 2.76
     },
     {
      "ticker": "PYPL",
-     "weight_pct": 2.22
+     "weight_pct": 2.71
     },
     {
      "ticker": "NOW",
-     "weight_pct": 1.99
+     "weight_pct": 2.45
     },
     {
-     "ticker": "GOOG",
-     "weight_pct": 1.98
-    },
-    {
-     "ticker": "SOFI",
-     "weight_pct": 1.97
-    },
-    {
-     "ticker": "RKLB",
+     "ticker": "GOOGL",
      "weight_pct": 1.95
     },
     {
+     "ticker": "SOFI",
+     "weight_pct": 1.74
+    },
+    {
+     "ticker": "RVLV",
+     "weight_pct": 1.7
+    },
+    {
      "ticker": "ELF",
-     "weight_pct": 1.63
+     "weight_pct": 1.45
     },
     {
      "ticker": "FUBO",
-     "weight_pct": 1.34
+     "weight_pct": 0.49
     }
    ],
    "sentiment": "bullish",
    "stock_moves": [
     {
      "action": "HOLD",
-     "company": "Celsius Holdings, Inc.",
+     "company": "Celsius Holdings",
      "is_own_position": true,
-     "position_note": "Public account position value is $126,076.01 with total gain/loss of +$15,401.33 (+13.91%).",
-     "price": "24.90",
-     "rationale": "Celsius is highlighted as a massive long-term growth opportunity with strong upside in the energy drink market and international expansion.",
+     "position_note": "Holds 4,444 shares worth ~$126,000 in public account",
+     "price": "",
+     "rationale": "Represents a massive long-term growth opportunity driven by expanding international distribution with Pepsi.",
      "ticker": "CELH",
      "timeframe": "this video",
      "timestamp": "14:27"
     },
     {
-     "action": "MENTION",
-     "company": "The Estee Lauder Companies Inc.",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Mentioned as an example of a stock discussed within general analysis.",
-     "ticker": "EL",
-     "timeframe": "this video",
-     "timestamp": "17:50"
-    },
-    {
-     "action": "MENTION",
-     "company": "Monster Beverage Corporation",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Discussed as a historical example of a massive non-tech stock winner over a 25-year period.",
-     "ticker": "MNST",
-     "timeframe": "25 years ago",
-     "timestamp": "18:33"
-    },
-    {
-     "action": "MENTION",
-     "company": "NVIDIA Corporation",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Mentioned as a stock that experienced immense hype last year, leading to a crowded trade.",
-     "ticker": "NVDA",
-     "timeframe": "last year",
-     "timestamp": "20:20"
+     "action": "ADD",
+     "company": "e.l.f. Beauty",
+     "is_own_position": true,
+     "position_note": "Recently added 125 shares at $49; holds 1,125 shares worth ~$65,000 in public account",
+     "price": "$49.00",
+     "rationale": "Exhibits exceptional multi-year double-digit revenue growth and margin expansion with potential to reach $200+ long term.",
+     "ticker": "ELF",
+     "timeframe": "recently",
+     "timestamp": "17:24"
     },
     {
      "action": "HOLD",
-     "company": "Palantir Technologies Inc.",
+     "company": "Palantir Technologies",
      "is_own_position": true,
-     "position_note": "Public account position value is $130,211.27 with total gain/loss of +$122,876.27 (+1,675.24%).",
-     "price": "7.18",
-     "rationale": "Jeremy previously took profits during Palantir's massive hype run but maintains a core holding due to strong long-term fundamentals.",
+     "position_note": "Holds remaining 1,000 shares worth ~$23,000; took majority profits previously when hype stretched multiples",
+     "price": "",
+     "rationale": "Underlying business performance remains strong, though past profit-taking was justified by extreme multiple expansion during hype cycles.",
      "ticker": "PLTR",
      "timeframe": "this video",
-     "timestamp": "20:49"
+     "timestamp": "20:50"
     },
     {
      "action": "HOLD",
-     "company": "SoFi Technologies, Inc.",
+     "company": "SoFi Technologies",
      "is_own_position": true,
-     "position_note": "Public account position value is $79,350.00 with total gain/loss of +$37,327.32 (+91.10%).",
-     "price": "11.74",
-     "rationale": "SoFi is viewed as a massive long-term growth opportunity with the potential to become a financial giant if management keeps the company afloat during recessions.",
+     "position_note": "Holds 5,000 shares worth ~$79,000 in public account",
+     "price": "",
+     "rationale": "Believes the company has immense long-term upside to eventually become a financial giant with a multi-hundred billion market cap.",
      "ticker": "SOFI",
      "timeframe": "this video",
-     "timestamp": "22:24"
+     "timestamp": "22:25"
     },
     {
      "action": "HOLD",
-     "company": "Advanced Micro Devices, Inc.",
+     "company": "Advanced Micro Devices",
      "is_own_position": true,
-     "position_note": "Public account position value is $1,155,882.80 with total gain/loss of +$870,713.04 (+305.51%).",
-     "price": "109.56",
-     "rationale": "AMD is held as a core position due to its up-ticking gross and net margins and strong future demand for CPU and GPU products.",
+     "position_note": "Holds 2,555 shares worth ~$1.15 million in public account",
+     "price": "",
+     "rationale": "Rapidly increasing CPU and GPU demand is driving gross and net margin expansion, supporting his long-term price target of $1,000+ per share.",
      "ticker": "AMD",
      "timeframe": "this video",
      "timestamp": "29:46"
     }
    ],
-   "summary": "Jeremy shares seven vital rules for getting rich in the stock market over the long term. He emphasizes having more income than expenses, maintaining an offensive mindset, focusing on long-term horizons, using SWOT and fundamental analysis, buying high-growth companies with strong balance sheets and expanding margins, avoiding over-hyped stocks, and not over-smarting yourself with leverage or options.",
+   "summary": "Jeremy shares his foundational principles for building substantial long-term wealth in the stock market, drawing on his 18-year journey from an hourly worker to managing a multi-million dollar portfolio. He emphasizes maintaining an offensive investing mentality by consistently buying at least twice a month and keeping a 10 to 20-year time horizon. Throughout the video, he details fundamental stock-picking criteria including SWOT analysis, revenue growth consistency, balance sheet strength, and expanding margins. Using real holdings from his public portfolio such as AMD, Celsius, e.l.f. Beauty, and SoFi, he illustrates why long-term fundamentals should dictate holding or selling rather than short-term price runs.",
    "topics": [
-    "long-term investing",
-    "fundamental analysis",
-    "growth stocks",
-    "portfolio building",
-    "balance sheet analysis"
+    "Investing Strategy",
+    "Long-Term Investing",
+    "SWOT Analysis",
+    "Margin Expansion",
+    "Portfolio Construction"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
   "channel_title": "Financial Education",
   "duration_sec": 2375,
   "id": "IKAbT988Gko",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-27T08:56:18Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-19T21:36:28Z",
   "published_at": "2026-06-10T23:37:20Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/IKAbT988Gko/mqdefault.jpg",
   "title": "How to Get Filthy Rich in the Stock Market‼️",
-  "tokens": 204934,
+  "tokens": 207414,
   "url": "https://www.youtube.com/watch?v=IKAbT988Gko"
  },
  "IiVWrpdPwoI": {
@@ -14194,68 +14220,77 @@
   "analysis": {
    "category": "Portfolio Update",
    "key_points": [
-    "Palantir is praised as the creator's best-performing stock ever, nearing a 3000% gain.",
-    "Netflix and American Express are highlighted as phenomenal multi-year buy-and-hold opportunities for 2027.",
-    "Amazon and Meta are viewed as strong long-term holdings, though potential capex concerns in the first half of the year could trigger temporary market volatility.",
-    "Celsius is cited as a top favorite for 2027 with ongoing positive momentum.",
-    "Underperforming stocks like Salesforce, Nike, and RH are noted as potential turnaround opportunities with minimal positive catalysts needed to surge."
+    "Celsius (CELH) is named his favorite stock setup for 2027 due to regaining positive business momentum.",
+    "Actively accumulating Netflix (NFLX) as a strong multi-year compounder.",
+    "Palantir (PLTR) has been his best-performing holding, nearing a 3,000% overall gain.",
+    "Remains very bullish long-term on Meta (META) and Amazon (AMZN), but expects potential market freakouts over upcoming capex numbers.",
+    "Laggards like Salesforce (CRM), Nike (NKE), and RH (RH) could experience sharp upside on modest positive catalysts.",
+    "Total public account value reached $5,166,052."
    ],
-   "market_view": "The creator's public account is up $64,000 on the day, with total account value at approximately $5,166,032. Overall market sentiment remains bullish for long-term growth and multi-year holds.",
+   "market_view": "Jeremy is focused on multi-year compounders over a 3- to 7-year timeframe; his public account value sits at approximately $5.17 million.",
    "portfolio_snapshot": [
     {
      "ticker": "AMD",
-     "weight_pct": 25.07
+     "weight_pct": 25.36
     },
     {
      "ticker": "META",
-     "weight_pct": 14.15
+     "weight_pct": 13.79
     },
     {
      "ticker": "AMZN",
-     "weight_pct": 8.75
+     "weight_pct": 7.95
     },
     {
      "ticker": "NFLX",
-     "weight_pct": 7.39
+     "weight_pct": 6.78
     },
     {
      "ticker": "CELH",
-     "weight_pct": 6.84
+     "weight_pct": 6.16
     },
     {
      "ticker": "CAKE",
-     "weight_pct": 6.13
+     "weight_pct": 6.11
     },
     {
      "ticker": "AXP",
-     "weight_pct": 4.45
+     "weight_pct": 4.1
     },
     {
      "ticker": "HNST",
-     "weight_pct": 4.25
+     "weight_pct": 4.09
     },
     {
      "ticker": "PLTR",
-     "weight_pct": 3.96
-    },
-    {
-     "ticker": "ELF",
      "weight_pct": 3.75
     },
     {
-     "ticker": "SOFI",
-     "weight_pct": 3.56
+     "ticker": "CRM",
+     "weight_pct": 3.63
     },
     {
-     "ticker": "CRM",
-     "weight_pct": 2.92
+     "ticker": "FLTR",
+     "weight_pct": 3.59
+    },
+    {
+     "ticker": "ELF",
+     "weight_pct": 3.54
+    },
+    {
+     "ticker": "SOFI",
+     "weight_pct": 2.87
     },
     {
      "ticker": "NKE",
-     "weight_pct": 2.82
+     "weight_pct": 2.8
     },
     {
      "ticker": "RH",
+     "weight_pct": 2.6
+    },
+    {
+     "ticker": "RVLV",
      "weight_pct": 2.1
     }
    ],
@@ -14263,128 +14298,128 @@
    "stock_moves": [
     {
      "action": "HOLD",
-     "company": "Palantir Technologies Inc.",
+     "company": "Celsius Holdings",
      "is_own_position": true,
-     "position_note": "First stock he ever made over 2000% on, nearing a 3000% gain.",
+     "position_note": "6.16% portfolio weight",
      "price": "",
-     "rationale": "It is his best performing stock in history with unbelievable gains, though he questions how long it can stay hot.",
-     "ticker": "PLTR",
-     "timeframe": "multi-year",
-     "timestamp": "00:37"
+     "rationale": "Named his favorite stock pick for 2027, noting the business momentum is returning and position profits exceed $80,000.",
+     "ticker": "CELH",
+     "timeframe": "this video",
+     "timestamp": "02:04"
     },
     {
-     "action": "BUY",
-     "company": "Netflix, Inc.",
+     "action": "ACCUMULATE",
+     "company": "Netflix",
      "is_own_position": true,
-     "position_note": "",
+     "position_note": "6.78% portfolio weight; actively buying aggressively",
      "price": "",
-     "rationale": "He considers Netflix a phenomenal multi-year buy-and-hold opportunity and is buying it very aggressively.",
+     "rationale": "Considers Netflix a phenomenal multi-year buy-and-hold opportunity and is actively purchasing shares.",
      "ticker": "NFLX",
-     "timeframe": "2027",
+     "timeframe": "this video",
      "timestamp": "01:21"
     },
     {
      "action": "HOLD",
-     "company": "American Express Company",
+     "company": "Palantir Technologies",
      "is_own_position": true,
-     "position_note": "",
+     "position_note": "3.75% portfolio weight; up nearly 3,000%",
      "price": "",
-     "rationale": "Identified as a great multi-year buy-and-hold opportunity.",
+     "rationale": "Calls it the greatest stock ever in history with shocking business numbers and massive gains in his portfolio.",
+     "ticker": "PLTR",
+     "timeframe": "this video",
+     "timestamp": "00:36"
+    },
+    {
+     "action": "HOLD",
+     "company": "American Express",
+     "is_own_position": true,
+     "position_note": "4.10% portfolio weight",
+     "price": "",
+     "rationale": "Views American Express as a top-tier multi-year buy-and-hold compounder.",
      "ticker": "AXP",
-     "timeframe": "2027",
-     "timestamp": "01:25"
+     "timeframe": "this video",
+     "timestamp": "01:26"
     },
     {
      "action": "HOLD",
-     "company": "Amazon.com, Inc.",
+     "company": "Amazon",
      "is_own_position": true,
-     "position_note": "",
+     "position_note": "7.95% portfolio weight",
      "price": "",
-     "rationale": "Super bullish long-term, though he has concerns about potential capex number anxiety in the first half of the year.",
+     "rationale": "Super bullish on the long term, though cautions that high capital expenditure figures may trigger temporary market anxiety in early 2027.",
      "ticker": "AMZN",
-     "timeframe": "long-term",
+     "timeframe": "this video",
      "timestamp": "01:38"
     },
     {
      "action": "HOLD",
-     "company": "Meta Platforms, Inc.",
+     "company": "Meta Platforms",
      "is_own_position": true,
-     "position_note": "",
+     "position_note": "13.79% portfolio weight",
      "price": "",
-     "rationale": "Loved long-term, but subject to potential short-term volatility when capex numbers are reported.",
+     "rationale": "Extremely bullish for the long term despite possible sentiment headwind from heavy AI capex spending.",
      "ticker": "META",
-     "timeframe": "long-term",
+     "timeframe": "this video",
      "timestamp": "01:38"
     },
     {
      "action": "HOLD",
-     "company": "Celsius Holdings, Inc.",
+     "company": "Salesforce",
      "is_own_position": true,
-     "position_note": "Portfolio value on the stock is around $80,000.",
+     "position_note": "3.63% portfolio weight",
      "price": "",
-     "rationale": "Named his favorite stock for 2027 with ongoing strong momentum and solid setups.",
-     "ticker": "CELH",
-     "timeframe": "2027",
-     "timestamp": "02:05"
-    },
-    {
-     "action": "HOLD",
-     "company": "Salesforce, Inc.",
-     "is_own_position": true,
-     "position_note": "",
-     "price": "",
-     "rationale": "Considered a portfolio laggard that could easily turn around with a little positivity.",
+     "rationale": "Acknowledges it has been a portfolio laggard but believes sentiment can flip rapidly to the upside with minimal positive news.",
      "ticker": "CRM",
-     "timeframe": "long-term",
+     "timeframe": "this video",
      "timestamp": "02:15"
     },
     {
      "action": "HOLD",
-     "company": "NIKE, Inc.",
+     "company": "Nike",
      "is_own_position": true,
-     "position_note": "",
+     "position_note": "2.80% portfolio weight",
      "price": "",
-     "rationale": "A past laggard that has potential to flip huge given a small dose of positive momentum.",
+     "rationale": "Has been a losing position in the account, but views it as a prime turnaround candidate with momentum potential.",
      "ticker": "NKE",
-     "timeframe": "long-term",
-     "timestamp": "02:17"
+     "timeframe": "this video",
+     "timestamp": "02:16"
     },
     {
      "action": "HOLD",
      "company": "RH",
      "is_own_position": true,
-     "position_note": "",
+     "position_note": "2.60% portfolio weight",
      "price": "",
-     "rationale": "Trading as a portfolio laggard with potential for a swift trend reversal.",
+     "rationale": "Has lagged portfolio performance but does not need much positive news to stage a significant recovery.",
      "ticker": "RH",
-     "timeframe": "long-term",
+     "timeframe": "this video",
      "timestamp": "02:18"
     }
    ],
-   "summary": "The creator reviews his portfolio performance, highlighting the massive gains in Palantir and discussing his top stock opportunities for 2027. He shares his strategy for multi-year buy-and-hold investments like Netflix and American Express, while expressing some caution on companies with heavy capex requirements early in the year. He also touches on other portfolio holdings such as Celsius, Salesforce, and Nike, before pointing viewers to a related warning video on his channel.",
+   "summary": "Jeremy shares his top stock picks and long-term opportunities heading toward 2027, emphasizing a multi-year investment horizon. He shows his public portfolio account valued at roughly $5.17 million, highlighting massive historical gains in Palantir. He names Celsius as his top favorite stock for 2027, notes he is aggressively buying Netflix, and remains bullish on Amazon and Meta despite anticipated near-term capex concerns. Additionally, he points out turnaround potential in underperforming holdings such as Salesforce, Nike, and RH.",
    "topics": [
+    "Top Stocks 2027",
     "Portfolio Update",
-    "Stock Picks 2027",
     "Growth Stocks",
-    "Long-Term Investing",
-    "Market Outlook"
+    "Tech Stocks",
+    "Turnaround Stocks"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
   "channel_title": "Financial Education",
   "duration_sec": 180,
   "id": "klLnadjLiGc",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-12-19T05:29:39Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-19T21:32:15Z",
   "published_at": "2026-12-18T22:20:28Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/klLnadjLiGc/mqdefault.jpg",
   "title": "#1 best life changing stock to buy for 2027 is…",
-  "tokens": 19343,
+  "tokens": 21236,
   "url": "https://www.youtube.com/watch?v=klLnadjLiGc"
  },
  "kolUQ5JgC0g": {
@@ -14496,97 +14531,98 @@
  },
  "lZ57UuJOYYY": {
   "analysis": {
-   "category": "Portfolio Update",
+   "category": "Buy/Sell Decision",
    "key_points": [
-    "Total portfolio value reached $57,000 at the close.",
-    "Nearly half of investors are currently bearish on the market over the next six months, creating a bullish contrarian signal.",
-    "Celsius is highlighted as the number one stock he is buying right now at $28 per share.",
-    "Updates on other stocks like Elf Beauty, Nike, and Cheesecake Factory are provided."
+    "Celsius (CELH) is Jeremy's number one stock to buy right now, and he added shares at $28 with a long-term $100+ target.",
+    "Jeremy views the AAII sentiment survey showing nearly 50% bearishness as a strong contrarian bullish indicator for the market.",
+    "Jeremy warns against retail hype around the SpaceX IPO at a multi-trillion-dollar valuation without profitability.",
+    "The Cheesecake Factory (CAKE) has surged past $75, leading him to consider pausing further buys after its massive run.",
+    "Jeremy notes ongoing interest in e.l.f. Beauty (ELF) at $60 and Nike (NKE)."
    ],
-   "market_view": "Total portfolio value stands at $57,000. Nearly half of investors are bearish for the next six months, which provides a bullish contrarian indicator for the market.",
+   "market_view": "Contrarian bullish on the stock market over the next six months due to nearly half of surveyed investors being bearish.",
    "portfolio_snapshot": [],
    "sentiment": "bullish",
    "stock_moves": [
     {
-     "action": "BUY",
-     "company": "Celsius Holdings",
+     "action": "ADD",
+     "company": "Celsius Holdings, Inc.",
      "is_own_position": true,
-     "position_note": "Just bought a bunch of shares today.",
+     "position_note": "Bought a bunch of shares; considers it a $100+ stock long term",
      "price": "$28",
-     "rationale": "Considered the number one stock to buy right now with strong long-term growth potential and international expansion runway.",
+     "rationale": "Believes Celsius has massive long-term upside driven by market share gains, price increases, and international expansion.",
      "ticker": "CELH",
      "timeframe": "this video",
      "timestamp": "01:43"
     },
     {
      "action": "HOLD",
-     "company": "e.l.f. Beauty",
+     "company": "The Cheesecake Factory Incorporated",
      "is_own_position": true,
-     "position_note": "Owns the stock at $60, seeing a recent run-up.",
-     "price": "$60",
-     "rationale": "Creator loves the stock and notes it has started a new run recently.",
-     "ticker": "ELF",
-     "timeframe": "recently",
-     "timestamp": "02:27"
-    },
-    {
-     "action": "HOLD",
-     "company": "Nike",
-     "is_own_position": true,
-     "position_note": "Long-term holding.",
+     "position_note": "Considering pausing buys after the run past $75",
      "price": "",
-     "rationale": "Creator reiterates that he likes Nike.",
-     "ticker": "NKE",
-     "timeframe": "long-term",
-     "timestamp": "02:30"
-    },
-    {
-     "action": "HOLD",
-     "company": "The Cheesecake Factory",
-     "is_own_position": true,
-     "position_note": "Up to $75 plus, considering pausing new purchases due to high run-up.",
-     "price": "$75+",
-     "rationale": "Has run up significantly, prompting consideration to stop buying for now.",
+     "rationale": "The stock has rallied substantially above $75, so he may hold off on purchasing additional shares for now.",
      "ticker": "CAKE",
-     "timeframe": "recently",
+     "timeframe": "this video",
      "timestamp": "02:32"
     },
     {
+     "action": "WATCH",
+     "company": "e.l.f. Beauty, Inc.",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "$60",
+     "rationale": "Likes the stock around $60 and notes that it has started to run recently.",
+     "ticker": "ELF",
+     "timeframe": "this video",
+     "timestamp": "02:27"
+    },
+    {
      "action": "MENTION",
-     "company": "Advanced Micro Devices",
+     "company": "NIKE, Inc.",
      "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "Mentioned briefly as part of the party.",
+     "rationale": "Reiterates that he continues to like Nike as an attractive brand and investment idea.",
+     "ticker": "NKE",
+     "timeframe": "this video",
+     "timestamp": "02:30"
+    },
+    {
+     "action": "MENTION",
+     "company": "Advanced Micro Devices, Inc.",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Briefly mentions that AMD's stock has resumed strong upward momentum.",
      "ticker": "AMD",
      "timeframe": "this video",
      "timestamp": "02:40"
     }
    ],
-   "summary": "The creator provides a portfolio update, noting his total portfolio value reached $57,000, and discusses his favorite stock to buy right now. He reviews current market sentiment and highlights several specific stocks he is monitoring, accumulating, or bullish on. The video concludes with a reminder about recent educational content and community engagement.",
+   "summary": "Jeremy reviews a strong trading day where his public portfolio gained $57,000 and reveals that Celsius (CELH) is his top stock to buy right now. He bought more shares around $28, citing long-term growth potential and international expansion with a price target of $100+. Additionally, he shares a contrarian bullish market outlook following high bearish sentiment in recent surveys and gives quick takes on Cheesecake Factory, e.l.f. Beauty, and SpaceX.",
    "topics": [
-    "Portfolio Update",
-    "Celsius",
+    "Growth Stocks",
+    "Stock Purchases",
     "Investor Sentiment",
-    "Stock Analysis",
-    "Growth Stocks"
+    "Market Outlook",
+    "CELH"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
   "channel_title": "Financial Education",
   "duration_sec": 180,
   "id": "lZ57UuJOYYY",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-27T08:51:36Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-19T21:34:18Z",
   "published_at": "2026-06-12T20:49:46Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/lZ57UuJOYYY/mqdefault.jpg",
   "title": "I’m Loading the Boat on this Stock‼️ Epic Growth Ahead",
-  "tokens": 18441,
+  "tokens": 19666,
   "url": "https://www.youtube.com/watch?v=lZ57UuJOYYY"
  },
  "lxEwtPOZqOw": {
@@ -17670,175 +17706,110 @@
  },
  "vfEgIlRyzCs": {
   "analysis": {
-   "category": "Market Commentary",
+   "category": "Portfolio Update",
    "key_points": [
-    "Analyzed whether tech stocks have corrected enough following recent market pullbacks.",
-    "Discussed commentary from financial experts like Julian Emanuel, Mike Wilson, and Rick Rieder regarding market valuations and positioning.",
-    "Highlighted strong momentum in specific non-tech stocks and consumer discretionary names.",
-    "Addressed questions around Meta's valuation and capital expenditures.",
-    "Reiterated views on long-term market resilience and the importance of focusing on fundamentals rather than short-term noise."
+    "Jeremy's public account gained over $133,000 on the day, reaching a total value of $4,149,075.39.",
+    "Consumer discretionary stocks are identified as the most obvious multi-year buying opportunity due to historically depressed consumer sentiment.",
+    "Meta will likely remain stuck until Mark Zuckerberg either tempers capex guidance or clearly articulates the monetisation strategy for their $130B-$150B spend.",
+    "Big tech selloffs ahead of mega IPOs (such as SpaceX) are historically common liquidity events rather than systemic market tops.",
+    "Semiconductor leaders such as AMD and Micron possess genuine fundamental business cycle backing and could potentially double over the next six months.",
+    "Jeremy critiques traditional Wall Street strategists like Mike Wilson and Rick Rieder for treating high-growth tech cycles like traditional commodity cycles."
    ],
-   "market_view": "The market is experiencing a healthy positioning unwind and sector rotation rather than a major bear market, with strong underlying fundamentals supporting long-term growth.",
+   "market_view": "Jeremy remains strongly bullish on selective sectors, viewing consumer discretionary as an outstanding opportunity over the next 24 months and semiconductors as high-conviction fundamental AI beneficiaries despite Wall Street skepticism.",
    "portfolio_snapshot": [],
-   "sentiment": "mixed",
+   "sentiment": "bullish",
    "stock_moves": [
     {
-     "action": "MENTION",
-     "company": "Nike",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Mentioned as continuing a steady upward move with solid recent performance.",
-     "ticker": "NKE",
-     "timeframe": "",
-     "timestamp": "01:46"
-    },
-    {
-     "action": "MENTION",
-     "company": "Cheesecake Factory",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Highlighted as remaining red-hot with strong positive momentum.",
-     "ticker": "CAKE",
-     "timeframe": "",
-     "timestamp": "01:50"
-    },
-    {
-     "action": "MENTION",
-     "company": "e.l.f. Beauty",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Noted for a massive rebound from recent lows, climbing significantly over a short period.",
-     "ticker": "ELF",
-     "timeframe": "",
-     "timestamp": "02:00"
-    },
-    {
-     "action": "MENTION",
-     "company": "Revolve Group",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Discussed its strong recovery and ongoing upward trend following prior lows.",
-     "ticker": "RVLV",
-     "timeframe": "",
-     "timestamp": "02:40"
-    },
-    {
-     "action": "MENTION",
+     "action": "HOLD",
      "company": "Meta Platforms",
-     "is_own_position": false,
-     "position_note": "",
+     "is_own_position": true,
+     "position_note": "Long-time major position held since 2018",
      "price": "",
-     "rationale": "Addressed market frustrations regarding its lack of movement, noting it requires clear answers on capital expenditure or strategic planning before breaking out.",
+     "rationale": "The stock will likely stay rangebound until management clearly moderates capex spending or demonstrates how massive AI infrastructure investments will directly generate profits.",
      "ticker": "META",
-     "timeframe": "",
-     "timestamp": "02:45"
+     "timeframe": "ongoing",
+     "timestamp": ""
     },
     {
-     "action": "MENTION",
+     "action": "HOLD",
+     "company": "The Cheesecake Factory",
+     "is_own_position": true,
+     "position_note": "Existing position featured in private group portfolio",
+     "price": "",
+     "rationale": "The stock remains exceptionally strong with ongoing upside momentum, surging over 6% on the day.",
+     "ticker": "CAKE",
+     "timeframe": "ongoing",
+     "timestamp": ""
+    },
+    {
+     "action": "WATCH",
      "company": "Netflix",
      "is_own_position": false,
-     "position_note": "",
+     "position_note": "Considering buying at current valuation",
      "price": "",
-     "rationale": "Evaluated its valuation and transition into a solid growth company despite a lack of recent speculative hype.",
+     "rationale": "Trading around 22x forward P/E, Netflix represents a solid value proposition even though market hype has migrated toward chip stocks.",
      "ticker": "NFLX",
-     "timeframe": "",
-     "timestamp": "05:22"
+     "timeframe": "this video",
+     "timestamp": ""
     },
     {
-     "action": "MENTION",
+     "action": "WATCH",
      "company": "Advanced Micro Devices",
      "is_own_position": false,
-     "position_note": "",
+     "position_note": "Featured prominently on watchlist",
      "price": "",
-     "rationale": "Cited as one of the chip stocks capturing market excitement during rallies.",
+     "rationale": "Shows explosive upside momentum (+8% day) and possesses fundamental secular tailwinds that could drive shares significantly higher over the next 6 months.",
      "ticker": "AMD",
-     "timeframe": "",
-     "timestamp": "06:06"
+     "timeframe": "this video",
+     "timestamp": ""
     },
     {
-     "action": "MENTION",
+     "action": "WATCH",
      "company": "Micron Technology",
      "is_own_position": false,
-     "position_note": "",
+     "position_note": "Featured on watchlist",
      "price": "",
-     "rationale": "Noted for significant daily gains and strong momentum driven by semiconductor demand.",
+     "rationale": "Experiencing massive earnings revisions and strong momentum (+11.6% day) due to unmatched memory demand.",
      "ticker": "MU",
-     "timeframe": "",
-     "timestamp": "06:08"
+     "timeframe": "this video",
+     "timestamp": ""
     },
     {
-     "action": "MENTION",
-     "company": "Oracle",
+     "action": "WATCH",
+     "company": "e.l.f. Beauty",
      "is_own_position": false,
-     "position_note": "",
+     "position_note": "Tracked closely after recent bottom",
      "price": "",
-     "rationale": "Discussed in the context of recent equity offerings and valuation debates regarding AI compute spending.",
-     "ticker": "ORCL",
-     "timeframe": "",
-     "timestamp": "10:35"
-    },
-    {
-     "action": "MENTION",
-     "company": "Microsoft",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Mentioned as a major mega-cap player experiencing pullbacks from its 52-week highs.",
-     "ticker": "MSFT",
-     "timeframe": "",
-     "timestamp": "16:27"
-    },
-    {
-     "action": "MENTION",
-     "company": "Amazon",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Discussed as a key mega-cap leader trading off its recent highs amid market rotation.",
-     "ticker": "AMZN",
-     "timeframe": "",
-     "timestamp": "16:34"
-    },
-    {
-     "action": "MENTION",
-     "company": "NVIDIA",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Mentioned alongside other mega-caps experiencing pullbacks from 52-week highs.",
-     "ticker": "NVDA",
-     "timeframe": "",
-     "timestamp": "16:36"
+     "rationale": "After bottoming near $49, the stock has rallied over 20% in a few trading sessions back above $60, signaling the start of a broader recovery.",
+     "ticker": "ELF",
+     "timeframe": "this video",
+     "timestamp": ""
     }
    ],
-   "summary": "Jeremy Lefebvre reacts to various market commentaries from CNBC and Bloomberg, discussing whether tech has corrected enough and evaluating the broader stock market outlook. He reviews several stocks including Nike, Cheesecake Factory, Revolve, and Meta, analyzing market sentiment, valuations, and the ongoing rotation between sectors. He emphasizes that despite short-term volatility and various market debates, many quality stocks and sectors remain resilient or present compelling long-term opportunities.",
+   "summary": "Jeremy highlights a massive day for his public account (up over $133,000 to $4.14M) driven by a rotation into beaten-down stocks, particularly consumer discretionary and semiconductor names. He reacts to four CNBC and Bloomberg market commentary clips debating whether big tech has corrected enough and whether the rally in value and cyclical stocks is sustainable. Jeremy argues that consumer discretionary stocks are among the most obvious buying opportunities over the next two years given rock-bottom consumer sentiment. Additionally, he analyzes why Meta remains rangebound due to aggressive AI capital expenditures, while chip leaders like AMD and Micron have significant upside momentum.",
    "topics": [
-    "Tech Sector Correction",
+    "Consumer Discretionary",
+    "Semiconductors",
+    "Tech Rotation",
     "Market Sentiment",
-    "Valuations",
-    "Earnings Growth",
-    "Consumer Discretionary"
+    "Portfolio Update"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UC12lnsYNt8_VthTNOuOGTmQ",
   "channel_title": "Jeremy Lefebvre Makes Money",
   "duration_sec": 2231,
   "id": "vfEgIlRyzCs",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-27T08:55:22Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-19T21:35:09Z",
   "published_at": "2026-06-11T23:53:13Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/vfEgIlRyzCs/mqdefault.jpg",
   "title": "The Flip is On‼️ This Stock will move big now",
-  "tokens": 192118,
+  "tokens": 192847,
   "url": "https://www.youtube.com/watch?v=vfEgIlRyzCs"
  },
  "wFy5J-ObxtA": {
