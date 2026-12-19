@@ -14190,6 +14190,203 @@
   "tokens": 19530,
   "url": "https://www.youtube.com/watch?v=kk5_a94VOS0"
  },
+ "klLnadjLiGc": {
+  "analysis": {
+   "category": "Portfolio Update",
+   "key_points": [
+    "Palantir is praised as the creator's best-performing stock ever, nearing a 3000% gain.",
+    "Netflix and American Express are highlighted as phenomenal multi-year buy-and-hold opportunities for 2027.",
+    "Amazon and Meta are viewed as strong long-term holdings, though potential capex concerns in the first half of the year could trigger temporary market volatility.",
+    "Celsius is cited as a top favorite for 2027 with ongoing positive momentum.",
+    "Underperforming stocks like Salesforce, Nike, and RH are noted as potential turnaround opportunities with minimal positive catalysts needed to surge."
+   ],
+   "market_view": "The creator's public account is up $64,000 on the day, with total account value at approximately $5,166,032. Overall market sentiment remains bullish for long-term growth and multi-year holds.",
+   "portfolio_snapshot": [
+    {
+     "ticker": "AMD",
+     "weight_pct": 25.07
+    },
+    {
+     "ticker": "META",
+     "weight_pct": 14.15
+    },
+    {
+     "ticker": "AMZN",
+     "weight_pct": 8.75
+    },
+    {
+     "ticker": "NFLX",
+     "weight_pct": 7.39
+    },
+    {
+     "ticker": "CELH",
+     "weight_pct": 6.84
+    },
+    {
+     "ticker": "CAKE",
+     "weight_pct": 6.13
+    },
+    {
+     "ticker": "AXP",
+     "weight_pct": 4.45
+    },
+    {
+     "ticker": "HNST",
+     "weight_pct": 4.25
+    },
+    {
+     "ticker": "PLTR",
+     "weight_pct": 3.96
+    },
+    {
+     "ticker": "ELF",
+     "weight_pct": 3.75
+    },
+    {
+     "ticker": "SOFI",
+     "weight_pct": 3.56
+    },
+    {
+     "ticker": "CRM",
+     "weight_pct": 2.92
+    },
+    {
+     "ticker": "NKE",
+     "weight_pct": 2.82
+    },
+    {
+     "ticker": "RH",
+     "weight_pct": 2.1
+    }
+   ],
+   "sentiment": "bullish",
+   "stock_moves": [
+    {
+     "action": "HOLD",
+     "company": "Palantir Technologies Inc.",
+     "is_own_position": true,
+     "position_note": "First stock he ever made over 2000% on, nearing a 3000% gain.",
+     "price": "",
+     "rationale": "It is his best performing stock in history with unbelievable gains, though he questions how long it can stay hot.",
+     "ticker": "PLTR",
+     "timeframe": "multi-year",
+     "timestamp": "00:37"
+    },
+    {
+     "action": "BUY",
+     "company": "Netflix, Inc.",
+     "is_own_position": true,
+     "position_note": "",
+     "price": "",
+     "rationale": "He considers Netflix a phenomenal multi-year buy-and-hold opportunity and is buying it very aggressively.",
+     "ticker": "NFLX",
+     "timeframe": "2027",
+     "timestamp": "01:21"
+    },
+    {
+     "action": "HOLD",
+     "company": "American Express Company",
+     "is_own_position": true,
+     "position_note": "",
+     "price": "",
+     "rationale": "Identified as a great multi-year buy-and-hold opportunity.",
+     "ticker": "AXP",
+     "timeframe": "2027",
+     "timestamp": "01:25"
+    },
+    {
+     "action": "HOLD",
+     "company": "Amazon.com, Inc.",
+     "is_own_position": true,
+     "position_note": "",
+     "price": "",
+     "rationale": "Super bullish long-term, though he has concerns about potential capex number anxiety in the first half of the year.",
+     "ticker": "AMZN",
+     "timeframe": "long-term",
+     "timestamp": "01:38"
+    },
+    {
+     "action": "HOLD",
+     "company": "Meta Platforms, Inc.",
+     "is_own_position": true,
+     "position_note": "",
+     "price": "",
+     "rationale": "Loved long-term, but subject to potential short-term volatility when capex numbers are reported.",
+     "ticker": "META",
+     "timeframe": "long-term",
+     "timestamp": "01:38"
+    },
+    {
+     "action": "HOLD",
+     "company": "Celsius Holdings, Inc.",
+     "is_own_position": true,
+     "position_note": "Portfolio value on the stock is around $80,000.",
+     "price": "",
+     "rationale": "Named his favorite stock for 2027 with ongoing strong momentum and solid setups.",
+     "ticker": "CELH",
+     "timeframe": "2027",
+     "timestamp": "02:05"
+    },
+    {
+     "action": "HOLD",
+     "company": "Salesforce, Inc.",
+     "is_own_position": true,
+     "position_note": "",
+     "price": "",
+     "rationale": "Considered a portfolio laggard that could easily turn around with a little positivity.",
+     "ticker": "CRM",
+     "timeframe": "long-term",
+     "timestamp": "02:15"
+    },
+    {
+     "action": "HOLD",
+     "company": "NIKE, Inc.",
+     "is_own_position": true,
+     "position_note": "",
+     "price": "",
+     "rationale": "A past laggard that has potential to flip huge given a small dose of positive momentum.",
+     "ticker": "NKE",
+     "timeframe": "long-term",
+     "timestamp": "02:17"
+    },
+    {
+     "action": "HOLD",
+     "company": "RH",
+     "is_own_position": true,
+     "position_note": "",
+     "price": "",
+     "rationale": "Trading as a portfolio laggard with potential for a swift trend reversal.",
+     "ticker": "RH",
+     "timeframe": "long-term",
+     "timestamp": "02:18"
+    }
+   ],
+   "summary": "The creator reviews his portfolio performance, highlighting the massive gains in Palantir and discussing his top stock opportunities for 2027. He shares his strategy for multi-year buy-and-hold investments like Netflix and American Express, while expressing some caution on companies with heavy capex requirements early in the year. He also touches on other portfolio holdings such as Celsius, Salesforce, and Nike, before pointing viewers to a related warning video on his channel.",
+   "topics": [
+    "Portfolio Update",
+    "Stock Picks 2027",
+    "Growth Stocks",
+    "Long-Term Investing",
+    "Market Outlook"
+   ]
+  },
+  "analysis_version": 1,
+  "attempts": 1,
+  "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
+  "channel_title": "Financial Education",
+  "duration_sec": 180,
+  "id": "klLnadjLiGc",
+  "live_status": "none",
+  "method": "video",
+  "model": "gemini-flash-lite-latest",
+  "processed_at": "2026-12-19T05:29:39Z",
+  "published_at": "2026-12-18T22:20:28Z",
+  "status": "ok",
+  "thumbnail": "https://i.ytimg.com/vi/klLnadjLiGc/mqdefault.jpg",
+  "title": "#1 best life changing stock to buy for 2027 is…",
+  "tokens": 19343,
+  "url": "https://www.youtube.com/watch?v=klLnadjLiGc"
+ },
  "kolUQ5JgC0g": {
   "analysis": {
    "category": "Watchlist",
