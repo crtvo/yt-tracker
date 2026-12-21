@@ -12025,273 +12025,219 @@
  },
  "d2cOEptle44": {
   "analysis": {
-   "category": "Market Commentary",
+   "category": "Watchlist",
    "key_points": [
-    "Jeremy reviews potential buy targets in the current market environment.",
-    "He highlights several tech and consumer stocks he finds attractive, such as ELF, SOFI, and TTD.",
-    "Reacts to Ed Yardeni's call for a possible interest rate hike in July.",
-    "Emphasizes that company earnings and fundamentals remain the key driver of market direction despite macro concerns."
+    "Jeremy's top prospective buys from his watchlist include ELF, CELH, SOFI, and EL, with PLTR, TTD, and HIMS also under consideration.",
+    "Retail investor milestones do not imply a market bubble; market performance is deeply bifurcated between AI winners and beaten-down smaller caps.",
+    "Jeremy expects The Honest Company (HNST) to exit the year above $5 per share as operational improvements and margin expansion take hold.",
+    "He has essentially finished building his Nike (NKE) position after aggressive accumulation, considering current prices around $42 a steal.",
+    "Stock market sustainability depends on big tech earnings growth rather than interest rates, though a 7% 30-year Treasury yield would trigger major equity outflows."
    ],
-   "market_view": "The market can handle potential interest rate increases and strong underlying earnings growth will continue to drive performance.",
+   "market_view": "Jeremy believes the market can handle elevated bond yields as long as megacap tech earnings stay strong, though a 30-year Treasury yield reaching 7% would pose a serious systemic threat to equity valuations.",
    "portfolio_snapshot": [],
    "sentiment": "bullish",
    "stock_moves": [
     {
      "action": "WATCH",
-     "company": "The Trade Desk, Inc.",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Growth rates have slowed, but falling P/E multiples make it an intriguing potential buy candidate if the price drops further.",
-     "ticker": "TTD",
-     "timeframe": "",
-     "timestamp": "02:33"
-    },
-    {
-     "action": "WATCH",
-     "company": "Estée Lauder Companies Inc.",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Attractive long-term brand power and potential for rebounding profitability make it a strong candidate if the price remains under $100.",
-     "ticker": "EL",
-     "timeframe": "",
-     "timestamp": "03:20"
-    },
-    {
-     "action": "WATCH",
-     "company": "Robinhood Markets, Inc.",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Waiting for a broader market pullback to pick up shares at a more attractive valuation.",
-     "ticker": "HOOD",
-     "timeframe": "",
-     "timestamp": "04:47"
-    },
-    {
-     "action": "MENTION",
      "company": "e.l.f. Beauty, Inc.",
      "is_own_position": false,
-     "position_note": "",
+     "position_note": "Considers anything under $100 a steal deal",
      "price": "",
-     "rationale": "Considered a steal under $100 with robust projected growth, making it a compelling buy before or after earnings.",
+     "rationale": "Models a 40%+ CAGR in his base case and views current pricing in the low $50s as extremely undervalued before or after earnings.",
      "ticker": "ELF",
-     "timeframe": "",
+     "timeframe": "this video",
      "timestamp": "05:26"
-    },
-    {
-     "action": "WATCH",
-     "company": "SoFi Technologies, Inc.",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Strong operational growth and potential to become a financial giant, looking to buy if the price dips below $20 or $15.",
-     "ticker": "SOFI",
-     "timeframe": "",
-     "timestamp": "06:34"
-    },
-    {
-     "action": "MENTION",
-     "company": "The Cheesecake Factory Incorporated",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Considered a solid value deal with reliable multi-year growth engines regardless of economic cycles.",
-     "ticker": "CAKE",
-     "timeframe": "",
-     "timestamp": "06:58"
-    },
-    {
-     "action": "MENTION",
-     "company": "ServiceNow, Inc.",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Strong SaaS stock with a favorable exit valuation target of $500 plus, regardless of broader market conditions.",
-     "ticker": "NOW",
-     "timeframe": "",
-     "timestamp": "07:58"
-    },
-    {
-     "action": "HOLD",
-     "company": "Meta Platforms, Inc.",
-     "is_own_position": true,
-     "position_note": "Has bought shares at various prices including over $1,000",
-     "price": "",
-     "rationale": "Long-term core holding being accumulated over time while waiting for increased clarity on spending and valuation.",
-     "ticker": "META",
-     "timeframe": "",
-     "timestamp": "08:48"
-    },
-    {
-     "action": "MENTION",
-     "company": "PayPal Holdings, Inc.",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Highlighted as a classic value stock with a low forward P/E and limited downside risk.",
-     "ticker": "PYPL",
-     "timeframe": "",
-     "timestamp": "09:57"
-    },
-    {
-     "action": "MENTION",
-     "company": "American Express Company",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Top-tier value stock with modest projections that could easily command higher valuations.",
-     "ticker": "AXP",
-     "timeframe": "",
-     "timestamp": "10:11"
     },
     {
      "action": "WATCH",
      "company": "Celsius Holdings, Inc.",
      "is_own_position": false,
-     "position_note": "",
+     "position_note": "Top pick to buy",
      "price": "",
-     "rationale": "Intrigued by strong baseline growth projections, international expansion potential, and recent pullback.",
+     "rationale": "Projects a 35% to 40% CAGR based on modest 10% annual revenue growth and international expansion opportunities.",
      "ticker": "CELH",
-     "timeframe": "",
+     "timeframe": "this video",
      "timestamp": "11:18"
     },
     {
-     "action": "MENTION",
-     "company": "Bath & Body Works, Inc.",
+     "action": "WATCH",
+     "company": "SoFi Technologies, Inc.",
      "is_own_position": false,
-     "position_note": "",
+     "position_note": "Likes under $20; considers under $15 a steal deal",
      "price": "",
-     "rationale": "Consumer stock with an attractive forward P/E multiple that creates potential interest despite consumer negativity.",
-     "ticker": "BBWI",
-     "timeframe": "",
-     "timestamp": "12:21"
+     "rationale": "Believes SoFi is executing across all segments and is on track to become a financial giant if it navigates future recessions.",
+     "ticker": "SOFI",
+     "timeframe": "this video",
+     "timestamp": "06:34"
+    },
+    {
+     "action": "WATCH",
+     "company": "The Estée Lauder Companies Inc.",
+     "is_own_position": false,
+     "position_note": "Considers under $100 a strong buy",
+     "price": "",
+     "rationale": "Believes the business has troughed and is positioned for a dramatic turnaround in revenue and EPS growth across its resilient cosmetic brands.",
+     "ticker": "EL",
+     "timeframe": "this video",
+     "timestamp": "03:20"
+    },
+    {
+     "action": "ACCUMULATE",
+     "company": "The Cheesecake Factory Incorporated",
+     "is_own_position": true,
+     "position_note": "Original cost basis around $30; still buying at $58",
+     "price": "",
+     "rationale": "Trades at roughly 14 times forward earnings with durable economic-cycle resistance and two long-term growth engines.",
+     "ticker": "CAKE",
+     "timeframe": "this video",
+     "timestamp": "06:58"
+    },
+    {
+     "action": "HOLD",
+     "company": "The Honest Company, Inc.",
+     "is_own_position": true,
+     "position_note": "Good-sized position; open to adding more shares",
+     "price": "",
+     "rationale": "Management has trimmed unprofitable lines and focused on margin expansion, giving him confidence the stock will exit the year above $5.",
+     "ticker": "HNST",
+     "timeframe": "this video",
+     "timestamp": "08:16"
     },
     {
      "action": "HOLD",
      "company": "NIKE, Inc.",
      "is_own_position": true,
-     "position_note": "",
+     "position_note": "Essentially finished building position after heavy accumulation",
      "price": "",
-     "rationale": "Owns shares and views it as a reliable long-term steel deal requiring no long-term stress.",
+     "rationale": "Views the shares as a steal around $42 and has no long-term concerns about brand disruption over the next decade.",
      "ticker": "NKE",
-     "timeframe": "",
+     "timeframe": "this video",
      "timestamp": "12:35"
     },
     {
-     "action": "MENTION",
-     "company": "Salesforce, Inc.",
-     "is_own_position": false,
-     "position_note": "",
+     "action": "HOLD",
+     "company": "Meta Platforms, Inc.",
+     "is_own_position": true,
+     "position_note": "Accumulated heavily at $88, $94, and up to the $120s",
      "price": "",
-     "rationale": "A strong SaaS value play with a lower forward P/E ratio and reduced downside risk compared to other software stocks.",
-     "ticker": "CRM",
-     "timeframe": "",
-     "timestamp": "12:53"
+     "rationale": "Intrigued even at $600 and believes the stock will eventually surge past $1,000 once AI spending either delivers results or is reined in.",
+     "ticker": "META",
+     "timeframe": "this video",
+     "timestamp": "08:48"
     },
     {
      "action": "WATCH",
      "company": "Palantir Technologies Inc.",
      "is_own_position": false,
-     "position_note": "",
+     "position_note": "Considering starting a position for the first time in years",
      "price": "",
-     "rationale": "Solid long-term growth story with high projected CAGR, making it a strong candidate despite higher current valuation.",
+     "rationale": "His base case model indicates potential 30%+ CAGR due to rapid net income growth and expanding commercial AI demand.",
      "ticker": "PLTR",
-     "timeframe": "",
-     "timestamp": "13:37"
+     "timeframe": "this video",
+     "timestamp": "13:38"
     },
     {
      "action": "WATCH",
      "company": "Hims & Hers Health, Inc.",
      "is_own_position": false,
-     "position_note": "",
+     "position_note": "Actively considering starting a position",
      "price": "",
-     "rationale": "Intrigued by the long-term growth trajectory despite potential short-term headwinds like Amazon competition.",
+     "rationale": "Intrigued by long-term growth prospects despite near-term volatility and potential competition from Amazon.",
      "ticker": "HIMS",
-     "timeframe": "",
+     "timeframe": "this video",
      "timestamp": "14:40"
     },
     {
-     "action": "MENTION",
+     "action": "WATCH",
+     "company": "The Trade Desk, Inc.",
+     "is_own_position": false,
+     "position_note": "May start a position if it falls below $20",
+     "price": "",
+     "rationale": "Valuation multiples have contracted enough to make the stock interesting, though top-line growth has decelerated.",
+     "ticker": "TTD",
+     "timeframe": "this video",
+     "timestamp": "02:34"
+    },
+    {
+     "action": "WATCH",
+     "company": "Robinhood Markets, Inc.",
+     "is_own_position": false,
+     "position_note": "Waiting for broad market damage before buying",
+     "price": "",
+     "rationale": "Wants to pick up shares during significant market weakness rather than when major indices trade near all-time highs.",
+     "ticker": "HOOD",
+     "timeframe": "this video",
+     "timestamp": "04:47"
+    },
+    {
+     "action": "WATCH",
+     "company": "American Express Company",
+     "is_own_position": false,
+     "position_note": "Models ~30% base case CAGR",
+     "price": "",
+     "rationale": "Solid growth, value, and dividend profile with modest projections yielding strong double-digit annual returns.",
+     "ticker": "AXP",
+     "timeframe": "this video",
+     "timestamp": "10:11"
+    },
+    {
+     "action": "WATCH",
+     "company": "Salesforce, Inc.",
+     "is_own_position": false,
+     "position_note": "Favors lower valuation vs NOW",
+     "price": "",
+     "rationale": "Offers lower P/E ratios and less downside valuation risk compared to peers like ServiceNow among enterprise SaaS stocks.",
+     "ticker": "CRM",
+     "timeframe": "this video",
+     "timestamp": "12:53"
+    },
+    {
+     "action": "WATCH",
      "company": "RH",
      "is_own_position": false,
-     "position_note": "",
+     "position_note": "Intrigued at $122",
      "price": "",
-     "rationale": "High-end furniture retailer with reasonable forward P/E multiples that has already troughed.",
+     "rationale": "Appears to have troughed operationally and trades at modest forward multiples despite housing market headwinds.",
      "ticker": "RH",
-     "timeframe": "",
+     "timeframe": "this video",
      "timestamp": "15:27"
     },
     {
-     "action": "MENTION",
+     "action": "WATCH",
      "company": "Whirlpool Corporation",
      "is_own_position": false,
-     "position_note": "",
+     "position_note": "Watching around $40",
      "price": "",
-     "rationale": "Mass-market housing play trading near crisis-type pricing with potential upside.",
+     "rationale": "Stock is trading near Great Financial Crisis valuation levels, creating an interesting cyclical value opportunity.",
      "ticker": "WHR",
-     "timeframe": "",
-     "timestamp": "16:14"
-    },
-    {
-     "action": "HOLD",
-     "company": "Advanced Micro Devices, Inc.",
-     "is_own_position": true,
-     "position_note": "Has generated significant past returns of up to $2,000,000",
-     "price": "",
-     "rationale": "Owns shares from past successful investments while recognizing that cyclical tech stocks can experience fluctuations.",
-     "ticker": "AMD",
-     "timeframe": "",
-     "timestamp": "19:07"
-    },
-    {
-     "action": "HOLD",
-     "company": "Micron Technology, Inc.",
-     "is_own_position": true,
-     "position_note": "",
-     "price": "",
-     "rationale": "Owns shares as part of successful historical tech investments.",
-     "ticker": "MU",
-     "timeframe": "",
-     "timestamp": "19:15"
-    },
-    {
-     "action": "HOLD",
-     "company": "Amazon.com, Inc.",
-     "is_own_position": true,
-     "position_note": "",
-     "price": "",
-     "rationale": "Long-term core tech holding with strong expected revenue growth.",
-     "ticker": "AMZN",
-     "timeframe": "",
-     "timestamp": "37:53"
+     "timeframe": "this video",
+     "timestamp": "16:11"
     }
    ],
-   "summary": "Jeremy Lefebvre shares his watchlists, potential buy targets, and analysis on several stocks including TTD, EL, HOOD, ELF, SOFI, CAKE, HIMS, RH, WHR, AXP, and PYPL. He also reacts to a CNBC interview with Ed Yardeni discussing potential interest rate hikes in July and overall market conditions.",
+   "summary": "Jeremy reviews his '2026 possible buys' watchlist, highlighting several beaten-down growth and value stocks where he sees massive upside potential, including e.l.f. Beauty, Celsius, SoFi, and Estée Lauder. He explains that recent retail investor success does not signal a broad market top because gains have been concentrated in AI/semiconductor names while roughly 70% of the Russell 3000 remains down double digits. Jeremy also reacts to a CNBC segment featuring Ed Yardeni discussing a potential July interest rate hike, arguing that rising yields only threaten equities if big tech earnings collapse, though a 30-year Treasury yield reaching 7% would be a major danger zone.",
    "topics": [
-    "Stock Watchlist",
+    "Watchlist",
+    "Market Outlook",
     "Interest Rates",
-    "Earnings",
-    "Valuations",
-    "Market Commentary"
+    "Valuation Projections",
+    "Big Tech Earnings"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UC12lnsYNt8_VthTNOuOGTmQ",
   "channel_title": "Jeremy Lefebvre Makes Money",
   "duration_sec": 2358,
   "id": "d2cOEptle44",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-28T08:11:07Z",
+  "model": "gemini-flash-latest",
+  "processed_at": "2026-12-21T05:59:43Z",
   "published_at": "2026-05-19T23:58:58Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/d2cOEptle44/mqdefault.jpg",
   "title": "AMD made me $2,000,000. This stock is next‼️",
-  "tokens": 203737,
+  "tokens": 205981,
   "url": "https://www.youtube.com/watch?v=d2cOEptle44"
  },
  "dDcol7evk20": {
@@ -14759,95 +14705,97 @@
   "analysis": {
    "category": "Stock Deep Dive",
    "key_points": [
-    "ServiceNow hits a new milestone with strong gains across multiple purchase batches.",
-    "AMD and Micron have been dormant recently, but long-term fundamentals and demand remain strong.",
-    "Investors should ignore macroeconomic and political noise and focus on company fundamentals.",
-    "NVIDIA earnings are upcoming and will likely impact semiconductor stocks across the board.",
-    "ServiceNow represents a top-tier business model and remains an attractive investment."
+    "Investors sitting in cash hoping for a massive market crash have missed out on substantial gains since the Q4 2022 bottom.",
+    "Adopt the Saban/Belichick philosophy: control what you can control, ignore political and geopolitical noise, and focus on company fundamentals rather than market timing.",
+    "AMD is Jeremy's largest position in his public portfolio; he believes surging CPU and GPU demand could drive the stock to $500 rapidly if Nvidia reports strong earnings.",
+    "Micron's 60% net margins are cyclically unsustainable long term; investors must be cautious buying cyclical memory stocks at peak margin cycle.",
+    "ServiceNow (NOW) is deeply undervalued relative to historical multiples despite compounding revenue, EPS, and free cash flow.",
+    "e.l.f. Beauty (ELF) is highlighted as an aggressive buy under $100 both before and after its upcoming earnings report."
    ],
-   "market_view": "The overall market remains in a strong bull market, and investors should ignore political noise, interest rate anxiety, and calls for a market crash to focus on buying great companies.",
-   "portfolio_snapshot": [
-    {
-     "ticker": "NOW"
-    },
-    {
-     "ticker": "AMD"
-    },
-    {
-     "ticker": "MU"
-    }
-   ],
+   "market_view": "Jeremy remains bullish on the ongoing bull market since late 2022, arguing that trying to time crashes or waiting in cash is a losing strategy compared to owning high-quality growth businesses. His public account value is shown at approximately $3.97 million.",
+   "portfolio_snapshot": [],
    "sentiment": "bullish",
    "stock_moves": [
     {
      "action": "ACCUMULATE",
      "company": "ServiceNow",
      "is_own_position": true,
-     "position_note": "",
+     "position_note": "Shown holding batches purchased between $85.43 and $101.38; actively buying over the last few months",
      "price": "",
-     "rationale": "Every purchase batch is in positive territory, reflecting strong upward momentum and a top-tier business model.",
+     "rationale": "ServiceNow possesses a top-tier SaaS business model with compounding revenue, cash flow, and operating income, while its historical P/E ratio is trading at multi-year lows.",
      "ticker": "NOW",
-     "timeframe": "recent",
+     "timeframe": "recent months",
      "timestamp": "00:00"
     },
     {
      "action": "HOLD",
      "company": "Advanced Micro Devices",
      "is_own_position": true,
-     "position_note": "",
+     "position_note": "Largest position in public portfolio (2,555 shares valued over $1,070,000)",
      "price": "",
-     "rationale": "AMD has gone dormant for the past week, but CPU and GPU demand remains exceptionally strong.",
+     "rationale": "Lisa Su consistently beats expectations, and accelerating demand for both GPUs and CPUs will likely expand margins and earnings far beyond Wall Street consensus.",
      "ticker": "AMD",
-     "timeframe": "past week",
-     "timestamp": "00:23"
-    },
-    {
-     "action": "HOLD",
-     "company": "Micron Technology",
-     "is_own_position": true,
-     "position_note": "",
-     "price": "",
-     "rationale": "Micron is in a strong upward cycle, though high net margins make valuation checks crucial for long-term holding.",
-     "ticker": "MU",
-     "timeframe": "recent",
-     "timestamp": "19:50"
+     "timeframe": "ongoing",
+     "timestamp": "13:36"
     },
     {
      "action": "MENTION",
-     "company": "NVIDIA",
+     "company": "Micron Technology",
      "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "NVIDIA earnings this week will set the tone for the entire semiconductor sector.",
+     "rationale": "Although Micron is currently in an upward cycle that could take the stock higher, its 60% net margins are unsustainable and memory chip stocks historically peak well before profitability peaks.",
+     "ticker": "MU",
+     "timeframe": "ongoing",
+     "timestamp": "18:27"
+    },
+    {
+     "action": "MENTION",
+     "company": "Nvidia",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Reporting earnings soon; strong results could lift the entire semiconductor sector and trigger a sharp rally in AMD.",
      "ticker": "NVDA",
      "timeframe": "upcoming earnings",
-     "timestamp": "16:22"
+     "timestamp": "16:23"
+    },
+    {
+     "action": "WATCH",
+     "company": "e.l.f. Beauty",
+     "is_own_position": false,
+     "position_note": "Viewed as a strong buy under $100",
+     "price": "",
+     "rationale": "Jeremy considers ELF a compelling buy both before and after earnings regardless of short-term reaction, calling anything below $100 a steal.",
+     "ticker": "ELF",
+     "timeframe": "this video",
+     "timestamp": "18:02"
     }
    ],
-   "summary": "Jeremy reviews his portfolio performance and discusses current market sentiment, emphasizing the importance of focus and discipline over market timing or macro distractions. He analyzes ServiceNow, AMD, Micron, and NVIDIA, sharing his perspective on semiconductor demand and valuation metrics.",
+   "summary": "Jeremy discusses overall market psychology, warning investors against sitting on the sidelines in cash waiting for a crash or getting distracted by politics and macro noise. He provides updates on AMD, explaining why he believes the stock could reach $500 quickly and $1,000+ long term driven by surging CPU and GPU demand. He breaks down Micron's cyclical dynamics and why peak 60% net margins make it tricky to value. Finally, he highlights ServiceNow (NOW) as an undervalued top-tier SaaS growth stock with massive upside, while reiterating that e.l.f. Beauty (ELF) is a major buy heading into earnings.",
    "topics": [
-    "Portfolio Update",
     "Semiconductors",
-    "Earnings Reaction",
-    "Market Commentary",
-    "Investing Education"
+    "AI stocks",
+    "Market Psychology",
+    "SaaS",
+    "Earnings Preview"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
   "channel_title": "Financial Education",
   "duration_sec": 1776,
   "id": "mJrp04S7cB8",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-28T08:11:34Z",
+  "model": "gemini-3.8-flash",
+  "processed_at": "2026-12-21T06:09:26Z",
   "published_at": "2026-05-18T22:49:54Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/mJrp04S7cB8/mqdefault.jpg",
   "title": "This Stock will hit $500‼️",
-  "tokens": 152938,
+  "tokens": 153967,
   "url": "https://www.youtube.com/watch?v=mJrp04S7cB8"
  },
  "mLZE5F2J6vc": {
@@ -16831,12 +16779,14 @@
   "analysis": {
    "category": "Portfolio Update",
    "key_points": [
-    "Public account value is up to $4,030,202, marking a $116,000 daily gain.",
-    "AMD CEO Lisa Su met with Chinese Vice Premier He Lifeng, sparking optimism for easing US export curbs.",
-    "e.l.f. Beauty reported strong Q1 earnings with 35% revenue growth, and the creator bought $70,000 more shares.",
-    "NVIDIA delivered strong Q1 numbers with 85% revenue growth and an A++ grade income statement, despite after-hours price softness."
+    "Public portfolio reached $4,030,202, up more than $116,000 on the day.",
+    "AMD saw substantial gains as CEO Lisa Su met with China's Vice Premier He Lifeng, signaling potential thawing in semiconductor export curbs.",
+    "Evercore ISI raised its AMD price target from $358 to $579, citing the AI industry shift from training to inference workloads.",
+    "Jeremy bought $70,000 worth of ELF around $50 per share right before earnings, anticipating a long-term rebound to $200+ by 2030.",
+    "ELF delivered 35% YoY revenue growth, beating Q4 estimates despite conservative full-year guidance.",
+    "Nvidia posted blowout Q1 numbers and announced an $80B share buyback, but traded down slightly after hours due to $92B whisper guidance expectations."
    ],
-   "market_view": "The overall market view is optimistic, focusing on long-term fundamental business growth rather than short-term price fluctuations. The creator's public account value sits at over $4 million.",
+   "market_view": "Jeremy remains highly optimistic on secular growth themes in AI and select beaten-down growth stocks, noting that his public account reached $4,030,202.24.",
    "portfolio_snapshot": [],
    "sentiment": "bullish",
    "stock_moves": [
@@ -16844,83 +16794,60 @@
      "action": "HOLD",
      "company": "Advanced Micro Devices",
      "is_own_position": true,
-     "position_note": "Sits at $858,394 of gains over a 300% move.",
+     "position_note": "Holds 2,555 shares worth ~$1.14M with over $858,000 in gains",
      "price": "",
-     "rationale": "AMD is experiencing fundamental business improvements with inferences and Chinese market opportunities.",
+     "rationale": "Lisa Su's meeting with China's Vice Premier could reopen massive China sales, while Evercore raised its target to $579 on the industry shift toward inference AI workloads where AMD excels on cost-efficiency.",
      "ticker": "AMD",
      "timeframe": "this video",
-     "timestamp": "00:18"
+     "timestamp": "00:20"
     },
     {
-     "action": "ACCUMULATE",
-     "company": "e.l.f. Beauty, Inc.",
+     "action": "ADD",
+     "company": "e.l.f. Beauty",
      "is_own_position": true,
-     "position_note": "Just picked up $70,000 worth of shares.",
-     "price": "$50.72",
-     "rationale": "The creator bought more shares after strong earnings, considering any price under $100 a steal for the long term.",
+     "position_note": "Purchased $70,000 worth right before earnings",
+     "price": "~$50",
+     "rationale": "The stock was excessively punished down to $50, reported strong 35% revenue growth, and management has a proven history of heavily sandbagging initial annual guidance before raising it repeatedly.",
      "ticker": "ELF",
      "timeframe": "this video",
-     "timestamp": "15:22"
+     "timestamp": "15:20"
     },
     {
-     "action": "HOLD",
-     "company": "NVIDIA Corp.",
-     "is_own_position": true,
+     "action": "MENTION",
+     "company": "NVIDIA Corp",
+     "is_own_position": false,
      "position_note": "",
      "price": "",
-     "rationale": "NVIDIA posted exceptional Q1 earnings and phenomenal growth, maintaining a strong long-term position.",
+     "rationale": "Delivered exceptional A++ earnings and authorized an $80B buyback, but traded flat-to-down after hours due to sky-high whisper numbers and priced-for-perfection valuation.",
      "ticker": "NVDA",
      "timeframe": "this video",
-     "timestamp": "00:43"
-    },
-    {
-     "action": "MENTION",
-     "company": "Micron Technology",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Mentioned as a memory chip company that could benefit from improving business conditions in China.",
-     "ticker": "MU",
-     "timeframe": "this video",
-     "timestamp": "04:54"
-    },
-    {
-     "action": "MENTION",
-     "company": "Palantir Technologies",
-     "is_own_position": false,
-     "position_note": "",
-     "price": "",
-     "rationale": "Mentioned as an example of a stock that made a run to 200+ earlier than anticipated.",
-     "ticker": "PLTR",
-     "timeframe": "historical",
-     "timestamp": "10:36"
+     "timestamp": "26:15"
     }
    ],
-   "summary": "The creator reviews recent portfolio performance and highlights major earnings updates for AMD, e.l.f. Beauty, and NVIDIA. He discusses the significance of AMD CEO Lisa Su meeting with Chinese Vice Premier He Lifeng, and defends long-term holding strategies in growth stocks. He also announces a one-day Memorial Day sale for his Patreon Gold tier.",
+   "summary": "Jeremy recaps a major $116,000+ daily gain that pushed his public portfolio over $4.03 million, driven largely by AMD's rally following CEO Lisa Su's meeting with Chinese leadership and Evercore ISI's price target hike to $579. He details a $70,000 addition to his ELF position right before earnings at around $50 per share, arguing the stock was priced for disaster and that management routinely sandbags guidance. Finally, he evaluates Nvidia's latest earnings report, awarding it an A++ grade despite flat-to-down after-hours price action due to elevated whisper expectations.",
    "topics": [
-    "AMD",
-    "e.l.f. Beauty",
-    "NVIDIA",
-    "Earnings",
+    "Earnings Reaction",
+    "AI Chips",
     "Semiconductors",
-    "China Trade"
+    "Growth Stocks",
+    "Portfolio Update"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
   "channel_title": "Financial Education",
   "duration_sec": 1985,
   "id": "s3vbnBp6jN0",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-11-28T08:10:14Z",
+  "model": "gemini-flash-latest",
+  "processed_at": "2026-12-21T05:57:39Z",
   "published_at": "2026-05-20T23:54:49Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/s3vbnBp6jN0/mqdefault.jpg",
   "title": "My Big Stock is about to go INSANE‼️",
-  "tokens": 170932,
+  "tokens": 172363,
   "url": "https://www.youtube.com/watch?v=s3vbnBp6jN0"
  },
  "sb6LM5mnOzA": {
