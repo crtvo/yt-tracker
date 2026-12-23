@@ -17497,6 +17497,124 @@
   "title": "Top 7 Stocks to Buy Now‼️",
   "url": "https://www.youtube.com/watch?v=wFy5J-ObxtA"
  },
+ "wGuahHkTH4M": {
+  "analysis": {
+   "category": "Stock Deep Dive",
+   "key_points": [
+    "Jeremy shares seven stocks with massive upside potential for 2027 and beyond, providing near-term and long-term price targets.",
+    "He reviews SoFi Technologies, highlighting its rapid member growth and potential to become a banking giant.",
+    "American Express is highlighted as a high-quality, sticky business model with durable competitive advantages and strong compounding growth.",
+    "Netflix and other major picks like Wynn Resorts, Restoration Hardware, Salesforce, and Celsius are evaluated for their growth trajectories and discounted valuations.",
+    "Jeremy emphasizes long-term investing principles, including understanding financials, avoiding one-trick-pony portfolios, and staying focused amidst negative market noise."
+   ],
+   "market_view": "Jeremy remains bullish on high-quality growth companies for the long term, noting that short-term market volatility and macro conditions offer great entry points for disciplined investors.",
+   "portfolio_snapshot": [],
+   "sentiment": "bullish",
+   "stock_moves": [
+    {
+     "action": "HOLD",
+     "company": "SoFi Technologies",
+     "is_own_position": true,
+     "position_note": "Total value $144,220.70; total gain +$19,488.66 (+15.58%)",
+     "price": "$12.00",
+     "rationale": "Jeremy owns SoFi and views it as a digital banking disruptor with massive long-term potential and expanding member growth.",
+     "ticker": "SOFI",
+     "timeframe": "this video",
+     "timestamp": "03:40"
+    },
+    {
+     "action": "MENTION",
+     "company": "American Express",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "$300.29",
+     "rationale": "Jeremy views American Express as an incredible long-term compounder with a highly sticky and resilient business model.",
+     "ticker": "AXP",
+     "timeframe": "this video",
+     "timestamp": "11:08"
+    },
+    {
+     "action": "MENTION",
+     "company": "Netflix",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "$63.20",
+     "rationale": "Jeremy considers Netflix an attractive streaming leader trading at cheap valuations relative to its long-term growth and cash flow potential.",
+     "ticker": "NFLX",
+     "timeframe": "this video",
+     "timestamp": "16:01"
+    },
+    {
+     "action": "MENTION",
+     "company": "Wynn Resorts",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "$70.00",
+     "rationale": "Jeremy views Wynn Resorts as an undervalued asset with world-class properties in Las Vegas and Macau and significant long-term upside.",
+     "ticker": "WYNN",
+     "timeframe": "this video",
+     "timestamp": "21:46"
+    },
+    {
+     "action": "MENTION",
+     "company": "Restoration Hardware",
+     "is_own_position": true,
+     "position_note": "Jeremy states he is an active buyer of the stock.",
+     "price": "$50.00",
+     "rationale": "Jeremy acknowledges the high risks involved but believes RH offers massive turnaround and long-term compounding upside after being severely beaten down.",
+     "ticker": "RH",
+     "timeframe": "this video",
+     "timestamp": "30:06"
+    },
+    {
+     "action": "MENTION",
+     "company": "Salesforce",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "$150.00",
+     "rationale": "Jeremy highlights Salesforce as a solid B-grade SaaS growth company led by an experienced CEO with strong revenue guidance.",
+     "ticker": "CRM",
+     "timeframe": "this video",
+     "timestamp": "35:17"
+    },
+    {
+     "action": "HOLD",
+     "company": "Celsius Holdings",
+     "is_own_position": true,
+     "position_note": "Total value $33,262.00; total gain +$18,529.51 (+125.69%)",
+     "price": "$35.16",
+     "rationale": "Jeremy owns Celsius and remains extremely bullish on its domestic and international market share expansion in the energy drink space.",
+     "ticker": "CELH",
+     "timeframe": "this video",
+     "timestamp": "36:51"
+    }
+   ],
+   "summary": "Jeremy Lefebvre shares seven specific stocks he believes have massive upside potential for 2027 and beyond, breaking down their business models, growth drivers, valuation, and long-term targets. He emphasizes the importance of long-term focus, financial health, and maintaining a diversified portfolio through market fluctuations. Additionally, he highlights current price points, projected future stock prices, and key risk factors for each company.",
+   "topics": [
+    "Growth Stocks",
+    "Stock Analysis",
+    "Portfolio Strategy",
+    "Long-Term Investing",
+    "Valuation"
+   ]
+  },
+  "analysis_version": 1,
+  "attempts": 1,
+  "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
+  "channel_title": "Financial Education",
+  "duration_sec": 2257,
+  "id": "wGuahHkTH4M",
+  "live_status": "none",
+  "method": "video",
+  "model": "gemini-flash-lite-latest",
+  "processed_at": "2026-12-23T06:18:41Z",
+  "published_at": "2026-12-23T03:00:14Z",
+  "status": "ok",
+  "thumbnail": "https://i.ytimg.com/vi/wGuahHkTH4M/mqdefault.jpg",
+  "title": "7 Stocks to buy for 2027‼️",
+  "tokens": 194384,
+  "url": "https://www.youtube.com/watch?v=wGuahHkTH4M"
+ },
  "wPsNyd0fP2k": {
   "analysis": {
    "category": "Buy/Sell Decision",
