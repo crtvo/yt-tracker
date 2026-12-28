@@ -6425,6 +6425,167 @@
   "tokens": 197154,
   "url": "https://www.youtube.com/watch?v=JmPBceO_UH4"
  },
+ "K-pxnENI204": {
+  "analysis": {
+   "category": "Stock Deep Dive",
+   "key_points": [
+    "Reminder on tax loss harvesting: trades must settle or execute by the end of the year and wash-sale rules apply.",
+    "Avoid common investor bad habits like failing to run financial projections or skipping conference calls.",
+    "Highlighted top stock picks for 2027 including SoFi, Netflix, American Express, Wynn Resorts, Nike, Salesforce, Restoration Hardware, Celsius, Elf Cosmetics, and Estee Lauder.",
+    "Deep dive into restaurant stocks CAVA versus Dutch Bros, evaluating unit economics and same-store sales."
+   ],
+   "market_view": "The market and broader economy will see strong growth in 2027, with real estate and consumer-facing stocks recovering as interest rates and mortgages sustainably come down.",
+   "portfolio_snapshot": [],
+   "sentiment": "bullish",
+   "stock_moves": [
+    {
+     "action": "MENTION",
+     "company": "SoFi Technologies",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Identified as a strong stock pick with great member and revenue growth that is well-positioned for 2027.",
+     "ticker": "SOFI",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "MENTION",
+     "company": "Netflix",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Highlighted as an undervalued growth stock with strong performance poised for robust returns in 2027.",
+     "ticker": "NFLX",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "MENTION",
+     "company": "American Express",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Viewed as a resilient, under-valued dividend and financial play favored by high-net-worth consumers.",
+     "ticker": "AXP",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "MENTION",
+     "company": "Wynn Resorts",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Positioned for a huge year in 2027 due to upcoming Middle East property openings and significant ownership stakes.",
+     "ticker": "WYNN",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "MENTION",
+     "company": "Nike",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Expected to benefit from resolving China headwinds and improving earnings per share and margins by 2027.",
+     "ticker": "NKE",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "MENTION",
+     "company": "Salesforce",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Seen as an undervalued SaaS asset set to deliver revenue growth and positive earnings surprises.",
+     "ticker": "CRM",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "MENTION",
+     "company": "Celsius Holdings",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Set up for an exciting 2027 with favorable revenue growth and margin expansion.",
+     "ticker": "CELH",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "MENTION",
+     "company": "Elf Beauty",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Positioned well for global brand growth and strong earnings returns in 2027.",
+     "ticker": "ELF",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "MENTION",
+     "company": "Estee Lauder",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Cosmetics stock expected to recover nicely alongside improving consumer confidence.",
+     "ticker": "EL",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "MENTION",
+     "company": "Cava Group",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Analyzed as a growth concept with high average unit volume, though facing execution and same-store sales comparison challenges.",
+     "ticker": "CAVA",
+     "timeframe": "",
+     "timestamp": ""
+    },
+    {
+     "action": "MENTION",
+     "company": "Dutch Bros",
+     "is_own_position": false,
+     "position_note": "",
+     "price": "",
+     "rationale": "Reviewed as a clean, highly profitable coffee drive-thru model with strong revenue per location and sound financial health.",
+     "ticker": "BROS",
+     "timeframe": "",
+     "timestamp": ""
+    }
+   ],
+   "summary": "Jeremy Lefebvre shares year-end financial tips, discusses tax loss harvesting rules, and highlights stocks he thinks will return 20% plus in 2027. He also provides a deep dive comparing CAVA and Dutch Bros, analyzing their unit economics and growth potential.",
+   "topics": [
+    "Tax Loss Harvesting",
+    "Stock Picks 2027",
+    "Restaurant Stocks",
+    "CAVA",
+    "Dutch Bros"
+   ]
+  },
+  "analysis_version": 1,
+  "attempts": 1,
+  "channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
+  "channel_title": "Financial Education",
+  "duration_sec": 2576,
+  "id": "K-pxnENI204",
+  "live_status": "none",
+  "method": "video",
+  "model": "gemini-flash-lite-latest",
+  "processed_at": "2026-12-28T22:47:57Z",
+  "published_at": "2026-12-28T22:13:03Z",
+  "status": "ok",
+  "thumbnail": "https://i.ytimg.com/vi/K-pxnENI204/mqdefault.jpg",
+  "title": "It’s your last chance‼️",
+  "tokens": 221337,
+  "url": "https://www.youtube.com/watch?v=K-pxnENI204"
+ },
  "K6SgF3RZqYo": {
   "analysis": {
    "category": "Portfolio Update",
