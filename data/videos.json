@@ -14586,6 +14586,221 @@
   "tokens": 205995,
   "url": "https://www.youtube.com/watch?v=kolUQ5JgC0g"
  },
+ "lIX8MqHzpxw": {
+  "analysis": {
+   "category": "Portfolio Update",
+   "key_points": [
+    "Public account booked $353,000 in total profits for the year ($74k short-term, $278k long-term).",
+    "Recently deployed remaining fourth quarter cash into Celsius, The Trade Desk, American Express, and Restoration Hardware.",
+    "Discusses why companies like PayPal and Adobe faced headwinds while tech and AI stocks experienced second-half volatility.",
+    "Reacts to CNBC Halftime Report discussions on S&P year-end targets and the impact of rising 10-year Treasury yields."
+   ],
+   "market_view": "Expecting a broader market rally and potential rate cuts or easing of Treasury yields in the coming years, despite recent high interest rate pressures.",
+   "portfolio_snapshot": [
+    {
+     "ticker": "AMD",
+     "weight_pct": 14.0
+    },
+    {
+     "ticker": "META",
+     "weight_pct": 14.0
+    },
+    {
+     "ticker": "AMZN",
+     "weight_pct": 8.0
+    },
+    {
+     "ticker": "FLIX",
+     "weight_pct": 7.0
+    },
+    {
+     "ticker": "CELH",
+     "weight_pct": 3.2
+    },
+    {
+     "ticker": "CAVA",
+     "weight_pct": 2.9
+    },
+    {
+     "ticker": "AXP",
+     "weight_pct": 7.0
+    },
+    {
+     "ticker": "PLTR",
+     "weight_pct": 3.0
+    },
+    {
+     "ticker": "ELF",
+     "weight_pct": 3.0
+    },
+    {
+     "ticker": "NKE",
+     "weight_pct": 2.0
+    },
+    {
+     "ticker": "SOFI",
+     "weight_pct": 1.5
+    },
+    {
+     "ticker": "RH",
+     "weight_pct": 1.0
+    },
+    {
+     "ticker": "RKLB",
+     "weight_pct": 1.0
+    },
+    {
+     "ticker": "HON",
+     "weight_pct": 2.0
+    },
+    {
+     "ticker": "ESTC",
+     "weight_pct": 3.0
+    },
+    {
+     "ticker": "CRM",
+     "weight_pct": 4.0
+    }
+   ],
+   "sentiment": "bullish",
+   "stock_moves": [
+    {
+     "action": "ADD",
+     "company": "Celsius Holdings",
+     "is_own_position": true,
+     "position_note": "Bought 327 more shares",
+     "price": "$33",
+     "rationale": "Added to the position following recent market weakness, seeing tremendous long-term upside.",
+     "ticker": "CELH",
+     "timeframe": "yesterday",
+     "timestamp": "22:48"
+    },
+    {
+     "action": "ADD",
+     "company": "Fluence Energy",
+     "is_own_position": true,
+     "position_note": "Bought 200 more shares; now 7% of portfolio",
+     "price": "$64",
+     "rationale": "Rapidly built up position in a stock he views as extremely undervalued relative to its risk profile.",
+     "ticker": "FLNC",
+     "timeframe": "yesterday",
+     "timestamp": "22:55"
+    },
+    {
+     "action": "ADD",
+     "company": "American Express",
+     "is_own_position": true,
+     "position_note": "Bought 70 more shares",
+     "price": "$307",
+     "rationale": "Building out a position in a great long-term business with a strong model.",
+     "ticker": "AXP",
+     "timeframe": "yesterday",
+     "timestamp": "22:58"
+    },
+    {
+     "action": "ADD",
+     "company": "RH",
+     "is_own_position": true,
+     "position_note": "Bought 170 more shares",
+     "price": "$54",
+     "rationale": "Position-sizing small as a high-risk, high-reward stock playing into the housing market recovery.",
+     "ticker": "RH",
+     "timeframe": "yesterday",
+     "timestamp": "23:02"
+    },
+    {
+     "action": "SELL",
+     "company": "PayPal",
+     "is_own_position": true,
+     "position_note": "Took $10k short-term gain and $9.6k long-term loss",
+     "price": "",
+     "rationale": "Exited position after determining the investment was a waste of time.",
+     "ticker": "PYPL",
+     "timeframe": "2024",
+     "timestamp": "11:13"
+    },
+    {
+     "action": "TRIM",
+     "company": "Alphabet",
+     "is_own_position": true,
+     "position_note": "Took $64,000 in profits",
+     "price": "",
+     "rationale": "Took some profits off the table amid mixed near-term circular financing tailwinds.",
+     "ticker": "GOOGL",
+     "timeframe": "this year",
+     "timestamp": "10:07"
+    },
+    {
+     "action": "TRIM",
+     "company": "ServiceNow",
+     "is_own_position": true,
+     "position_note": "Took $38,000 in gains",
+     "price": "",
+     "rationale": "Sold out of the position after losing long-term conviction relative to other opportunities.",
+     "ticker": "NOW",
+     "timeframe": "this year",
+     "timestamp": "09:41"
+    },
+    {
+     "action": "TRIM",
+     "company": "Meta Platforms",
+     "is_own_position": true,
+     "position_note": "Took $314,000 in profits; accounts for 14% of portfolio",
+     "price": "",
+     "rationale": "Took profits while maintaining a large core position as a long-term believer in the company.",
+     "ticker": "META",
+     "timeframe": "this year",
+     "timestamp": "12:11"
+    },
+    {
+     "action": "HOLD",
+     "company": "FuboTV",
+     "is_own_position": true,
+     "position_note": "Took a $41,000 loss",
+     "price": "",
+     "rationale": "Suffered a major loss amid a brutal media sector environment, but continues holding remaining positions cautiously.",
+     "ticker": "FUBO",
+     "timeframe": "this year",
+     "timestamp": "12:30"
+    },
+    {
+     "action": "TRIM",
+     "company": "Direxion Daily TSLA Bear 2X Shares",
+     "is_own_position": true,
+     "position_note": "Hedge: Took $11,000 in gains",
+     "price": "",
+     "rationale": "Closed out portfolio hedge position as the trade played out.",
+     "ticker": "TSLZ",
+     "timeframe": "this year",
+     "timestamp": "11:09"
+    }
+   ],
+   "summary": "Jeremy Lefebvre reviews his public account performance for the year, showing $353,000 in total profits, and breaks down his recent stock purchases including Celsius, The Trade Desk, American Express, and Restoration Hardware. He discusses market conditions heading into the new year, reacting to CNBC segments debating 2027 market outlooks and the impact of interest rates.",
+   "topics": [
+    "Portfolio Update",
+    "Buy/Sell Decision",
+    "Earnings Reaction",
+    "Market Commentary",
+    "Tax Loss Harvesting"
+   ]
+  },
+  "analysis_version": 1,
+  "attempts": 1,
+  "channel_id": "UC12lnsYNt8_VthTNOuOGTmQ",
+  "channel_title": "Jeremy Lefebvre Makes Money",
+  "duration_sec": 2388,
+  "id": "lIX8MqHzpxw",
+  "live_status": "none",
+  "method": "video",
+  "model": "gemini-flash-lite-latest",
+  "processed_at": "2026-12-30T06:53:52Z",
+  "published_at": "2026-12-29T21:55:25Z",
+  "status": "ok",
+  "thumbnail": "https://i.ytimg.com/vi/lIX8MqHzpxw/mqdefault.jpg",
+  "title": "I JUST WENT ALL IN",
+  "tokens": 206108,
+  "url": "https://www.youtube.com/watch?v=lIX8MqHzpxw"
+ },
  "lZ57UuJOYYY": {
   "analysis": {
    "category": "Buy/Sell Decision",
