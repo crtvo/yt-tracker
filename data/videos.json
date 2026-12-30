@@ -14590,76 +14590,77 @@
   "analysis": {
    "category": "Portfolio Update",
    "key_points": [
-    "Public account booked $353,000 in total profits for the year ($74k short-term, $278k long-term).",
-    "Recently deployed remaining fourth quarter cash into Celsius, The Trade Desk, American Express, and Restoration Hardware.",
-    "Discusses why companies like PayPal and Adobe faced headwinds while tech and AI stocks experienced second-half volatility.",
-    "Reacts to CNBC Halftime Report discussions on S&P year-end targets and the impact of rising 10-year Treasury yields."
+    "Fully deployed $700,000 in cash during Q4 into beaten-down stocks experiencing tax-loss harvesting.",
+    "Realized $353,000 in total net trading gains in the public account during 2026 ($74.9k short-term, $278.1k long-term).",
+    "Executed new purchases in Celsius (CELH), Netflix (NFLX), American Express (AXP), and RH.",
+    "Believes tech and semiconductor names will bottom around year-end and rebound in H1 2027 as capital rotates back in.",
+    "Argues that a decline in the 10-year Treasury yield is critical to revive the housing market and support consumer discretionary plays."
    ],
-   "market_view": "Expecting a broader market rally and potential rate cuts or easing of Treasury yields in the coming years, despite recent high interest rate pressures.",
+   "market_view": "Expects stocks enduring year-end tax-loss selling to bottom and trend higher in early 2027, with capital rotating back into semiconductors and AI. Anticipates lower 10-year Treasury yields over the coming year to unfreeze real estate and bolster consumer confidence.",
    "portfolio_snapshot": [
     {
      "ticker": "AMD",
-     "weight_pct": 14.0
+     "weight_pct": 27.81
     },
     {
      "ticker": "META",
-     "weight_pct": 14.0
+     "weight_pct": 14.16
     },
     {
      "ticker": "AMZN",
-     "weight_pct": 8.0
+     "weight_pct": 8.35
     },
     {
-     "ticker": "FLIX",
-     "weight_pct": 7.0
+     "ticker": "NFLX",
+     "weight_pct": 7.35
     },
     {
      "ticker": "CELH",
-     "weight_pct": 3.2
+     "weight_pct": 5.61
     },
     {
-     "ticker": "CAVA",
-     "weight_pct": 2.9
+     "ticker": "CAKE",
+     "weight_pct": 5.34
     },
     {
      "ticker": "AXP",
-     "weight_pct": 7.0
+     "weight_pct": 4.88
     },
     {
      "ticker": "PLTR",
-     "weight_pct": 3.0
+     "weight_pct": 4.54
     },
     {
-     "ticker": "ELF",
-     "weight_pct": 3.0
+     "ticker": "HNST",
+     "weight_pct": 3.81
     },
     {
-     "ticker": "NKE",
-     "weight_pct": 2.0
-    },
-    {
-     "ticker": "SOFI",
-     "weight_pct": 1.5
-    },
-    {
-     "ticker": "RH",
-     "weight_pct": 1.0
-    },
-    {
-     "ticker": "RKLB",
-     "weight_pct": 1.0
-    },
-    {
-     "ticker": "HON",
-     "weight_pct": 2.0
-    },
-    {
-     "ticker": "ESTC",
-     "weight_pct": 3.0
+     "ticker": "EL",
+     "weight_pct": 3.51
     },
     {
      "ticker": "CRM",
-     "weight_pct": 4.0
+     "weight_pct": 3.49
+    },
+    {
+     "ticker": "ELF",
+     "weight_pct": 3.39
+    },
+    {
+     "ticker": "NKE",
+     "weight_pct": 3.32
+    },
+    {
+     "ticker": "SOFI",
+     "weight_pct": 1.63
+    },
+    {
+     "ticker": "RH",
+     "weight_pct": 1.05
+    },
+    {
+     "ticker": "RVLV",
+     "weight_pct": 0.94
     }
    ],
    "sentiment": "bullish",
@@ -14668,137 +14669,159 @@
      "action": "ADD",
      "company": "Celsius Holdings",
      "is_own_position": true,
-     "position_note": "Bought 327 more shares",
-     "price": "$33",
-     "rationale": "Added to the position following recent market weakness, seeing tremendous long-term upside.",
+     "position_note": "bought 327 shares; 5.61% of portfolio",
+     "price": "33",
+     "rationale": "Views Celsius as heavily undervalued with tremendous long-term upside potential after recent pullbacks.",
      "ticker": "CELH",
-     "timeframe": "yesterday",
-     "timestamp": "22:48"
+     "timeframe": "this video",
+     "timestamp": "22:49"
     },
     {
      "action": "ADD",
-     "company": "Fluence Energy",
+     "company": "Netflix",
      "is_own_position": true,
-     "position_note": "Bought 200 more shares; now 7% of portfolio",
-     "price": "$64",
-     "rationale": "Rapidly built up position in a stock he views as extremely undervalued relative to its risk profile.",
-     "ticker": "FLNC",
-     "timeframe": "yesterday",
+     "position_note": "bought 200 shares; rapidly built to 7.35% weighting",
+     "price": "64",
+     "rationale": "Believes Netflix is the clear winner in the streaming space and currently trades at an attractive valuation with minimal downside risk.",
+     "ticker": "NFLX",
+     "timeframe": "this video",
      "timestamp": "22:55"
     },
     {
      "action": "ADD",
      "company": "American Express",
      "is_own_position": true,
-     "position_note": "Bought 70 more shares",
-     "price": "$307",
-     "rationale": "Building out a position in a great long-term business with a strong model.",
+     "position_note": "bought 70 shares; 4.88% of portfolio",
+     "price": "307",
+     "rationale": "Continuing to scale up a high-quality position that offers dependable long-term business performance at an undervalued price.",
      "ticker": "AXP",
-     "timeframe": "yesterday",
+     "timeframe": "this video",
      "timestamp": "22:58"
     },
     {
      "action": "ADD",
      "company": "RH",
      "is_own_position": true,
-     "position_note": "Bought 170 more shares",
-     "price": "$54",
-     "rationale": "Position-sizing small as a high-risk, high-reward stock playing into the housing market recovery.",
+     "position_note": "bought 170 shares; 1.05% of portfolio",
+     "price": "54",
+     "rationale": "Maintains a disciplined, small position size for a high-risk/high-reward turnaround play dependent on housing recovery and lower interest rates.",
      "ticker": "RH",
-     "timeframe": "yesterday",
-     "timestamp": "23:02"
-    },
-    {
-     "action": "SELL",
-     "company": "PayPal",
-     "is_own_position": true,
-     "position_note": "Took $10k short-term gain and $9.6k long-term loss",
-     "price": "",
-     "rationale": "Exited position after determining the investment was a waste of time.",
-     "ticker": "PYPL",
-     "timeframe": "2024",
-     "timestamp": "11:13"
-    },
-    {
-     "action": "TRIM",
-     "company": "Alphabet",
-     "is_own_position": true,
-     "position_note": "Took $64,000 in profits",
-     "price": "",
-     "rationale": "Took some profits off the table amid mixed near-term circular financing tailwinds.",
-     "ticker": "GOOGL",
-     "timeframe": "this year",
-     "timestamp": "10:07"
-    },
-    {
-     "action": "TRIM",
-     "company": "ServiceNow",
-     "is_own_position": true,
-     "position_note": "Took $38,000 in gains",
-     "price": "",
-     "rationale": "Sold out of the position after losing long-term conviction relative to other opportunities.",
-     "ticker": "NOW",
-     "timeframe": "this year",
-     "timestamp": "09:41"
+     "timeframe": "this video",
+     "timestamp": "23:01"
     },
     {
      "action": "TRIM",
      "company": "Meta Platforms",
      "is_own_position": true,
-     "position_note": "Took $314,000 in profits; accounts for 14% of portfolio",
+     "position_note": "booked $314k in profit; remains 2nd largest position at 14.16%",
      "price": "",
-     "rationale": "Took profits while maintaining a large core position as a long-term believer in the company.",
+     "rationale": "Trimmed to book major profits while remaining a high-conviction core long-term holding despite aggressive CapEx spending.",
      "ticker": "META",
-     "timeframe": "this year",
+     "timeframe": "2026",
      "timestamp": "12:11"
     },
     {
-     "action": "HOLD",
+     "action": "TRIM",
+     "company": "Alphabet",
+     "is_own_position": true,
+     "position_note": "booked $64k in profits",
+     "price": "",
+     "rationale": "Took profits due to near-term concerns over circular AI financing inflating metrics, though still views the business as excellent.",
+     "ticker": "GOOGL",
+     "timeframe": "2026",
+     "timestamp": "10:06"
+    },
+    {
+     "action": "SELL",
+     "company": "ServiceNow",
+     "is_own_position": true,
+     "position_note": "booked $38k gain",
+     "price": "",
+     "rationale": "Closed out the position after losing faith in the long-term investment thesis.",
+     "ticker": "NOW",
+     "timeframe": "2026",
+     "timestamp": "09:17"
+    },
+    {
+     "action": "SELL",
+     "company": "PayPal",
+     "is_own_position": true,
+     "position_note": "closed position for net flat result",
+     "price": "",
+     "rationale": "Exited after several stagnant years, deciding the capital was tied up in an unproductive holding.",
+     "ticker": "PYPL",
+     "timeframe": "2026",
+     "timestamp": "11:13"
+    },
+    {
+     "action": "SELL",
      "company": "FuboTV",
      "is_own_position": true,
-     "position_note": "Took a $41,000 loss",
+     "position_note": "booked $41k loss",
      "price": "",
-     "rationale": "Suffered a major loss amid a brutal media sector environment, but continues holding remaining positions cautiously.",
+     "rationale": "Cut losses due to fierce competition, greed in content rights, and brutal industry economics in media streaming.",
      "ticker": "FUBO",
-     "timeframe": "this year",
+     "timeframe": "2026",
      "timestamp": "12:30"
     },
     {
-     "action": "TRIM",
-     "company": "Direxion Daily TSLA Bear 2X Shares",
+     "action": "SELL",
+     "company": "Adobe",
      "is_own_position": true,
-     "position_note": "Hedge: Took $11,000 in gains",
+     "position_note": "booked $35k loss",
      "price": "",
-     "rationale": "Closed out portfolio hedge position as the trade played out.",
-     "ticker": "TSLZ",
-     "timeframe": "this year",
-     "timestamp": "11:09"
+     "rationale": "Exited because AI disruption has created structural risks to Adobe's software moat and business model.",
+     "ticker": "ADBE",
+     "timeframe": "2026",
+     "timestamp": "15:44"
+    },
+    {
+     "action": "HOLD",
+     "company": "Advanced Micro Devices",
+     "is_own_position": true,
+     "position_note": "top position at 27.81%",
+     "price": "",
+     "rationale": "Remains his largest portfolio holding with high confidence in the long-term semiconductor cycle.",
+     "ticker": "AMD",
+     "timeframe": "this video",
+     "timestamp": "17:50"
+    },
+    {
+     "action": "HOLD",
+     "company": "Palantir Technologies",
+     "is_own_position": true,
+     "position_note": "4.54% of portfolio",
+     "price": "",
+     "rationale": "Holding a smaller remaining stake after locking in major multi-thousand percent profits, viewing the stock as range-bound.",
+     "ticker": "PLTR",
+     "timeframe": "this video",
+     "timestamp": "19:22"
     }
    ],
-   "summary": "Jeremy Lefebvre reviews his public account performance for the year, showing $353,000 in total profits, and breaks down his recent stock purchases including Celsius, The Trade Desk, American Express, and Restoration Hardware. He discusses market conditions heading into the new year, reacting to CNBC segments debating 2027 market outlooks and the impact of interest rates.",
+   "summary": "Jeremy Lefebvre discusses deploying $700,000 in cash heading into year-end to take advantage of severe tax-loss harvesting sell-offs. He reviews his public portfolio's 2026 closed P&L, reflecting $353,000 in realized gains, and shares details on his latest buys including Celsius, Netflix, American Express, and RH. Finally, he shares his full portfolio breakdown and reacts to CNBC commentary regarding 10-year Treasury yields, market broadening, and the macroeconomic setup for 2027.",
    "topics": [
     "Portfolio Update",
-    "Buy/Sell Decision",
-    "Earnings Reaction",
-    "Market Commentary",
-    "Tax Loss Harvesting"
+    "Tax-loss harvesting",
+    "Treasury yields",
+    "Tech stocks",
+    "Stock purchases"
    ]
   },
   "analysis_version": 1,
-  "attempts": 1,
+  "attempts": 2,
   "channel_id": "UC12lnsYNt8_VthTNOuOGTmQ",
   "channel_title": "Jeremy Lefebvre Makes Money",
   "duration_sec": 2388,
   "id": "lIX8MqHzpxw",
   "live_status": "none",
   "method": "video",
-  "model": "gemini-flash-lite-latest",
-  "processed_at": "2026-12-30T06:53:52Z",
+  "model": "gemini-flash-latest",
+  "processed_at": "2026-12-30T19:47:47Z",
   "published_at": "2026-12-29T21:55:25Z",
   "status": "ok",
   "thumbnail": "https://i.ytimg.com/vi/lIX8MqHzpxw/mqdefault.jpg",
   "title": "I JUST WENT ALL IN",
-  "tokens": 206108,
+  "tokens": 208562,
   "url": "https://www.youtube.com/watch?v=lIX8MqHzpxw"
  },
  "lZ57UuJOYYY": {
